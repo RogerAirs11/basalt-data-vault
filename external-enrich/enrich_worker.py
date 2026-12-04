@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fast threaded external equine enrichment scraper for GitHub Actions (Wave 3)."""
+"""Wave 4: chunked VNIIK (Breeds 1/9/11) + sequential 429-safe PedigreeQuery retry."""
 import argparse
 import concurrent.futures
 import gzip
@@ -18,8 +18,9 @@ from pathlib import Path
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 
 
-def fetch(url: str, timeout: int = 8) -> tuple[int, str | None]:
-    for attempt in range(2):
+def fetch(url: str, timeout: int = 8, retry_429: bool = False) -> tuple[int, str | None]:
+    max_tries = 4 if retry_429 else 2
+    for attempt in range(max_tries):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "en-US,en;q=0.9"})
             with urllib.request.urlopen(req, timeout=timeout) as resp:
@@ -27,13 +28,16 @@ def fetch(url: str, timeout: int = 8) -> tuple[int, str | None]:
         except urllib.error.HTTPError as e:
             if e.code in (403, 404, 410):
                 return e.code, None
+            if e.code == 429 and retry_429 and attempt < max_tries - 1:
+                time.sleep(1.5 * (2 ** attempt) + random.uniform(0.1, 0.5))
+                continue
             if e.code in (429, 500, 502, 503, 504) and attempt == 0:
-                time.sleep(0.8 + random.uniform(0.1, 0.4))
+                time.sleep(0.8)
                 continue
             return e.code, None
         except Exception:
             if attempt == 0:
-                time.sleep(0.5)
+                time.sleep(0.4)
                 continue
             return 0, None
     return 0, None
@@ -103,62 +107,51 @@ def parse_pedigree_query(page: str, url: str) -> dict | None:
     }
 
 
-def run_pq_chunk(targets: list[dict], out_f, offset: int, limit: int) -> dict:
+def run_pq_seq(targets: list[dict], out_f, offset: int, limit: int) -> dict:
     batch = targets[offset: offset + limit]
-    stats = {"attempted": 0, "http_200": 0, "http_403": 0, "http_404": 0, "hits": 0, "sire_found": 0, "dam_found": 0, "by_found": 0, "aborted_403": False}
-    lock = threading.Lock()
-    stop_flag = threading.Event()
-    consec_403 = [0]
-
-    def worker(row):
-        if stop_flag.is_set():
-            return
+    stats = {"attempted": 0, "http_200": 0, "http_403": 0, "http_404": 0, "http_429": 0, "hits": 0, "sire_found": 0, "dam_found": 0, "by_found": 0}
+    consec_403 = 0
+    for row in batch:
         sp = slug_plus(row["name"])
         if not sp:
-            return
+            continue
         url = f"https://www.pedigreequery.com/{sp}"
-        code, page = fetch(url, timeout=8)
-        parsed = None
-        if code == 200 and page:
-            parsed = parse_pedigree_query(page, url)
-            if parsed and row.get("by") and row["by"] > 1920 and parsed.get("birth_year") and abs(row["by"] - parsed["birth_year"]) > 2:
-                c2, p2 = fetch(f"{url}2", timeout=8)
-                q2 = parse_pedigree_query(p2, f"{url}2") if c2 == 200 and p2 else None
-                if q2 and q2.get("birth_year") and abs(row["by"] - q2["birth_year"]) <= 2:
-                    parsed = q2
-                else:
-                    parsed = None
-        time.sleep(random.uniform(0.08, 0.2))
-        with lock:
-            stats["attempted"] += 1
-            if code == 200:
-                stats["http_200"] += 1
-                consec_403[0] = 0
-            elif code == 403:
-                stats["http_403"] += 1
-                consec_403[0] += 1
-                if consec_403[0] >= 25:
-                    stats["aborted_403"] = True
-                    stop_flag.set()
-            elif code == 404:
-                stats["http_404"] += 1
-                consec_403[0] = 0
-            if parsed and (parsed.get("sire") or parsed.get("dam")):
-                stats["hits"] += 1
-                if parsed.get("sire"): stats["sire_found"] += 1
-                if parsed.get("dam"): stats["dam_found"] += 1
-                if parsed.get("birth_year"): stats["by_found"] += 1
-                out_f.write(json.dumps({"horse_id": row["id"], "target_name": row["name"], "target_by": row.get("by"), **parsed}, ensure_ascii=False) + "\n")
-
-    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as ex:
-        list(ex.map(worker, batch))
+        code, page = fetch(url, timeout=8, retry_429=True)
+        stats["attempted"] += 1
+        if code == 200:
+            stats["http_200"] += 1
+            consec_403 = 0
+        elif code == 403:
+            stats["http_403"] += 1
+            consec_403 += 1
+            if consec_403 >= 25:
+                break
+        elif code == 404:
+            stats["http_404"] += 1
+            consec_403 = 0
+        elif code == 429:
+            stats["http_429"] += 1
+        parsed = parse_pedigree_query(page, url) if (code == 200 and page) else None
+        if parsed and row.get("by") and row["by"] > 1920 and parsed.get("birth_year") and abs(row["by"] - parsed["birth_year"]) > 2:
+            c2, p2 = fetch(f"{url}2", timeout=8, retry_429=True)
+            q2 = parse_pedigree_query(p2, f"{url}2") if c2 == 200 and p2 else None
+            if q2 and q2.get("birth_year") and abs(row["by"] - q2["birth_year"]) <= 2:
+                parsed = q2
+            else:
+                parsed = None
+        if parsed and (parsed.get("sire") or parsed.get("dam")):
+            stats["hits"] += 1
+            if parsed.get("sire"): stats["sire_found"] += 1
+            if parsed.get("dam"): stats["dam_found"] += 1
+            if parsed.get("birth_year"): stats["by_found"] += 1
+            out_f.write(json.dumps({"horse_id": row["id"], "target_name": row["name"], "target_by": row.get("by"), **parsed}, ensure_ascii=False) + "\n")
+            out_f.flush()
+        time.sleep(random.uniform(0.22, 0.38))
     return stats
 
 
 def run_vniik_breed(all_targets: list[dict], out_f, breed_num: int, p_start: int, p_end: int) -> dict:
-    by_chip = {}
-    by_name_by = {}
-    by_name = {}
+    by_chip, by_name_by, by_name = {}, {}, {}
     for r in all_targets:
         hid = r.get("id") or r.get("i")
         name = r.get("name_latin") or r.get("name") or r.get("n") or ""
@@ -207,17 +200,13 @@ def run_vniik_breed(all_targets: list[dict], out_f, breed_num: int, p_start: int
             norm_v = re.sub(r"^\d+\s+", "", v_name).strip().upper()
             norm_v = re.sub(r"\s+\d+$", "", norm_v).strip()
             norm_v = re.sub(r"\s*\([A-Z]{2,5}\)\s*$", "", norm_v).strip()
-            matched_ids = []
-            match_type = None
+            matched_ids, match_type = [], None
             if v_chip and v_chip in by_chip:
-                matched_ids = [by_chip[v_chip]["id"]]
-                match_type = "microchip"
+                matched_ids, match_type = [by_chip[v_chip]["id"]], "microchip"
             elif v_by and (norm_v, v_by) in by_name_by:
-                matched_ids = [x["id"] for x in by_name_by[(norm_v, v_by)]]
-                match_type = "name_and_by"
+                matched_ids, match_type = [x["id"] for x in by_name_by[(norm_v, v_by)]], "name_and_by"
             elif norm_v in by_name and len(by_name[norm_v]) == 1 and not by_name[norm_v][0].get("by"):
-                matched_ids = [by_name[norm_v][0]["id"]]
-                match_type = "name_missing_by"
+                matched_ids, match_type = [by_name[norm_v][0]["id"]], "name_missing_by"
 
             if matched_ids:
                 local_matches.append({
@@ -243,16 +232,29 @@ def run_vniik_breed(all_targets: list[dict], out_f, breed_num: int, p_start: int
                 elif m["match_type"] == "name_and_by": stats["exact_name_by_matches"] += 1
                 else: stats["name_only_matches"] += 1
                 out_f.write(json.dumps(m, ensure_ascii=False) + "\n")
+            if local_matches:
+                out_f.flush()
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
         list(ex.map(fetch_page, range(p_start, p_end + 1)))
     return stats
 
 
+VNIIK_RANGES = {
+    "vniik_1a_1": (1, 1, 840),
+    "vniik_1a_2": (1, 841, 1680),
+    "vniik_1a_3": (1, 1681, 2510),
+    "vniik_9_1": (9, 1, 1150),
+    "vniik_9_2": (9, 1151, 2300),
+    "vniik_9_3": (9, 2301, 3454),
+    "vniik_11": (11, 1, 472),
+}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--job", required=True)
-    ap.add_argument("--cohorts", default="external-enrich/targets.json.gz")
+    ap.add_argument("--pq-retry", default="external-enrich/tb_retry.json.gz")
     ap.add_argument("--all-targets", default="external-enrich/all_targets.json.gz")
     ap.add_argument("--outdir", default="external-enrich/out")
     args = ap.parse_args()
@@ -262,27 +264,17 @@ def main():
     summary_path = Path(args.outdir) / f"{args.job}_summary.json"
 
     with open(out_path, "w", encoding="utf-8") as out_f:
-        if args.job.startswith("pq_tb_"):
+        if args.job.startswith("pq_retry_"):
             idx = int(args.job.split("_")[-1])
-            with gzip.open(args.cohorts, "rt", encoding="utf-8") as f:
-                bundle = json.load(f)
-            stats = run_pq_chunk(bundle["tb_priority"], out_f, idx * 1000, 1000)
-        elif args.job == "vniik_6":
+            with gzip.open(args.pq_retry, "rt", encoding="utf-8") as f:
+                rem = json.load(f)
+            chunk = (len(rem) + 5) // 6
+            stats = run_pq_seq(rem, out_f, idx * chunk, chunk)
+        elif args.job in VNIIK_RANGES:
+            bnum, ps, pe = VNIIK_RANGES[args.job]
             with gzip.open(args.all_targets, "rt", encoding="utf-8") as f:
                 all_t = json.load(f)
-            stats = run_vniik_breed(all_t, out_f, 6, 1, 680)
-        elif args.job == "vniik_10":
-            with gzip.open(args.all_targets, "rt", encoding="utf-8") as f:
-                all_t = json.load(f)
-            stats = run_vniik_breed(all_t, out_f, 10, 1, 3205)
-        elif args.job == "vniik_1a":
-            with gzip.open(args.all_targets, "rt", encoding="utf-8") as f:
-                all_t = json.load(f)
-            stats = run_vniik_breed(all_t, out_f, 1, 1, 2510)
-        elif args.job == "vniik_1b":
-            with gzip.open(args.all_targets, "rt", encoding="utf-8") as f:
-                all_t = json.load(f)
-            stats = run_vniik_breed(all_t, out_f, 1, 2511, 5020)
+            stats = run_vniik_breed(all_t, out_f, bnum, ps, pe)
         else:
             raise ValueError(f"Unknown job: {args.job}")
 
