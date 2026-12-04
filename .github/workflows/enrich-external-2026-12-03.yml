@@ -4,9 +4,9 @@ on:
   workflow_dispatch:
     inputs:
       limit:
-        description: "Records or pages per job (e.g. 400 for benchmark wave, 5000 for full)"
+        description: "Records or pages per job (e.g. 500 or 1200)"
         required: false
-        default: "400"
+        default: "500"
       offset:
         description: "Starting offset into target cohort"
         required: false
@@ -28,16 +28,22 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Install curl_cffi for TLS-fingerprinted sources
+        run: pip install --quiet curl_cffi
       - name: Run priority enrichment (${{ matrix.job }})
         run: |
+          LIMIT="${{ github.event.inputs.limit || '500' }}"
+          if [ "${{ matrix.job }}" = "vniik_catalog" ] && [ "$LIMIT" -lt 1200 ]; then
+            LIMIT="1200"
+          fi
           python3 external-enrich/enrich_worker.py \
             --job "${{ matrix.job }}" \
             --offset "${{ github.event.inputs.offset || '0' }}" \
-            --limit "${{ github.event.inputs.limit || '400' }}"
+            --limit "$LIMIT"
       - name: Upload enrichment artifact
         uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: enrich-${{ matrix.job }}-o${{ github.event.inputs.offset || '0' }}-l${{ github.event.inputs.limit || '400' }}
+          name: enrich-${{ matrix.job }}-o${{ github.event.inputs.offset || '0' }}-l${{ github.event.inputs.limit || '500' }}
           path: external-enrich/out/
           retention-days: 30
