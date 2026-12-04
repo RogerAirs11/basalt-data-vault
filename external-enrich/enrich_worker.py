@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Priority-ordered external equine enrichment scraper for GitHub Actions."""
+"""Priority-ordered external equine enrichment scraper for GitHub Actions (Wave 2: curl_cffi + fixed parsers)."""
 import argparse
 import gzip
 import html as html_mod
@@ -8,37 +8,44 @@ import os
 import random
 import re
 import time
-import urllib.error
 import urllib.parse
-import urllib.request
 from pathlib import Path
 
+try:
+    from curl_cffi import requests as cffi_requests
+    HAS_CFFI = True
+except Exception:
+    import urllib.request
+    import urllib.error
+    HAS_CFFI = False
+
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+SESSION = cffi_requests.Session(impersonate="chrome") if HAS_CFFI else None
 
 
-def fetch(url: str, timeout: int = 18, retries: int = 2) -> str | None:
+def fetch(url: str, timeout: int = 20, retries: int = 2) -> tuple[int, str | None]:
     for attempt in range(retries + 1):
         try:
-            req = urllib.request.Request(url, headers={
-                "User-Agent": UA,
-                "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
-                "Accept-Language": "en-US,en;q=0.9",
-            })
-            with urllib.request.urlopen(req, timeout=timeout) as resp:
-                return resp.read().decode("utf-8", errors="replace")
-        except urllib.error.HTTPError as e:
-            if e.code in (404, 410):
-                return None
-            if e.code in (429, 500, 502, 503, 504) and attempt < retries:
-                time.sleep(1.5 * (attempt + 1) + random.uniform(0.2, 0.8))
-                continue
-            return None
+            if HAS_CFFI:
+                r = SESSION.get(url, timeout=timeout, allow_redirects=True)
+                if r.status_code == 200:
+                    return 200, r.text
+                if r.status_code in (404, 410):
+                    return r.status_code, None
+                if r.status_code in (403, 429, 500, 502, 503, 504) and attempt < retries:
+                    time.sleep(1.5 * (attempt + 1) + random.uniform(0.2, 0.8))
+                    continue
+                return r.status_code, None
+            else:
+                req = urllib.request.Request(url, headers={"User-Agent": UA})
+                with urllib.request.urlopen(req, timeout=timeout) as resp:
+                    return resp.status, resp.read().decode("utf-8", errors="replace")
         except Exception:
             if attempt < retries:
-                time.sleep(1.0 + random.uniform(0.2, 0.6))
+                time.sleep(1.2 + random.uniform(0.2, 0.6))
                 continue
-            return None
-    return None
+            return 0, None
+    return 0, None
 
 
 def strip_tags(s: str) -> str:
@@ -69,15 +76,17 @@ def slug_plus(name: str) -> str:
 
 
 def parse_sporthorse_data(page: str, url: str) -> dict | None:
-    if not page or ("Horse Breeding and Performance Results" not in page and "Pedigree Chart by SporthorseData" not in page):
+    if not page:
         return None
-    if "Page not found" in page or "Access denied" in page:
+    if "Horse Breeding and Performance Results" not in page and "Pedigree Chart by SporthorseData" not in page:
+        return None
+    if "Page not found" in page:
         return None
 
     def grab_field(label: str) -> str | None:
-        m = re.search(rf"{re.escape(label)}:\s*</div>\s*<div[^>]*>([\s\S]*?)</div>", page, re.I)
+        m = re.search(rf"{re.escape(label)}:[\s\S]{{0,180}}?<div[^>]*class=\"field-item[^\"]*\"[^>]*>([\s\S]*?)</div>", page, re.I)
         if not m:
-            m = re.search(rf"{re.escape(label)}:[\s\S]{{0,120}}?<div[^>]*class=\"field-item[^\"]*\"[^>]*>([\s\S]*?)</div>", page, re.I)
+            m = re.search(rf"{re.escape(label)}:\s*</div>\s*<div[^>]*>([\s\S]*?)</div>", page, re.I)
         if not m:
             return None
         val = strip_tags(m.group(1))
@@ -86,7 +95,6 @@ def parse_sporthorse_data(page: str, url: str) -> dict | None:
     h1_m = re.search(r"<h1[^>]*>([\s\S]*?)</h1>", page, re.I)
     title = strip_tags(h1_m.group(1)) if h1_m else None
 
-    # Parse overview sentence for sire/dam/dob/country
     ov_m = re.search(r"Overview:</strong>([\s\S]*?)</p>", page, re.I)
     ov = strip_tags(ov_m.group(1)) if ov_m else ""
     sire = None
@@ -94,32 +102,25 @@ def parse_sporthorse_data(page: str, url: str) -> dict | None:
     m_par = re.search(r"sired by\s+(.+?)\s*\(\d{4}\)\s+out of the mare\s+(.+?)\s*\(\d{4}\)", ov, re.I)
     if m_par:
         sire, dam = m_par.group(1).strip(), m_par.group(2).strip()
+    if not sire or not dam:
+        m_s = re.search(r"sired by\s+(.+?)(?:\s*\(\d{4}\))?\s+out of", ov, re.I)
+        m_d = re.search(r"out of the mare\s+(.+?)(?:\s*\(\d{4}\)|\s+from|\.)", ov, re.I)
+        if m_s: sire = m_s.group(1).strip()
+        if m_d: dam = m_d.group(1).strip()
 
-    ueln = None
-    m_ueln = re.search(r"UELN Number:\s*</td>\s*<td[^>]*>([^<]+)</td>", page, re.I)
-    if m_ueln:
-        v = strip_tags(m_ueln.group(1))
-        if v.lower() != "unknown":
-            ueln = v
-    fei = None
-    m_fei = re.search(r"International FEI Registration Number:\s*</td>\s*<td[^>]*>([^<]+)</td>", page, re.I)
-    if m_fei:
-        v = strip_tags(m_fei.group(1))
-        if v.lower() != "unknown":
-            fei = v
-    chip = None
-    m_chip = re.search(r"Microchip ID Number:\s*</td>\s*<td[^>]*>([^<]+)</td>", page, re.I)
-    if m_chip:
-        v = strip_tags(m_chip.group(1))
-        if v.lower() != "unknown":
-            chip = v
+    def grab_td(label: str) -> str | None:
+        m = re.search(rf"{re.escape(label)}:\s*</strong>\s*</td>\s*<td[^>]*>([^<]+)</td>", page, re.I)
+        if not m:
+            m = re.search(rf"{re.escape(label)}:[\s\S]{{0,60}}?</td>\s*<td[^>]*>([^<]+)</td>", page, re.I)
+        if not m:
+            return None
+        v = strip_tags(m.group(1))
+        return v if v and v.lower() != "unknown" else None
 
-    # Fallback from pedigree table first two links if overview didn't match
-    ped_m = re.search(r"Pedigree Chart by SporthorseData([\s\S]*?)</table>", page, re.I)
-    if ped_m and (not sire or not dam):
-        links = re.findall(r"<a[^>]+href=\"/pedigree/[^\"]+\"[^>]*>([\s\S]*?)</a>", ped_m.group(1), re.I)
-        cleaned = [strip_tags(x).split(" ")[0:4] for x in links]
-        # Usually sire is first td link in row 1, dam in lower half; keep overview as primary
+    ueln = grab_td("UELN Number")
+    fei = grab_td("International FEI Registration Number")
+    chip = grab_td("Microchip ID Number")
+    sb_reg = grab_td("Studbook Registration Number")
 
     return {
         "source": "sporthorse-data",
@@ -134,6 +135,7 @@ def parse_sporthorse_data(page: str, url: str) -> dict | None:
         "ueln": ueln,
         "fei_no": fei,
         "microchip": chip,
+        "studbook_reg": sb_reg,
         "sire": sire,
         "dam": dam,
         "breeder": grab_field("Breeder"),
@@ -142,45 +144,44 @@ def parse_sporthorse_data(page: str, url: str) -> dict | None:
 
 
 def parse_pedigree_online(page: str, url: str, source: str) -> dict | None:
-    """Parser for allbreedpedigree.com & pedigreequery.com HTML."""
+    """Parser for allbreedpedigree.com & pedigreequery.com using data-g='1' & clickMenu."""
     if not page:
         return None
-    if "is not in our database" in page or "No horses matched" in page or "Search Results" in page and "Pedigree" not in page:
+    if "is not in our database" in page or "No horses matched" in page:
         return None
-    # Main header line usually has bold horse name + breed + year
+    if "data-g='1'" not in page and 'data-g="1"' not in page and "rowspan=16" not in page.lower():
+        return None
+
+    # Primary: data-g='1' cells (exact Sire and Dam in order!)
+    g1_cells = re.findall(r"<td[^>]*data-g=[\"']1[\"'][^>]*>([\s\S]*?)</td>", page, re.I)
+    if len(g1_cells) < 2:
+        g1_cells = re.findall(r"<td[^>]*rowspan=[\"']?16[\"']?[^>]*>([\s\S]*?)</td>", page, re.I)
+
+    def cell_name(cell: str) -> str | None:
+        m = re.search(r"<a[^>]+class=[\"']horseName[\"'][^>]*>([\s\S]*?)</a>", cell, re.I)
+        if not m:
+            m = re.search(r"<a[^>]+href=[\"'][^\"']+[\"'][^>]*>([\s\S]*?)</a>", cell, re.I)
+        return strip_tags(m.group(1)) if m else None
+
+    sire = cell_name(g1_cells[0]) if len(g1_cells) >= 1 else None
+    dam = cell_name(g1_cells[1]) if len(g1_cells) >= 2 else None
+
+    # Subject header block (between subjectinfo / font size=+2)
     text = strip_tags(page)
-    if "Horse:" not in page and "PEDIGREE" not in text.upper():
-        return None
-
-    # Extract header block near top of pedigree
-    m_hdr = re.search(r"<font[^>]*size=[\"']?\+?2[\"']?[^>]*><b>([^<]+)</b></font>([\s\S]{0,500}?)(?:<table|<br><br>)", page, re.I)
-    if not m_hdr:
-        # fallback plain regex in stripped text
-        m_t = re.search(r"Horse:\s*[^\n]+?\s+([A-Z0-9' .-]{2,60})\s+(?:\([A-Z]{2,4}\)\s+)?([a-z/]+\.\s+[A-Z],\s+(?:[A-Z ]+,\s+)?\d{4})", text)
-        if not m_t:
-            return None
-
-    # Extract direct links from pedigree table (first cell = subject, 2nd cell = sire, half-way = dam)
-    # In allbreedpedigree/pedigreequery, each cell has <td rowspan=16 ...><a href=...>SIRE</a>
-    sire = None
-    dam = None
-    r16 = re.findall(r"<td[^>]*rowspan=[\"']?16[\"']?[^>]*>([\s\S]*?)</td>", page, re.I)
-    if len(r16) >= 2:
-        def first_link_name(cell: str) -> str | None:
-            lm = re.search(r"<a[^>]+href=[\"'][^\"']+[\"'][^>]*>([\s\S]*?)</a>", cell, re.I)
-            return strip_tags(lm.group(1)) if lm else None
-        sire = first_link_name(r16[0])
-        dam = first_link_name(r16[1])
-
-    # Extract year, breed, color, sex, reg numbers from text header
     by = None
-    m_by = re.search(r"\b(18\d{2}|19\d{2}|20[0-2]\d)\b", text[:2500])
-    if m_by:
-        by = int(m_by.group(1))
-    reg_m = re.findall(r"\b((?:AHR|BAPS|QASB|PASB|GASB|AVS|ITSB|RASB|SBFAR|SBA|CAHR|AHSB|UAE|WAHO|UELN)\s*[#*]?\s*[A-Z0-9/-]+)", text[:3000])
-    owner_m = re.search(r"Owner:\s*([^;\n]{2,80}?)(?:Breeder:|State Bred:|Foaled|$)", text[:3000])
-    breeder_m = re.search(r"Breeder:\s*([^;\n]{2,80}?)(?:State Bred:|Foaled|Winnings|Show Record|$)", text[:3000])
-    foaled_m = re.search(r"Foaled\s+([A-Za-z]+\s+\d{1,2},\s+\d{4}|\d{4})", text[:3000])
+    # Match line like "MARISHA APAL b. F, ARABIAN, 2006" or "BELONG TO ME (USA) b. H, 1989"
+    m_sub = re.search(r"([A-Z0-9' .-]{2,60})\s*(?:\(([A-Z]{2,4})\))?\s+(?:[a-z/]+\.\s+)?([MFHGCS]),\s*(?:([A-Z ]+),\s*)?(\d{4})\b", text[:3500])
+    subj_country = None
+    subj_breed = None
+    if m_sub:
+        subj_country = m_sub.group(2)
+        subj_breed = m_sub.group(4).strip() if m_sub.group(4) else None
+        by = int(m_sub.group(5))
+
+    reg_m = re.findall(r"\b((?:AHR|BAPS|QASB|PASB|GASB|AVS|ITSB|RASB|SBFAR|SBA|CAHR|AHSB|UAE|WAHO|UELN)\s*[#*]?\s*[A-Z0-9/-]+)", text[:4000])
+    owner_m = re.search(r"Owner:\s*([^;\n]{2,80}?)(?:Breeder:|State Bred:|Foaled|$)", text[:4000])
+    breeder_m = re.search(r"Breeder:\s*([^;\n]{2,80}?)(?:State Bred:|Foaled|Winnings|Show Record|$)", text[:4000])
+    foaled_m = re.search(r"Foaled\s+([A-Za-z]+\s+\d{1,2},\s+\d{4}|\d{4})", text[:4000])
 
     if not sire and not dam and not reg_m:
         return None
@@ -188,6 +189,8 @@ def parse_pedigree_online(page: str, url: str, source: str) -> dict | None:
         "source": source,
         "url": url,
         "birth_year": by,
+        "country": subj_country,
+        "breed": subj_breed,
         "foaled": foaled_m.group(1).strip() if foaled_m else None,
         "sire": sire,
         "dam": dam,
@@ -197,35 +200,75 @@ def parse_pedigree_online(page: str, url: str, source: str) -> dict | None:
     }
 
 
+def search_arabianessence(name: str, target_by: int | None) -> dict | None:
+    q = urllib.parse.quote_plus(clean_horse_name(name))
+    code, page = fetch(f"https://www.arabianessence.tv/horses/?name={q}")
+    if code != 200 or not page:
+        return None
+    # Find candidate links /horses/<slug>/<id>/
+    cards = re.findall(r'<a[^>]+href="(https://www\.arabianessence\.tv/horses/[^"]+/\d+/)"[^>]*>([\s\S]*?)</a>', page, re.I)
+    if not cards:
+        return None
+    cname = clean_horse_name(name).upper()
+    best_url = None
+    for href, inner in cards[:8]:
+        t = strip_tags(inner).upper()
+        if cname in t:
+            best_url = href
+            break
+    if not best_url:
+        return None
+    code2, dpage = fetch(best_url)
+    if code2 != 200 or not dpage:
+        return None
+    m = re.search(r'<h2 class="heading">([^<]+)</h2>[\s\S]{0,400}?\(\s*([^)]+?)\s+x\s+([^)]+?)\s*\)([\s\S]{0,300}?)<div', dpage, re.I)
+    if not m:
+        return None
+    meta_txt = strip_tags(m.group(4))
+    by_m = re.search(r"\b(19\d{2}|20[0-2]\d)\b", meta_txt)
+    by = int(by_m.group(1)) if by_m else None
+    if target_by and target_by > 1920 and by and abs(by - target_by) > 2:
+        return None
+    return {
+        "source": "arabianessence",
+        "url": best_url,
+        "matched_name": strip_tags(m.group(1)),
+        "sire": strip_tags(m.group(2)),
+        "dam": strip_tags(m.group(3)),
+        "birth_year": by,
+        "meta": meta_txt,
+    }
+
+
 def run_sport_fei(targets: list[dict], out_f, limit: int, offset: int) -> dict:
     batch = targets[offset: offset + limit]
-    stats = {"attempted": 0, "sporthorse_hits": 0, "fei_hits": 0, "ueln_found": 0, "sire_found": 0, "breed_found": 0}
+    stats = {"attempted": 0, "http_200": 0, "http_403": 0, "sporthorse_hits": 0, "fei_hits": 0, "ueln_found": 0, "sire_found": 0, "breed_found": 0}
     for row in batch:
         stats["attempted"] += 1
         slug = slug_dash(row["name"])
         if not slug:
             continue
         url = f"https://sporthorse-data.com/pedigree/{slug}"
-        page = fetch(url)
+        code, page = fetch(url)
+        if code == 200:
+            stats["http_200"] += 1
+        elif code == 403:
+            stats["http_403"] += 1
         parsed = parse_sporthorse_data(page, url) if page else None
         if parsed and (parsed.get("sire") or parsed.get("ueln") or parsed.get("breed") or parsed.get("fei_no")):
             stats["sporthorse_hits"] += 1
-            if parsed.get("ueln"):
-                stats["ueln_found"] += 1
-            if parsed.get("sire"):
-                stats["sire_found"] += 1
-            if parsed.get("breed"):
-                stats["breed_found"] += 1
-            if parsed.get("fei_no"):
-                stats["fei_hits"] += 1
+            if parsed.get("ueln"): stats["ueln_found"] += 1
+            if parsed.get("sire"): stats["sire_found"] += 1
+            if parsed.get("breed"): stats["breed_found"] += 1
+            if parsed.get("fei_no"): stats["fei_hits"] += 1
             out_f.write(json.dumps({"horse_id": row["id"], "target_name": row["name"], "target_breed": row["breed"], **parsed}, ensure_ascii=False) + "\n")
-        time.sleep(random.uniform(0.25, 0.45))
+        time.sleep(random.uniform(0.35, 0.65))
     return stats
 
 
 def run_pedigree_online(targets: list[dict], out_f, limit: int, offset: int, primary: str) -> dict:
     batch = targets[offset: offset + limit]
-    stats = {"attempted": 0, "hits": 0, "sire_found": 0, "dam_found": 0, "reg_found": 0, "by_found": 0}
+    stats = {"attempted": 0, "http_200": 0, "http_403": 0, "hits": 0, "ae_hits": 0, "sire_found": 0, "dam_found": 0, "reg_found": 0, "by_found": 0}
     base = "https://www.allbreedpedigree.com" if primary == "allbreed" else "https://www.pedigreequery.com"
     for row in batch:
         stats["attempted"] += 1
@@ -233,26 +276,43 @@ def run_pedigree_online(targets: list[dict], out_f, limit: int, offset: int, pri
         if not sp:
             continue
         url = f"{base}/{sp}"
-        page = fetch(url)
+        code, page = fetch(url)
+        if code == 200:
+            stats["http_200"] += 1
+        elif code == 403:
+            stats["http_403"] += 1
         parsed = parse_pedigree_online(page, url, primary) if page else None
+        # Check birth_year sanity if both target and scraped have real birth_year
+        if parsed and row.get("by") and row["by"] > 1920 and parsed.get("birth_year") and abs(row["by"] - parsed["birth_year"]) > 2:
+            # Try suffix '2' for homonyms
+            code2, page2 = fetch(f"{url}2")
+            p2 = parse_pedigree_online(page2, f"{url}2", primary) if page2 else None
+            if p2 and p2.get("birth_year") and abs(row["by"] - p2["birth_year"]) <= 2:
+                parsed = p2
+            else:
+                parsed = None
         if parsed and (parsed.get("sire") or parsed.get("dam")):
             stats["hits"] += 1
-            if parsed.get("sire"):
-                stats["sire_found"] += 1
-            if parsed.get("dam"):
-                stats["dam_found"] += 1
-            if parsed.get("regs"):
-                stats["reg_found"] += 1
-            if parsed.get("birth_year"):
-                stats["by_found"] += 1
+            if parsed.get("sire"): stats["sire_found"] += 1
+            if parsed.get("dam"): stats["dam_found"] += 1
+            if parsed.get("regs"): stats["reg_found"] += 1
+            if parsed.get("birth_year"): stats["by_found"] += 1
             out_f.write(json.dumps({"horse_id": row["id"], "target_name": row["name"], "target_by": row["by"], **parsed}, ensure_ascii=False) + "\n")
-        time.sleep(random.uniform(0.35, 0.65))
+        elif primary == "allbreed":
+            ae = search_arabianessence(row["name"], row.get("by"))
+            if ae:
+                stats["hits"] += 1
+                stats["ae_hits"] += 1
+                if ae.get("sire"): stats["sire_found"] += 1
+                if ae.get("dam"): stats["dam_found"] += 1
+                out_f.write(json.dumps({"horse_id": row["id"], "target_name": row["name"], "target_by": row["by"], **ae}, ensure_ascii=False) + "\n")
+        time.sleep(random.uniform(0.35, 0.7))
     return stats
 
 
 def run_vniik_catalog(turk_targets: list[dict], out_f, max_pages: int) -> dict:
-    # Build lookup maps from our Turkoman gap cohort
     by_chip = {}
+    by_name_by = {}
     by_name = {}
     for r in turk_targets:
         if r.get("chip") and r["chip"] not in ("0", ""):
@@ -260,12 +320,14 @@ def run_vniik_catalog(turk_targets: list[dict], out_f, max_pages: int) -> dict:
         cn = clean_horse_name(r["name"]).upper()
         if cn:
             by_name.setdefault(cn, []).append(r)
+            if r.get("by"):
+                by_name_by.setdefault((cn, int(r["by"])), []).append(r)
 
-    stats = {"pages_fetched": 0, "vniik_rows": 0, "chip_matches": 0, "name_matches": 0}
+    stats = {"pages_fetched": 0, "vniik_rows": 0, "chip_matches": 0, "exact_name_by_matches": 0, "name_only_matches": 0}
     for page_num in range(1, max_pages + 1):
         url = f"https://www.base.ruhorses.ru/horses/8/en?page={page_num}"
-        page = fetch(url)
-        if not page:
+        code, page = fetch(url)
+        if code != 200 or not page:
             break
         stats["pages_fetched"] += 1
         rows_html = re.findall(r"<tr[^>]*>([\s\S]*?)</tr>", page, re.I)
@@ -278,7 +340,8 @@ def run_vniik_catalog(turk_targets: list[dict], out_f, max_pages: int) -> dict:
             v_name = strip_tags(name_cell)
             v_color = strip_tags(tds[1])
             v_sex = strip_tags(tds[2])
-            v_by = strip_tags(tds[3])
+            v_by_str = strip_tags(tds[3])
+            v_by = int(v_by_str) if v_by_str.isdigit() else None
             v_chip = strip_tags(tds[4])
             v_sire = strip_tags(tds[5])
             v_dam = strip_tags(tds[6])
@@ -295,12 +358,16 @@ def run_vniik_catalog(turk_targets: list[dict], out_f, max_pages: int) -> dict:
                 matched_ids = [by_chip[v_chip]["id"]]
                 match_type = "microchip"
                 stats["chip_matches"] += 1
-            elif norm_v in by_name:
-                matched_ids = [x["id"] for x in by_name[norm_v]]
-                match_type = "name"
-                stats["name_matches"] += 1
-            # Write all matched rows (and catalog sample)
-            if matched_ids or page_num <= 20:
+            elif v_by and (norm_v, v_by) in by_name_by:
+                matched_ids = [x["id"] for x in by_name_by[(norm_v, v_by)]]
+                match_type = "name_and_by"
+                stats["exact_name_by_matches"] += 1
+            elif norm_v in by_name and len(by_name[norm_v]) == 1 and not by_name[norm_v][0].get("by"):
+                matched_ids = [by_name[norm_v][0]["id"]]
+                match_type = "name_missing_by"
+                stats["name_only_matches"] += 1
+
+            if matched_ids:
                 out_f.write(json.dumps({
                     "source": "vniik",
                     "matched_horse_ids": matched_ids,
@@ -309,14 +376,14 @@ def run_vniik_catalog(turk_targets: list[dict], out_f, max_pages: int) -> dict:
                     "v_name": v_name,
                     "color": v_color,
                     "sex": v_sex,
-                    "birth_year": int(v_by) if v_by.isdigit() else None,
+                    "birth_year": v_by,
                     "microchip": v_chip or None,
                     "sire": v_sire or None,
                     "dam": v_dam or None,
                     "breed": v_breed or None,
                     "breeder": v_breeder or None,
                 }, ensure_ascii=False) + "\n")
-        time.sleep(random.uniform(0.2, 0.4))
+        time.sleep(random.uniform(0.15, 0.3))
     return stats
 
 
@@ -339,7 +406,6 @@ def main():
         if args.job == "sport_fei":
             stats = run_sport_fei(bundle["sport_and_legally_imported"], out_f, args.limit, args.offset)
         elif args.job == "arabian_pedigree":
-            # Include legally Imported (many are Polish/French Arabians!) + arabian_priority
             combined = [x for x in bundle["sport_and_legally_imported"] if x["breed"] == "legally Imported"] + bundle["arabian_priority"]
             stats = run_pedigree_online(combined, out_f, args.limit, args.offset, "allbreed")
         elif args.job == "tb_pedigree":
@@ -347,8 +413,8 @@ def main():
         elif args.job == "vniik_catalog":
             stats = run_vniik_catalog(bundle["turkoman_gap"], out_f, max_pages=min(args.limit, 1200))
 
-    summary_path.write_text(json.dumps({"job": args.job, "offset": args.offset, "limit": args.limit, **stats}, indent=2))
-    print(json.dumps({"job": args.job, **stats}))
+    summary_path.write_text(json.dumps({"job": args.job, "has_cffi": HAS_CFFI, "offset": args.offset, "limit": args.limit, **stats}, indent=2))
+    print(json.dumps({"job": args.job, "has_cffi": HAS_CFFI, **stats}))
 
 
 if __name__ == "__main__":
