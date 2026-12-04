@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Wave 4: chunked VNIIK (Breeds 1/9/11) + sequential 429-safe PedigreeQuery retry."""
+"""Wave 5: VNIIK Breed 9 (1..1150) + remaining 2,033 tb_priority PedigreeQuery chunks."""
 import argparse
 import concurrent.futures
 import gzip
@@ -90,6 +90,11 @@ def parse_pedigree_query(page: str, url: str) -> dict | None:
     owner_m = re.search(r"Owner:\s*([^;\n]{2,80}?)(?:Breeder:|State Bred:|Foaled|$)", text[:4000])
     breeder_m = re.search(r"Breeder:\s*([^;\n]{2,80}?)(?:State Bred:|Foaled|Winnings|Show Record|$)", text[:4000])
     foaled_m = re.search(r"Foaled\s+([A-Za-z]+\s+\d{1,2},\s+\d{4}|\d{4})", text[:4000])
+    foaled = foaled_m.group(1).strip() if foaled_m else None
+    if not by and foaled:
+        ym = re.search(r"\b(1[89]\d{2}|20[0-2]\d)\b", foaled)
+        if ym:
+            by = int(ym.group(1))
 
     if not sire and not dam and not reg_m:
         return None
@@ -98,7 +103,7 @@ def parse_pedigree_query(page: str, url: str) -> dict | None:
         "url": url,
         "birth_year": by,
         "country": subj_country,
-        "foaled": foaled_m.group(1).strip() if foaled_m else None,
+        "foaled": foaled,
         "sire": sire,
         "dam": dam,
         "regs": reg_m[:8],
@@ -241,20 +246,15 @@ def run_vniik_breed(all_targets: list[dict], out_f, breed_num: int, p_start: int
 
 
 VNIIK_RANGES = {
-    "vniik_1a_1": (1, 1, 840),
-    "vniik_1a_2": (1, 841, 1680),
-    "vniik_1a_3": (1, 1681, 2510),
-    "vniik_9_1": (9, 1, 1150),
-    "vniik_9_2": (9, 1151, 2300),
-    "vniik_9_3": (9, 2301, 3454),
-    "vniik_11": (11, 1, 472),
+    "vniik_9_1a": (9, 1, 575),
+    "vniik_9_1b": (9, 576, 1150),
 }
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--job", required=True)
-    ap.add_argument("--pq-retry", default="external-enrich/tb_retry.json.gz")
+    ap.add_argument("--pq-w5", default="external-enrich/tb_w5.json.gz")
     ap.add_argument("--all-targets", default="external-enrich/all_targets.json.gz")
     ap.add_argument("--outdir", default="external-enrich/out")
     args = ap.parse_args()
@@ -264,11 +264,11 @@ def main():
     summary_path = Path(args.outdir) / f"{args.job}_summary.json"
 
     with open(out_path, "w", encoding="utf-8") as out_f:
-        if args.job.startswith("pq_retry_"):
+        if args.job.startswith("pq_w5_"):
             idx = int(args.job.split("_")[-1])
-            with gzip.open(args.pq_retry, "rt", encoding="utf-8") as f:
+            with gzip.open(args.pq_w5, "rt", encoding="utf-8") as f:
                 rem = json.load(f)
-            chunk = (len(rem) + 5) // 6
+            chunk = (len(rem) + 7) // 8
             stats = run_pq_seq(rem, out_f, idx * chunk, chunk)
         elif args.job in VNIIK_RANGES:
             bnum, ps, pe = VNIIK_RANGES[args.job]
