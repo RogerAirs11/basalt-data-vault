@@ -160,11 +160,10 @@ def run_vniik_breed(all_targets: list[dict], out_f, breed_num: int, p_start: int
     by_name_by = {}
     by_name = {}
     for r in all_targets:
-        # all_targets uses compact keys or cohort keys
         hid = r.get("id") or r.get("i")
-        name = r.get("name") or r.get("n") or ""
-        by = r.get("by")
-        chip = r.get("chip") or r.get("c")
+        name = r.get("name_latin") or r.get("name") or r.get("n") or ""
+        by = r.get("birth_year") if r.get("birth_year") is not None else r.get("by")
+        chip = r.get("microchip_no") or r.get("chip") or r.get("c")
         item = {"id": hid, "name": name, "by": by, "chip": chip}
         if chip and str(chip) not in ("0", ""):
             by_chip[str(chip).strip()] = item
