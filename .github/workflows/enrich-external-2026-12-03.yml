@@ -6,7 +6,7 @@ on:
       wave:
         description: "Wave label"
         required: false
-        default: "wave3"
+        default: "wave4"
 
 jobs:
   enrich:
@@ -15,7 +15,20 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        job: [pq_tb_0, pq_tb_1, pq_tb_2, pq_tb_3, vniik_6, vniik_10, vniik_1a, vniik_1b]
+        job:
+          - vniik_1a_1
+          - vniik_1a_2
+          - vniik_1a_3
+          - vniik_9_1
+          - vniik_9_2
+          - vniik_9_3
+          - vniik_11
+          - pq_retry_0
+          - pq_retry_1
+          - pq_retry_2
+          - pq_retry_3
+          - pq_retry_4
+          - pq_retry_5
     steps:
       - uses: actions/checkout@v4
         with:
