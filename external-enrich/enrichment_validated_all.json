@@ -1,16 +1,14 @@
 {
   "stats": {
-    "files_read": 25,
-    "raw_rows": 5532,
-    "rejected_conflict": 651,
-    "matched_horses": 1212,
+    "waves": "2..5",
+    "matched_horses": 1351,
     "field_counts": {
       "microchip_no": 25,
-      "father_id": 812,
-      "mother_id": 249,
-      "birth_year": 473,
-      "color_desc": 41,
-      "breed_desc": 20
+      "father_id": 920,
+      "mother_id": 275,
+      "birth_year": 518,
+      "color_desc": 46,
+      "breed_desc": 21
     }
   },
   "updates": [
@@ -769,6 +767,23 @@
       ]
     },
     {
+      "horse_id": 27338,
+      "fields": {
+        "father_id": 46320
+      },
+      "sources": [
+        "vniik_6"
+      ],
+      "details": [
+        [
+          "father_id",
+          "46320 (Koheilan)",
+          "vniik_6",
+          "https://www.base.ruhorses.ru/horse/814499/card/en"
+        ]
+      ]
+    },
+    {
       "horse_id": 27359,
       "fields": {
         "father_id": 101609
@@ -1164,6 +1179,24 @@
       ]
     },
     {
+      "horse_id": 27819,
+      "fields": {
+        "father_id": 10018668
+      },
+      "sources": [
+        "pedigreequery",
+        "vniik_1"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10018668 (DONATELLO II (FR))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/crepello"
+        ]
+      ]
+    },
+    {
       "horse_id": 27834,
       "fields": {
         "father_id": 27920
@@ -1321,6 +1354,23 @@
       ]
     },
     {
+      "horse_id": 27910,
+      "fields": {
+        "birth_year": 1907
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1907",
+          "pedigreequery",
+          "https://www.pedigreequery.com/sweep"
+        ]
+      ]
+    },
+    {
       "horse_id": 27924,
       "fields": {
         "father_id": 10016730
@@ -1351,6 +1401,30 @@
           "200911 (ELDORET (USA))",
           "vniik_1",
           "https://www.base.ruhorses.ru/horse/785685/card/en"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28045,
+      "fields": {
+        "birth_year": 1999,
+        "father_id": 34897
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1999",
+          "pedigreequery",
+          "https://www.pedigreequery.com/rakti"
+        ],
+        [
+          "father_id",
+          "34897 (POLISH  PRECEDENT (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/rakti"
         ]
       ]
     },
@@ -1392,6 +1466,23 @@
           "1978",
           "vniik_6",
           "https://www.base.ruhorses.ru/horse/818242/card/en"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28153,
+      "fields": {
+        "birth_year": 1920
+      },
+      "sources": [
+        "vniik_9"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1920",
+          "vniik_9",
+          "https://www.base.ruhorses.ru/horse/934271/card/en"
         ]
       ]
     },
@@ -1546,6 +1637,23 @@
           "10016149 (PESNIAR (RU))",
           "vniik_6",
           "https://www.base.ruhorses.ru/horse/814973/card/en"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28284,
+      "fields": {
+        "birth_year": 2025
+      },
+      "sources": [
+        "vniik_9"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "2025",
+          "vniik_9",
+          "https://www.base.ruhorses.ru/horse/1378908/card/en"
         ]
       ]
     },
@@ -1971,7 +2079,8 @@
       "horse_id": 29238,
       "fields": {
         "birth_year": 1995,
-        "father_id": 27484
+        "father_id": 27484,
+        "mother_id": 46802
       },
       "sources": [
         "vniik_6"
@@ -1986,6 +2095,12 @@
         [
           "father_id",
           "27484 (NIKEL (SU))",
+          "vniik_6",
+          "https://www.base.ruhorses.ru/horse/815712/card/en"
+        ],
+        [
+          "mother_id",
+          "46802 (PURGA (RU))",
           "vniik_6",
           "https://www.base.ruhorses.ru/horse/815712/card/en"
         ]
@@ -2387,9 +2502,11 @@
     {
       "horse_id": 29779,
       "fields": {
-        "birth_year": 1956
+        "birth_year": 1956,
+        "father_id": 10018985
       },
       "sources": [
+        "pedigreequery",
         "vniik_1"
       ],
       "details": [
@@ -2398,6 +2515,12 @@
           "1956",
           "vniik_1",
           "https://www.base.ruhorses.ru/horse/802494/card/en"
+        ],
+        [
+          "father_id",
+          "10018985 (VANDALE (FR))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/la+vagabonde"
         ]
       ]
     },
@@ -3583,6 +3706,30 @@
       ]
     },
     {
+      "horse_id": 29900,
+      "fields": {
+        "birth_year": 1976,
+        "father_id": 34750
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1976",
+          "pedigreequery",
+          "https://www.pedigreequery.com/six+crowns"
+        ],
+        [
+          "father_id",
+          "34750 (SECRETARIAT (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/six+crowns"
+        ]
+      ]
+    },
+    {
       "horse_id": 29901,
       "fields": {
         "birth_year": 1972,
@@ -3882,7 +4029,8 @@
     {
       "horse_id": 29929,
       "fields": {
-        "birth_year": 1951
+        "birth_year": 1951,
+        "father_id": 10018776
       },
       "sources": [
         "pedigreequery"
@@ -3891,6 +4039,12 @@
         [
           "birth_year",
           "1951",
+          "pedigreequery",
+          "https://www.pedigreequery.com/wyresdale"
+        ],
+        [
+          "father_id",
+          "10018776 (CHANTEUR II (FR))",
           "pedigreequery",
           "https://www.pedigreequery.com/wyresdale"
         ]
@@ -3958,6 +4112,23 @@
           "1987",
           "pedigreequery",
           "https://www.pedigreequery.com/fifa"
+        ]
+      ]
+    },
+    {
+      "horse_id": 30038,
+      "fields": {
+        "birth_year": 1991
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1991",
+          "pedigreequery",
+          "https://www.pedigreequery.com/flower+delivery"
         ]
       ]
     },
@@ -4239,6 +4410,74 @@
       ]
     },
     {
+      "horse_id": 34011,
+      "fields": {
+        "birth_year": 1991
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1991",
+          "pedigreequery",
+          "https://www.pedigreequery.com/do+you"
+        ]
+      ]
+    },
+    {
+      "horse_id": 34015,
+      "fields": {
+        "birth_year": 1984
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1984",
+          "pedigreequery",
+          "https://www.pedigreequery.com/echoing"
+        ]
+      ]
+    },
+    {
+      "horse_id": 34016,
+      "fields": {
+        "birth_year": 1990
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1990",
+          "pedigreequery",
+          "https://www.pedigreequery.com/elizabeth+bay"
+        ]
+      ]
+    },
+    {
+      "horse_id": 34018,
+      "fields": {
+        "birth_year": 2001
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "2001",
+          "pedigreequery",
+          "https://www.pedigreequery.com/faloise"
+        ]
+      ]
+    },
+    {
       "horse_id": 34025,
       "fields": {
         "birth_year": 1993
@@ -4252,6 +4491,74 @@
           "1993",
           "vniik_1",
           "https://www.base.ruhorses.ru/horse/1296178/card/en"
+        ]
+      ]
+    },
+    {
+      "horse_id": 34027,
+      "fields": {
+        "birth_year": 1993
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1993",
+          "pedigreequery",
+          "https://www.pedigreequery.com/folle+tempete"
+        ]
+      ]
+    },
+    {
+      "horse_id": 34029,
+      "fields": {
+        "birth_year": 1988
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1988",
+          "pedigreequery",
+          "https://www.pedigreequery.com/gentle+jessie"
+        ]
+      ]
+    },
+    {
+      "horse_id": 34030,
+      "fields": {
+        "birth_year": 1982
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1982",
+          "pedigreequery",
+          "https://www.pedigreequery.com/gentle+stream"
+        ]
+      ]
+    },
+    {
+      "horse_id": 34032,
+      "fields": {
+        "birth_year": 2000
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "2000",
+          "pedigreequery",
+          "https://www.pedigreequery.com/glamorous+air"
         ]
       ]
     },
@@ -4627,7 +4934,8 @@
     {
       "horse_id": 34512,
       "fields": {
-        "father_id": 34671
+        "father_id": 34671,
+        "birth_year": 1986
       },
       "sources": [
         "pedigreequery"
@@ -4638,13 +4946,20 @@
           "34671 (MISWAKI (USA))",
           "pedigreequery",
           "https://www.pedigreequery.com/black+tie+affair"
+        ],
+        [
+          "birth_year",
+          "1986",
+          "pedigreequery",
+          "https://www.pedigreequery.com/black+tie+affair"
         ]
       ]
     },
     {
       "horse_id": 34535,
       "fields": {
-        "father_id": 35581
+        "father_id": 35581,
+        "birth_year": 1981
       },
       "sources": [
         "pedigreequery"
@@ -4653,6 +4968,12 @@
         [
           "father_id",
           "35581 (EXCLUSIVE NATIVE (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/commemorate"
+        ],
+        [
+          "birth_year",
+          "1981",
           "pedigreequery",
           "https://www.pedigreequery.com/commemorate"
         ]
@@ -5170,6 +5491,23 @@
       ]
     },
     {
+      "horse_id": 34770,
+      "fields": {
+        "birth_year": 1975
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1975",
+          "pedigreequery",
+          "https://www.pedigreequery.com/sovereign+dancer"
+        ]
+      ]
+    },
+    {
       "horse_id": 34775,
       "fields": {
         "birth_year": 1989
@@ -5205,6 +5543,23 @@
       ]
     },
     {
+      "horse_id": 34784,
+      "fields": {
+        "birth_year": 1985
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1985",
+          "pedigreequery",
+          "https://www.pedigreequery.com/success+express"
+        ]
+      ]
+    },
+    {
       "horse_id": 34786,
       "fields": {
         "birth_year": 1983
@@ -5224,7 +5579,8 @@
     {
       "horse_id": 34795,
       "fields": {
-        "father_id": 34695
+        "father_id": 34695,
+        "birth_year": 1982
       },
       "sources": [
         "pedigreequery"
@@ -5233,6 +5589,12 @@
         [
           "father_id",
           "34695 (NUREYEV (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/theatrical"
+        ],
+        [
+          "birth_year",
+          "1982",
           "pedigreequery",
           "https://www.pedigreequery.com/theatrical"
         ]
@@ -5252,6 +5614,23 @@
           "34660 (MACHIAVELLIAN (USA))",
           "pedigreequery",
           "https://www.pedigreequery.com/titus+livius"
+        ]
+      ]
+    },
+    {
+      "horse_id": 34801,
+      "fields": {
+        "birth_year": 1997
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1997",
+          "pedigreequery",
+          "https://www.pedigreequery.com/tiznow"
         ]
       ]
     },
@@ -5321,6 +5700,23 @@
       ]
     },
     {
+      "horse_id": 34815,
+      "fields": {
+        "birth_year": 1972
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1972",
+          "pedigreequery",
+          "https://www.pedigreequery.com/whiskey+road"
+        ]
+      ]
+    },
+    {
       "horse_id": 34832,
       "fields": {
         "father_id": 35612
@@ -5364,7 +5760,8 @@
     {
       "horse_id": 34863,
       "fields": {
-        "father_id": 34548
+        "father_id": 34548,
+        "birth_year": 1989
       },
       "sources": [
         "pedigreequery"
@@ -5375,6 +5772,12 @@
           "34548 (DANZIG (USA))",
           "pedigreequery",
           "https://www.pedigreequery.com/belong+to+me"
+        ],
+        [
+          "birth_year",
+          "1989",
+          "pedigreequery",
+          "https://www.pedigreequery.com/belong+to+me"
         ]
       ]
     },
@@ -5382,7 +5785,8 @@
       "horse_id": 34994,
       "fields": {
         "father_id": 10016188,
-        "mother_id": 48010
+        "mother_id": 48010,
+        "birth_year": 1987
       },
       "sources": [
         "pedigreequery"
@@ -5397,6 +5801,12 @@
         [
           "mother_id",
           "48010 (NO CLASS (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/sky+classic"
+        ],
+        [
+          "birth_year",
+          "1987",
           "pedigreequery",
           "https://www.pedigreequery.com/sky+classic"
         ]
@@ -6151,6 +6561,40 @@
       ]
     },
     {
+      "horse_id": 47686,
+      "fields": {
+        "father_id": 10019118
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10019118 (DISTINCTIVE (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/distinctiveness"
+        ]
+      ]
+    },
+    {
+      "horse_id": 47689,
+      "fields": {
+        "father_id": 10016606
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10016606 (BRIARTIC (CAN))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/steady+growth"
+        ]
+      ]
+    },
+    {
       "horse_id": 47695,
       "fields": {
         "father_id": 12460
@@ -6216,6 +6660,23 @@
           "10016391 (FOGGY NOTE (USA))",
           "vniik_1",
           "https://www.base.ruhorses.ru/horse/795500/card/en"
+        ]
+      ]
+    },
+    {
+      "horse_id": 48176,
+      "fields": {
+        "father_id": 10013574
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10013574 (DARIUS II (GB))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/daralina"
         ]
       ]
     },
@@ -7570,6 +8031,23 @@
       ]
     },
     {
+      "horse_id": 200093,
+      "fields": {
+        "father_id": 10018738
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10018738 (BLENHEIM II (GB))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/jane+gail"
+        ]
+      ]
+    },
+    {
       "horse_id": 200094,
       "fields": {
         "father_id": 35719
@@ -7728,6 +8206,30 @@
           "48079 (ICING (IRE))",
           "pedigreequery",
           "https://www.pedigreequery.com/snowtop"
+        ]
+      ]
+    },
+    {
+      "horse_id": 200183,
+      "fields": {
+        "birth_year": 2002,
+        "father_id": 34751
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "2002",
+          "pedigreequery",
+          "https://www.pedigreequery.com/bahja"
+        ],
+        [
+          "father_id",
+          "34751 (SEEKING THE GOLD (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/bahja"
         ]
       ]
     },
@@ -7998,6 +8500,23 @@
       ]
     },
     {
+      "horse_id": 200343,
+      "fields": {
+        "birth_year": 1951
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1951",
+          "pedigreequery",
+          "https://www.pedigreequery.com/jenifer"
+        ]
+      ]
+    },
+    {
       "horse_id": 200369,
       "fields": {
         "father_id": 200015,
@@ -8142,6 +8661,23 @@
           "10011101 (OWEN TUDOR (GB))",
           "pedigreequery",
           "https://www.pedigreequery.com/media"
+        ]
+      ]
+    },
+    {
+      "horse_id": 200467,
+      "fields": {
+        "father_id": 10018734
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10018734 (JOCK II (FR))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/sunny+boy"
         ]
       ]
     },
@@ -8462,6 +8998,57 @@
           "10018738 (BLENHEIM II (GB))",
           "vniik_1",
           "https://www.base.ruhorses.ru/horse/744639/card/en"
+        ]
+      ]
+    },
+    {
+      "horse_id": 200544,
+      "fields": {
+        "father_id": 35138
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "35138 (RIBOT (GB))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/dapper+dan"
+        ]
+      ]
+    },
+    {
+      "horse_id": 200551,
+      "fields": {
+        "father_id": 200804
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "200804 (RIGHT ROYAL (FR))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/salvo"
+        ]
+      ]
+    },
+    {
+      "horse_id": 200552,
+      "fields": {
+        "father_id": 27840
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "27840 (GREY SOVEREIGN (GB))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/cynara"
         ]
       ]
     },
@@ -9132,6 +9719,23 @@
       ]
     },
     {
+      "horse_id": 200777,
+      "fields": {
+        "father_id": 48364
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "48364 (VAL DE LOIR (FR))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/sunny+valley"
+        ]
+      ]
+    },
+    {
       "horse_id": 200781,
       "fields": {
         "father_id": 35726
@@ -9166,6 +9770,166 @@
       ]
     },
     {
+      "horse_id": 200809,
+      "fields": {
+        "father_id": 201110
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "201110 (LE LEVANSTELL (GB))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/lavendula+rose"
+        ]
+      ]
+    },
+    {
+      "horse_id": 200812,
+      "fields": {
+        "father_id": 10016396
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10016396 (PRINCEQUILLO (GB))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/prince+john"
+        ]
+      ]
+    },
+    {
+      "horse_id": 200815,
+      "fields": {
+        "father_id": 34514
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "34514 (BLUSHING GROOM (FR))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/snow+bride"
+        ]
+      ]
+    },
+    {
+      "horse_id": 200817,
+      "fields": {
+        "father_id": 35033
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "35033 (RAISE A NATIVE (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/heart+a+dancer"
+        ]
+      ]
+    },
+    {
+      "horse_id": 200818,
+      "fields": {
+        "father_id": 34694
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "34694 (NORTHERN DANCER (CAN))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/yaqut"
+        ]
+      ]
+    },
+    {
+      "horse_id": 200819,
+      "fields": {
+        "father_id": 200745
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "200745 (HIGH TOP (IRE))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/pato"
+        ]
+      ]
+    },
+    {
+      "horse_id": 200822,
+      "fields": {
+        "father_id": 34956,
+        "mother_id": 29685
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "34956 (VAGUELY NOBLE (IRE))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/vague+bubble"
+        ],
+        [
+          "mother_id",
+          "29685 (BUBBLING BEAUTY (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/vague+bubble"
+        ]
+      ]
+    },
+    {
+      "horse_id": 200887,
+      "fields": {
+        "father_id": 200917
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "200917 (TATAN (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/beckley"
+        ]
+      ]
+    },
+    {
+      "horse_id": 200893,
+      "fields": {
+        "father_id": 27814
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "27814 (BUCKPASSER (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/queen+pot"
+        ]
+      ]
+    },
+    {
       "horse_id": 200895,
       "fields": {
         "father_id": 35661,
@@ -9186,6 +9950,30 @@
           "35002 (BOLD EXAMPLE (USA))",
           "vniik_1",
           "https://www.base.ruhorses.ru/horse/798340/card/en"
+        ]
+      ]
+    },
+    {
+      "horse_id": 200914,
+      "fields": {
+        "father_id": 35138,
+        "mother_id": 10024371
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "35138 (RIBOT (GB))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/ragusa"
+        ],
+        [
+          "mother_id",
+          "10024371 (FANTAN (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/ragusa"
         ]
       ]
     },
@@ -9220,6 +10008,71 @@
           "10016798 (THE DOGE (USA))",
           "vniik_1",
           "https://www.base.ruhorses.ru/horse/801288/card/en"
+        ]
+      ]
+    },
+    {
+      "horse_id": 200920,
+      "fields": {
+        "father_id": 10008782
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10008782 (NONOALCO (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/noalcoholic"
+        ]
+      ]
+    },
+    {
+      "horse_id": 200922,
+      "fields": {
+        "father_id": 10010256,
+        "mother_id": 10016794
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10010256 (STAR KINGDOM (IRE))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/planet+kingdom"
+        ],
+        [
+          "mother_id",
+          "10016794 (LILTING (AUS))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/planet+kingdom"
+        ]
+      ]
+    },
+    {
+      "horse_id": 200923,
+      "fields": {
+        "father_id": 35601,
+        "mother_id": 10019067
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "35601 (TUDOR MELODY (GB))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/fairway+fun2"
+        ],
+        [
+          "mother_id",
+          "10019067 (MATATINA (GB))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/fairway+fun2"
         ]
       ]
     },
@@ -9310,6 +10163,64 @@
       ]
     },
     {
+      "horse_id": 200999,
+      "fields": {
+        "father_id": 10016290
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10016290 (WITHOUT FEAR (FR))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/dark+moments"
+        ]
+      ]
+    },
+    {
+      "horse_id": 201002,
+      "fields": {
+        "father_id": 35726,
+        "mother_id": 34867
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "35726 (NEARCTIC (CAN))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/coco+la+terreur"
+        ],
+        [
+          "mother_id",
+          "34867 (CIBOULETTE (CAN))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/coco+la+terreur"
+        ]
+      ]
+    },
+    {
+      "horse_id": 201004,
+      "fields": {
+        "father_id": 10016769
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10016769 (SPEAK JOHN (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/verbatim"
+        ]
+      ]
+    },
+    {
       "horse_id": 201006,
       "fields": {
         "father_id": 200448
@@ -9327,6 +10238,57 @@
       ]
     },
     {
+      "horse_id": 201018,
+      "fields": {
+        "father_id": 27866
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "27866 (NASHUA (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/spring+sunshine"
+        ]
+      ]
+    },
+    {
+      "horse_id": 201024,
+      "fields": {
+        "father_id": 200172
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "200172 (HAIL TO REASON (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/reason+to+earn"
+        ]
+      ]
+    },
+    {
+      "horse_id": 201025,
+      "fields": {
+        "father_id": 35719
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "35719 (MY BABU (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/primera"
+        ]
+      ]
+    },
+    {
       "horse_id": 201026,
       "fields": {
         "father_id": 35145
@@ -9340,6 +10302,40 @@
           "35145 (ALYCIDON (GB))",
           "vniik_1",
           "https://www.base.ruhorses.ru/horse/791834/card/en"
+        ]
+      ]
+    },
+    {
+      "horse_id": 201028,
+      "fields": {
+        "father_id": 10011101
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10011101 (OWEN TUDOR (GB))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/tudor+minstrel"
+        ]
+      ]
+    },
+    {
+      "horse_id": 201029,
+      "fields": {
+        "father_id": 200509
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "200509 (COURT MARTIAL (GB))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/timalin"
         ]
       ]
     },
@@ -9386,6 +10382,24 @@
       ]
     },
     {
+      "horse_id": 201069,
+      "fields": {
+        "father_id": 10018776
+      },
+      "sources": [
+        "pedigreequery",
+        "vniik_1"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10018776 (CHANTEUR II (FR))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/la+melba"
+        ]
+      ]
+    },
+    {
       "horse_id": 201070,
       "fields": {
         "father_id": 10016281
@@ -9399,6 +10413,23 @@
           "10016281 (ABERNANT (GB))",
           "vniik_1",
           "https://www.base.ruhorses.ru/horse/785239/card/en"
+        ]
+      ]
+    },
+    {
+      "horse_id": 201098,
+      "fields": {
+        "father_id": 34748
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "34748 (SEATTLE SLEW (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/slew+o+gold"
         ]
       ]
     },
@@ -9433,6 +10464,91 @@
           "48126 (MOON GLITTER (USA))",
           "vniik_1",
           "https://www.base.ruhorses.ru/horse/798047/card/en"
+        ]
+      ]
+    },
+    {
+      "horse_id": 201171,
+      "fields": {
+        "father_id": 34702
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "34702 (PERSIAN BOLD (IRE))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/smart+spirit"
+        ]
+      ]
+    },
+    {
+      "horse_id": 201172,
+      "fields": {
+        "father_id": 34640
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "34640 (KINGMAMBO (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/shahin"
+        ]
+      ]
+    },
+    {
+      "horse_id": 201181,
+      "fields": {
+        "father_id": 35649
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "35649 (NATIVE DANCER (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/takawalk"
+        ]
+      ]
+    },
+    {
+      "horse_id": 201183,
+      "fields": {
+        "father_id": 10016480
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10016480 (AUREOLE (GB))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/st+paddy"
+        ]
+      ]
+    },
+    {
+      "horse_id": 201184,
+      "fields": {
+        "father_id": 10016281
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10016281 (ABERNANT (GB))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/welsh+way"
         ]
       ]
     },
@@ -9473,7 +10589,8 @@
     {
       "horse_id": 600210,
       "fields": {
-        "father_id": 10001527
+        "father_id": 10001527,
+        "mother_id": 10012862
       },
       "sources": [
         "vniik_10"
@@ -9482,6 +10599,12 @@
         [
           "father_id",
           "10001527 (CAPITOL I)",
+          "vniik_10",
+          "https://www.base.ruhorses.ru/horse/1069639/card/en"
+        ],
+        [
+          "mother_id",
+          "10012862 (VANESSA VII)",
           "vniik_10",
           "https://www.base.ruhorses.ru/horse/1069639/card/en"
         ]
@@ -9650,7 +10773,8 @@
     {
       "horse_id": 602199,
       "fields": {
-        "birth_year": 1996
+        "birth_year": 1996,
+        "father_id": 10014562
       },
       "sources": [
         "vniik_10"
@@ -9659,6 +10783,12 @@
         [
           "birth_year",
           "1996",
+          "vniik_10",
+          "https://www.base.ruhorses.ru/horse/1376188/card/en"
+        ],
+        [
+          "father_id",
+          "10014562 (CALIDO (HOLST))",
           "vniik_10",
           "https://www.base.ruhorses.ru/horse/1376188/card/en"
         ]
@@ -10139,6 +11269,23 @@
       ]
     },
     {
+      "horse_id": 1402043,
+      "fields": {
+        "father_id": 34726
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "34726 (RIVERMAN (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/rousillon"
+        ]
+      ]
+    },
+    {
       "horse_id": 10001238,
       "fields": {
         "birth_year": 1914
@@ -10321,6 +11468,24 @@
       ]
     },
     {
+      "horse_id": 10001574,
+      "fields": {
+        "father_id": 10022882
+      },
+      "sources": [
+        "pedigreequery",
+        "vniik_9"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10022882 (TEHRAN (GB))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/bristol2"
+        ]
+      ]
+    },
+    {
       "horse_id": 10001674,
       "fields": {
         "birth_year": 1977,
@@ -10349,6 +11514,23 @@
           "10004686 (CANCARA)",
           "vniik_10",
           "https://www.base.ruhorses.ru/horse/1028632/card/en"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10001705,
+      "fields": {
+        "father_id": 42598
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "42598 (KIBOLETTO (GB))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/sanaz"
         ]
       ]
     },
@@ -10869,6 +12051,23 @@
       ]
     },
     {
+      "horse_id": 10003395,
+      "fields": {
+        "father_id": 201019
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "201019 (SHOWDOWN (GB))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/the+judge"
+        ]
+      ]
+    },
+    {
       "horse_id": 10003400,
       "fields": {
         "mother_id": 12442
@@ -11026,6 +12225,30 @@
       ]
     },
     {
+      "horse_id": 10005094,
+      "fields": {
+        "father_id": 35759,
+        "mother_id": 10016457
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "35759 (BOLD RULER (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/stay+at+home"
+        ],
+        [
+          "mother_id",
+          "10016457 (ALANESIAN (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/stay+at+home"
+        ]
+      ]
+    },
+    {
       "horse_id": 10005182,
       "fields": {
         "father_id": 43193
@@ -11056,6 +12279,23 @@
           "1986",
           "vniik_6",
           "https://www.base.ruhorses.ru/horse/1183601/card/en"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10005267,
+      "fields": {
+        "mother_id": 29055
+      },
+      "sources": [
+        "vniik_9"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "29055 (MOLVA (DE))",
+          "vniik_9",
+          "https://www.base.ruhorses.ru/horse/947916/card/en"
         ]
       ]
     },
@@ -11149,6 +12389,23 @@
       ]
     },
     {
+      "horse_id": 10006002,
+      "fields": {
+        "father_id": 27814
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "27814 (BUCKPASSER (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/sex+appeal"
+        ]
+      ]
+    },
+    {
       "horse_id": 10006004,
       "fields": {
         "father_id": 35270
@@ -11203,6 +12460,24 @@
           "13583 (PADRONS PSYCHE (US))",
           "vniik_6",
           "https://www.base.ruhorses.ru/horse/820598/card/en"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10007285,
+      "fields": {
+        "mother_id": 101132
+      },
+      "sources": [
+        "vniik_10",
+        "vniik_9"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "101132 (GROZD (SU))",
+          "vniik_9",
+          "https://www.base.ruhorses.ru/horse/970572/card/en"
         ]
       ]
     },
@@ -11501,6 +12776,81 @@
       ]
     },
     {
+      "horse_id": 10008709,
+      "fields": {
+        "birth_year": 1994,
+        "father_id": 27908
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1994",
+          "pedigreequery",
+          "https://www.pedigreequery.com/miss+blondie"
+        ],
+        [
+          "father_id",
+          "27908 (STOP THE MUSIC (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/miss+blondie"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10008711,
+      "fields": {
+        "father_id": 48091
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "48091 (AFFIRMED (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/mossflower"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10009898,
+      "fields": {
+        "father_id": 34750
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "34750 (SECRETARIAT (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/secala"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10009916,
+      "fields": {
+        "father_id": 27890
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "27890 (ROUND TABLE (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/true+reality"
+        ]
+      ]
+    },
+    {
       "horse_id": 10010060,
       "fields": {
         "mother_id": 29786
@@ -11518,6 +12868,57 @@
       ]
     },
     {
+      "horse_id": 10010279,
+      "fields": {
+        "father_id": 35838
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "35838 (HETHERSETT (GB))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/heather+grove"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10010281,
+      "fields": {
+        "father_id": 200211
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "200211 (NEARULA (GB))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/red+gauntlet"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10010288,
+      "fields": {
+        "father_id": 35275
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "35275 (BOLD LAD (IRE))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/ruling+pride"
+        ]
+      ]
+    },
+    {
       "horse_id": 10011101,
       "fields": {
         "father_id": 200532
@@ -11531,6 +12932,30 @@
           "200532 (HYPERION (GB))",
           "vniik_1",
           "https://www.base.ruhorses.ru/horse/745669/card/en"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10011104,
+      "fields": {
+        "father_id": 10016313,
+        "mother_id": 10019085
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10016313 (ROYAL CHARGER (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/rainy+lake"
+        ],
+        [
+          "mother_id",
+          "10019085 (PORTAGE (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/rainy+lake"
         ]
       ]
     },
@@ -11586,6 +13011,40 @@
       ]
     },
     {
+      "horse_id": 10011117,
+      "fields": {
+        "father_id": 10019061
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10019061 (FLORIBUNDA (GB))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/florescence"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10011118,
+      "fields": {
+        "father_id": 35178
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "35178 (SOVEREIGN PATH (GB))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/sovereign+game"
+        ]
+      ]
+    },
+    {
       "horse_id": 10011119,
       "fields": {
         "father_id": 200628,
@@ -11606,6 +13065,40 @@
           "35613 (WHERE YOU LEAD (USA))",
           "vniik_1",
           "https://www.base.ruhorses.ru/horse/784846/card/en"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10011121,
+      "fields": {
+        "father_id": 34616
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "34616 (HABITAT (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/safita"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10011127,
+      "fields": {
+        "mother_id": 10018993
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "10018993 (ILTIS (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/treasure+chest"
         ]
       ]
     },
@@ -11975,6 +13468,23 @@
       ]
     },
     {
+      "horse_id": 10013492,
+      "fields": {
+        "father_id": 10001489
+      },
+      "sources": [
+        "vniik_10"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10001489 (GRANNUS)",
+          "vniik_10",
+          "https://www.base.ruhorses.ru/horse/1036331/card/en"
+        ]
+      ]
+    },
+    {
       "horse_id": 10013493,
       "fields": {
         "father_id": 603251
@@ -12105,6 +13615,23 @@
           "10016547 (GOLDEN CLOUD (GB))",
           "pedigreequery",
           "https://www.pedigreequery.com/matador"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10013585,
+      "fields": {
+        "father_id": 27870
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "27870 (NOHOLME II (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/shecky+greene"
         ]
       ]
     },
@@ -12367,7 +13894,8 @@
       "horse_id": 10014609,
       "fields": {
         "birth_year": 1997,
-        "mother_id": 10019110
+        "mother_id": 10019110,
+        "father_id": 10014562
       },
       "sources": [
         "vniik_10"
@@ -12382,6 +13910,12 @@
         [
           "mother_id",
           "10019110 (ADELE)",
+          "vniik_10",
+          "https://www.base.ruhorses.ru/horse/1176990/card/en"
+        ],
+        [
+          "father_id",
+          "10014562 (CALIDO (HOLST))",
           "vniik_10",
           "https://www.base.ruhorses.ru/horse/1176990/card/en"
         ]
@@ -12569,6 +14103,23 @@
           "10001797 (ATHENE (HANN))",
           "vniik_10",
           "https://www.base.ruhorses.ru/horse/1092024/card/en"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10015628,
+      "fields": {
+        "father_id": 200096
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "200096 (VOSTIZZA (GB))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/baraye+to"
         ]
       ]
     },
@@ -13183,6 +14734,24 @@
       ]
     },
     {
+      "horse_id": 10016282,
+      "fields": {
+        "father_id": 10013574
+      },
+      "sources": [
+        "pedigreequery",
+        "vniik_1"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10013574 (DARIUS II (GB))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/darrica"
+        ]
+      ]
+    },
+    {
       "horse_id": 10016285,
       "fields": {
         "father_id": 27805
@@ -13574,7 +15143,8 @@
     {
       "horse_id": 10016330,
       "fields": {
-        "father_id": 27840
+        "father_id": 27840,
+        "mother_id": 10019011
       },
       "sources": [
         "pedigreequery"
@@ -13583,6 +15153,12 @@
         [
           "father_id",
           "27840 (GREY SOVEREIGN (GB))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/raimondo"
+        ],
+        [
+          "mother_id",
+          "10019011 (RANAVALO III (FR))",
           "pedigreequery",
           "https://www.pedigreequery.com/raimondo"
         ]
@@ -13867,6 +15443,64 @@
       ]
     },
     {
+      "horse_id": 10016361,
+      "fields": {
+        "father_id": 10016426,
+        "mother_id": 35139
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10016426 (GRAUSTARK (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/prove+out"
+        ],
+        [
+          "mother_id",
+          "35139 (EQUAL VENTURE (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/prove+out"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10016362,
+      "fields": {
+        "father_id": 200655
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "200655 (SANCTUS (FR))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/santa+quilla"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10016363,
+      "fields": {
+        "father_id": 27890
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "27890 (ROUND TABLE (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/ponte+vecchio"
+        ]
+      ]
+    },
+    {
       "horse_id": 10016368,
       "fields": {
         "father_id": 35615,
@@ -14131,6 +15765,23 @@
           "200460 (DOUBLE JAY (USA))",
           "pedigreequery",
           "https://www.pedigreequery.com/irish+jay"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10016390,
+      "fields": {
+        "father_id": 48096
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "48096 (NIJINSKY II (CAN))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/summertime+promise"
         ]
       ]
     },
@@ -14826,6 +16477,23 @@
       ]
     },
     {
+      "horse_id": 10016484,
+      "fields": {
+        "father_id": 10018702
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10018702 (SIR GALLAHAD III (FR))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/roman"
+        ]
+      ]
+    },
+    {
       "horse_id": 10016485,
       "fields": {
         "father_id": 10016396
@@ -15199,6 +16867,23 @@
       ]
     },
     {
+      "horse_id": 10016525,
+      "fields": {
+        "father_id": 10016294
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10016294 (WAR ADMIRAL (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/wavy+navy"
+        ]
+      ]
+    },
+    {
       "horse_id": 10016526,
       "fields": {
         "mother_id": 10019066
@@ -15212,6 +16897,47 @@
           "10019066 (TUMBLING (USA))",
           "vniik_1",
           "https://www.base.ruhorses.ru/horse/785781/card/en"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10016527,
+      "fields": {
+        "father_id": 10013577
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10013577 (HELIOPOLIS (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/summer+tan"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10016530,
+      "fields": {
+        "father_id": 10016803,
+        "mother_id": 10018979
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10016803 (HORNBEAM (GB))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/hastily2"
+        ],
+        [
+          "mother_id",
+          "10018979 (MAITRISE (FR))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/hastily2"
         ]
       ]
     },
@@ -15426,6 +17152,24 @@
           "10016484 (ROMAN (USA))",
           "pedigreequery",
           "https://www.pedigreequery.com/nile+lily"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10016557,
+      "fields": {
+        "father_id": 10018776
+      },
+      "sources": [
+        "pedigreequery",
+        "vniik_1"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10018776 (CHANTEUR II (FR))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/claudette"
         ]
       ]
     },
@@ -16141,6 +17885,23 @@
       ]
     },
     {
+      "horse_id": 10016769,
+      "fields": {
+        "father_id": 200812
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "200812 (PRINCE JOHN (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/speak+john"
+        ]
+      ]
+    },
+    {
       "horse_id": 10016770,
       "fields": {
         "father_id": 10016737
@@ -16188,6 +17949,23 @@
           "10016313 (ROYAL CHARGER (USA))",
           "vniik_1",
           "https://www.base.ruhorses.ru/horse/785668/card/en"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10016774,
+      "fields": {
+        "father_id": 27832
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "27832 (ESPRESSO (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/cafe+au+lait"
         ]
       ]
     },
@@ -16588,6 +18366,40 @@
       ]
     },
     {
+      "horse_id": 10016834,
+      "fields": {
+        "father_id": 10013488
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10013488 (KASHMIR II (IRE))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/monamira"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10016898,
+      "fields": {
+        "father_id": 43854
+      },
+      "sources": [
+        "vniik_6"
+      ],
+      "details": [
+        [
+          "father_id",
+          "43854 (RASIM (GB))",
+          "vniik_6",
+          "https://www.base.ruhorses.ru/horse/814588/card/en"
+        ]
+      ]
+    },
+    {
       "horse_id": 10017637,
       "fields": {
         "birth_year": 1965
@@ -16789,6 +18601,7 @@
         "birth_year": 1918
       },
       "sources": [
+        "pedigreequery",
         "vniik_1"
       ],
       "details": [
@@ -16806,6 +18619,7 @@
         "birth_year": 1915
       },
       "sources": [
+        "pedigreequery",
         "vniik_1"
       ],
       "details": [
@@ -16814,6 +18628,23 @@
           "1915",
           "vniik_1",
           "https://www.base.ruhorses.ru/horse/745145/card/en"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10018678,
+      "fields": {
+        "birth_year": 1919
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1919",
+          "pedigreequery",
+          "https://www.pedigreequery.com/selene"
         ]
       ]
     },
@@ -16832,6 +18663,23 @@
           "1918",
           "vniik_1",
           "https://www.base.ruhorses.ru/horse/796687/card/en"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10018681,
+      "fields": {
+        "birth_year": 1912
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1912",
+          "pedigreequery",
+          "https://www.pedigreequery.com/plucky+liege"
         ]
       ]
     },
@@ -17267,6 +19115,23 @@
       ]
     },
     {
+      "horse_id": 10018792,
+      "fields": {
+        "father_id": 200448
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "200448 (RELKO (GB))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/relkarunner"
+        ]
+      ]
+    },
+    {
       "horse_id": 10018793,
       "fields": {
         "mother_id": 29740
@@ -17349,6 +19214,23 @@
       ]
     },
     {
+      "horse_id": 10018908,
+      "fields": {
+        "father_id": 10019002
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10019002 (MOURNE (FR))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/bella+mourne"
+        ]
+      ]
+    },
+    {
       "horse_id": 10018936,
       "fields": {
         "father_id": 10018702
@@ -17366,6 +19248,40 @@
       ]
     },
     {
+      "horse_id": 10018938,
+      "fields": {
+        "father_id": 34640
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "34640 (KINGMAMBO (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/vinicky"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10018939,
+      "fields": {
+        "father_id": 34609
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "34609 (GONE WEST (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/sallanches"
+        ]
+      ]
+    },
+    {
       "horse_id": 10018940,
       "fields": {
         "father_id": 10018744
@@ -17379,6 +19295,47 @@
           "10018744 (BULL DOG (FR))",
           "vniik_1",
           "https://www.base.ruhorses.ru/horse/775812/card/en"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10018942,
+      "fields": {
+        "mother_id": 35476
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "35476 (LADY MARLBORO (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/valdina+marl"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10018947,
+      "fields": {
+        "father_id": 35728,
+        "mother_id": 10018716
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "35728 (NEARCO (ITY))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/sayajirao"
+        ],
+        [
+          "mother_id",
+          "10018716 (ROSY LEGEND (FR))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/sayajirao"
         ]
       ]
     },
@@ -17413,6 +19370,40 @@
           "10018713 (FAIR TRIAL (GB))",
           "vniik_1",
           "https://www.base.ruhorses.ru/horse/745671/card/en"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10018978,
+      "fields": {
+        "father_id": 10018742
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10018742 (MAHMOUD (FR))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/snow+goose"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10018980,
+      "fields": {
+        "father_id": 10018976
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10018976 (CHAMOSSAIRE (GB))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/primavera"
         ]
       ]
     },
@@ -17612,6 +19603,40 @@
       ]
     },
     {
+      "horse_id": 10019024,
+      "fields": {
+        "father_id": 34897
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "34897 (POLISH  PRECEDENT (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/all+grain"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10019025,
+      "fields": {
+        "father_id": 34907
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "34907 (SADLERS WELLS (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/natural+act"
+        ]
+      ]
+    },
+    {
       "horse_id": 10019027,
       "fields": {
         "father_id": 27824
@@ -17714,6 +19739,74 @@
       ]
     },
     {
+      "horse_id": 10019040,
+      "fields": {
+        "father_id": 200532
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "200532 (HYPERION (GB))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/oceanus+ii"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10019043,
+      "fields": {
+        "father_id": 10018727
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10018727 (DJEBEL (FR))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/djebellica"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10019044,
+      "fields": {
+        "father_id": 10018947
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10018947 (SAYAJIRAO (GB))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/rutherford+bridge"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10019046,
+      "fields": {
+        "father_id": 10016818
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10016818 (COUNT FLEET (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/virginia+water"
+        ]
+      ]
+    },
+    {
       "horse_id": 10019048,
       "fields": {
         "father_id": 200532
@@ -17778,6 +19871,23 @@
           "200509 (COURT MARTIAL (GB))",
           "vniik_1",
           "https://www.base.ruhorses.ru/horse/802875/card/en"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10019053,
+      "fields": {
+        "father_id": 35719
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "35719 (MY BABU (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/prudent"
         ]
       ]
     },
@@ -18110,6 +20220,23 @@
       ]
     },
     {
+      "horse_id": 10019100,
+      "fields": {
+        "father_id": 10013574
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10013574 (DARIUS II (GB))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/pia"
+        ]
+      ]
+    },
+    {
       "horse_id": 10019101,
       "fields": {
         "father_id": 35715
@@ -18429,6 +20556,23 @@
       ]
     },
     {
+      "horse_id": 10019140,
+      "fields": {
+        "father_id": 27898
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "27898 (SING SING (GB))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/manacle"
+        ]
+      ]
+    },
+    {
       "horse_id": 10019141,
       "fields": {
         "father_id": 10016228
@@ -18442,6 +20586,71 @@
           "10016228 (RELIANCE (FR))",
           "vniik_1",
           "https://www.base.ruhorses.ru/horse/805113/card/en"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10019142,
+      "fields": {
+        "father_id": 200501
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "200501 (PRINCELY GIFT (GB))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/realm"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10019144,
+      "fields": {
+        "father_id": 27823,
+        "mother_id": 10016564
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "27823 (DANCER'S IMAGE (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/absaretch"
+        ],
+        [
+          "mother_id",
+          "10016564 (JUNONIA (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/absaretch"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10019145,
+      "fields": {
+        "father_id": 10016816,
+        "mother_id": 10018983
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10016816 (BIRKHAHN (GER))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/aralina"
+        ],
+        [
+          "mother_id",
+          "10018983 (ARALIA (GER))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/aralina"
         ]
       ]
     },
@@ -18678,6 +20887,23 @@
       ]
     },
     {
+      "horse_id": 10019178,
+      "fields": {
+        "father_id": 10022277
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10022277 (DIABOLO X)",
+          "pedigreequery",
+          "https://www.pedigreequery.com/double+diabolo"
+        ]
+      ]
+    },
+    {
       "horse_id": 10019179,
       "fields": {
         "father_id": 48115
@@ -18750,7 +20976,8 @@
     {
       "horse_id": 10019297,
       "fields": {
-        "mother_id": 29411
+        "mother_id": 29411,
+        "father_id": 10001489
       },
       "sources": [
         "vniik_10"
@@ -18759,6 +20986,12 @@
         [
           "mother_id",
           "29411 (SHURA (ES))",
+          "vniik_10",
+          "https://www.base.ruhorses.ru/horse/1133892/card/en"
+        ],
+        [
+          "father_id",
+          "10001489 (GRANNUS)",
           "vniik_10",
           "https://www.base.ruhorses.ru/horse/1133892/card/en"
         ]
@@ -18960,7 +21193,8 @@
     {
       "horse_id": 10020123,
       "fields": {
-        "birth_year": 1992
+        "birth_year": 1992,
+        "father_id": 10001489
       },
       "sources": [
         "vniik_10"
@@ -18969,6 +21203,12 @@
         [
           "birth_year",
           "1992",
+          "vniik_10",
+          "https://www.base.ruhorses.ru/horse/1030634/card/en"
+        ],
+        [
+          "father_id",
+          "10001489 (GRANNUS)",
           "vniik_10",
           "https://www.base.ruhorses.ru/horse/1030634/card/en"
         ]
@@ -19267,6 +21507,30 @@
           "35617 (SIR GAYLORD (USA))",
           "pedigreequery",
           "https://www.pedigreequery.com/drone"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10021161,
+      "fields": {
+        "father_id": 27814,
+        "mother_id": 29817
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "27814 (BUCKPASSER (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/toll+booth"
+        ],
+        [
+          "mother_id",
+          "29817 (MISSY BABA (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/toll+booth"
         ]
       ]
     },
@@ -19929,7 +22193,8 @@
     {
       "horse_id": 10022895,
       "fields": {
-        "father_id": 10016588
+        "father_id": 10016588,
+        "mother_id": 10016589
       },
       "sources": [
         "pedigreequery"
@@ -19938,6 +22203,12 @@
         [
           "father_id",
           "10016588 (NANTALLAH (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/ridan"
+        ],
+        [
+          "mother_id",
+          "10016589 (ROUGH SHOD II (GB))",
           "pedigreequery",
           "https://www.pedigreequery.com/ridan"
         ]
@@ -20049,7 +22320,8 @@
     {
       "horse_id": 10023278,
       "fields": {
-        "birth_year": 2005
+        "birth_year": 2005,
+        "father_id": 10018605
       },
       "sources": [
         "vniik_10"
@@ -20058,6 +22330,12 @@
         [
           "birth_year",
           "2005",
+          "vniik_10",
+          "https://www.base.ruhorses.ru/horse/1082302/card/en"
+        ],
+        [
+          "father_id",
+          "10018605 (FLORENCIO)",
           "vniik_10",
           "https://www.base.ruhorses.ru/horse/1082302/card/en"
         ]
@@ -20766,7 +23044,8 @@
       "horse_id": 10025823,
       "fields": {
         "birth_year": 1993,
-        "father_id": 600230
+        "father_id": 600230,
+        "mother_id": 10002804
       },
       "sources": [
         "vniik_10"
@@ -20781,6 +23060,12 @@
         [
           "father_id",
           "600230 (CASSINI I)",
+          "vniik_10",
+          "https://www.base.ruhorses.ru/horse/1172156/card/en"
+        ],
+        [
+          "mother_id",
+          "10002804 (CHANEL)",
           "vniik_10",
           "https://www.base.ruhorses.ru/horse/1172156/card/en"
         ]
@@ -20974,7 +23259,8 @@
     {
       "horse_id": 10026601,
       "fields": {
-        "birth_year": 1991
+        "birth_year": 1991,
+        "father_id": 10001489
       },
       "sources": [
         "vniik_10"
@@ -20983,6 +23269,12 @@
         [
           "birth_year",
           "1991",
+          "vniik_10",
+          "https://www.base.ruhorses.ru/horse/1029195/card/en"
+        ],
+        [
+          "father_id",
+          "10001489 (GRANNUS)",
           "vniik_10",
           "https://www.base.ruhorses.ru/horse/1029195/card/en"
         ]
@@ -21557,10 +23849,12 @@
     {
       "horse_id": 10100789,
       "fields": {
-        "birth_year": 1995
+        "birth_year": 1995,
+        "color_desc": "dk/Ch"
       },
       "sources": [
-        "pedigreequery"
+        "pedigreequery",
+        "vniik_9"
       ],
       "details": [
         [
@@ -21568,6 +23862,29 @@
           "1995",
           "pedigreequery",
           "https://www.pedigreequery.com/blin"
+        ],
+        [
+          "color_desc",
+          "dk/Ch",
+          "vniik_9",
+          "https://www.base.ruhorses.ru/horse/948872/card/en"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10100926,
+      "fields": {
+        "birth_year": 1979
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1979",
+          "pedigreequery",
+          "https://www.pedigreequery.com/atrina"
         ]
       ]
     },
@@ -21585,6 +23902,30 @@
           "1991",
           "pedigreequery",
           "https://www.pedigreequery.com/bamram"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10101120,
+      "fields": {
+        "birth_year": 1946,
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "vniik_9"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1946",
+          "vniik_9",
+          "https://www.base.ruhorses.ru/horse/932807/card/en"
+        ],
+        [
+          "color_desc",
+          "Chestnut",
+          "vniik_9",
+          "https://www.base.ruhorses.ru/horse/932807/card/en"
         ]
       ]
     },
@@ -21667,6 +24008,23 @@
           "48120 (LOVISA (USA))",
           "pedigreequery",
           "https://www.pedigreequery.com/sagalil"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10101291,
+      "fields": {
+        "birth_year": 1977
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1977",
+          "pedigreequery",
+          "https://www.pedigreequery.com/maui"
         ]
       ]
     },
@@ -21954,6 +24312,30 @@
       ]
     },
     {
+      "horse_id": 10102827,
+      "fields": {
+        "father_id": 34853,
+        "mother_id": 34920
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "father_id",
+          "34853 (ICECAPADE (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/mia+karina"
+        ],
+        [
+          "mother_id",
+          "34920 (BASIN (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/mia+karina"
+        ]
+      ]
+    },
+    {
       "horse_id": 10102840,
       "fields": {
         "birth_year": 1995,
@@ -22041,6 +24423,23 @@
           "33835 (LOHENGRIN (IRE))",
           "pedigreequery",
           "https://www.pedigreequery.com/nazi+naz"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10103415,
+      "fields": {
+        "color_desc": "Golden Clay"
+      },
+      "sources": [
+        "vniik_9"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Golden Clay",
+          "vniik_9",
+          "https://www.base.ruhorses.ru/horse/910360/card/en"
         ]
       ]
     },
@@ -22149,6 +24548,81 @@
       ]
     },
     {
+      "horse_id": 10103734,
+      "fields": {
+        "birth_year": 1963,
+        "mother_id": 10019005
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1963",
+          "pedigreequery",
+          "https://www.pedigreequery.com/alika"
+        ],
+        [
+          "mother_id",
+          "10019005 (PRETTY LADY (GB))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/alika"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10103805,
+      "fields": {
+        "birth_year": 1945
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1945",
+          "pedigreequery",
+          "https://www.pedigreequery.com/alsan"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10103971,
+      "fields": {
+        "birth_year": 1959
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1959",
+          "pedigreequery",
+          "https://www.pedigreequery.com/halita"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10104101,
+      "fields": {
+        "birth_year": 1899
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1899",
+          "pedigreequery",
+          "https://www.pedigreequery.com/rubus"
+        ]
+      ]
+    },
+    {
       "horse_id": 10104294,
       "fields": {
         "birth_year": 1985,
@@ -22194,6 +24668,81 @@
           "Bay",
           "vniik",
           "https://www.base.ruhorses.ru/horse/1101956/card/en"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10104448,
+      "fields": {
+        "birth_year": 1986,
+        "father_id": 34549
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1986",
+          "pedigreequery",
+          "https://www.pedigreequery.com/varshan"
+        ],
+        [
+          "father_id",
+          "34549 (DARSHAAN (GB))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/varshan"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10104469,
+      "fields": {
+        "birth_year": 1971
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1971",
+          "pedigreequery",
+          "https://www.pedigreequery.com/tiba"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10104530,
+      "fields": {
+        "birth_year": 1979
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1979",
+          "pedigreequery",
+          "https://www.pedigreequery.com/sha"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10104590,
+      "fields": {
+        "birth_year": 1936
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1936",
+          "pedigreequery",
+          "https://www.pedigreequery.com/alan"
         ]
       ]
     },
@@ -22325,6 +24874,23 @@
       ]
     },
     {
+      "horse_id": 10105298,
+      "fields": {
+        "birth_year": 1947
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1947",
+          "pedigreequery",
+          "https://www.pedigreequery.com/barbara"
+        ]
+      ]
+    },
+    {
       "horse_id": 10105611,
       "fields": {
         "birth_year": 2002
@@ -22393,7 +24959,8 @@
       "horse_id": 10105826,
       "fields": {
         "birth_year": 2003,
-        "father_id": 35009
+        "father_id": 35009,
+        "mother_id": 406989
       },
       "sources": [
         "pedigreequery"
@@ -22408,6 +24975,12 @@
         [
           "father_id",
           "35009 (DOULAB (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/adla"
+        ],
+        [
+          "mother_id",
+          "406989 (GOL OMID II)",
           "pedigreequery",
           "https://www.pedigreequery.com/adla"
         ]
@@ -22457,7 +25030,8 @@
     {
       "horse_id": 10105903,
       "fields": {
-        "birth_year": 1964
+        "birth_year": 1964,
+        "father_id": 27872
       },
       "sources": [
         "pedigreequery"
@@ -22468,6 +25042,29 @@
           "1964",
           "pedigreequery",
           "https://www.pedigreequery.com/tania2"
+        ],
+        [
+          "father_id",
+          "27872 (ORSINI II (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/tania2"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10105984,
+      "fields": {
+        "birth_year": 2004
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "2004",
+          "pedigreequery",
+          "https://www.pedigreequery.com/salin"
         ]
       ]
     },
@@ -22902,7 +25499,8 @@
       "horse_id": 10107896,
       "fields": {
         "father_id": 34514,
-        "mother_id": 29708
+        "mother_id": 29708,
+        "birth_year": 1989
       },
       "sources": [
         "pedigreequery"
@@ -22917,6 +25515,12 @@
         [
           "mother_id",
           "29708 (DANSEUR FABULEUX (USA))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/arazi"
+        ],
+        [
+          "birth_year",
+          "1989",
           "pedigreequery",
           "https://www.pedigreequery.com/arazi"
         ]
@@ -23090,6 +25694,30 @@
       ]
     },
     {
+      "horse_id": 10109154,
+      "fields": {
+        "birth_year": 1996,
+        "mother_id": 34436
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1996",
+          "pedigreequery",
+          "https://www.pedigreequery.com/shamanara"
+        ],
+        [
+          "mother_id",
+          "34436 (SHAMANIYA (IRE))",
+          "pedigreequery",
+          "https://www.pedigreequery.com/shamanara"
+        ]
+      ]
+    },
+    {
       "horse_id": 10109173,
       "fields": {
         "birth_year": 1966
@@ -23103,6 +25731,23 @@
           "1966",
           "pedigreequery",
           "https://www.pedigreequery.com/lulita"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10109336,
+      "fields": {
+        "birth_year": 1941
+      },
+      "sources": [
+        "pedigreequery"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1941",
+          "pedigreequery",
+          "https://www.pedigreequery.com/adur"
         ]
       ]
     },
@@ -23223,6 +25868,23 @@
           "Thoroughbred",
           "vniik_1",
           "https://www.base.ruhorses.ru/horse/805458/card/en"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10114198,
+      "fields": {
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "vniik_9"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "vniik_9",
+          "https://www.base.ruhorses.ru/horse/965367/card/en"
         ]
       ]
     },
@@ -23474,6 +26136,37 @@
           "10019089 (PRINCESSA (GB))",
           "vniik_6",
           "https://www.base.ruhorses.ru/horse/819672/card/en"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10120442,
+      "fields": {
+        "birth_year": 1944,
+        "color_desc": "Chestnut",
+        "breed_desc": "Sport Horses"
+      },
+      "sources": [
+        "vniik_9"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1944",
+          "vniik_9",
+          "https://www.base.ruhorses.ru/horse/926390/card/en"
+        ],
+        [
+          "color_desc",
+          "Chestnut",
+          "vniik_9",
+          "https://www.base.ruhorses.ru/horse/926390/card/en"
+        ],
+        [
+          "breed_desc",
+          "Sport Horses",
+          "vniik_9",
+          "https://www.base.ruhorses.ru/horse/926390/card/en"
         ]
       ]
     },
