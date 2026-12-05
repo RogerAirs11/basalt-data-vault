@@ -1,0 +1,1646 @@
+{
+ "stats": {
+  "wb_rows": 903,
+  "rejected_year_conflict": 262,
+  "rejected_local_breed": 164,
+  "rejected_no_ext_by_or_parent": 131,
+  "rejected_breed_conflict": 14,
+  "rejected_uncorroborated_no_by": 150,
+  "pq_rows": 231,
+  "total_horses": 75,
+  "field_counts": {
+   "birth_year": 44,
+   "father_id": 25,
+   "color_desc": 40,
+   "mother_id": 16
+  }
+ },
+ "updates": [
+  {
+   "horse_id": 13560,
+   "fields": {
+    "birth_year": 1994,
+    "father_id": 15558
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "birth_year",
+     "1994",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20170426104909id_/http://www.allbreedpedigree.com:80/alaska+qq"
+    ],
+    [
+     "father_id",
+     "15558 (VATICAN (SU))",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20170426104909id_/http://www.allbreedpedigree.com:80/alaska+qq"
+    ]
+   ]
+  },
+  {
+   "horse_id": 13567,
+   "fields": {
+    "birth_year": 1986
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "birth_year",
+     "1986",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20060301182816id_/http://www.allbreedpedigree.com:80/anette"
+    ]
+   ]
+  },
+  {
+   "horse_id": 15382,
+   "fields": {
+    "birth_year": 1978
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "birth_year",
+     "1978",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20070113072148id_/http://www.allbreedpedigree.com:80/amun+el+kantar"
+    ]
+   ]
+  },
+  {
+   "horse_id": 15857,
+   "fields": {
+    "birth_year": 1952,
+    "color_desc": "Chestnut",
+    "father_id": 41844,
+    "mother_id": 46844
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "birth_year",
+     "1952",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20140605093149id_/http://www.allbreedpedigree.com:80/al-marah+rooz"
+    ],
+    [
+     "color_desc",
+     "Chestnut",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20140605093149id_/http://www.allbreedpedigree.com:80/al-marah+rooz"
+    ],
+    [
+     "father_id",
+     "41844 (INDRAFF (GB))",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20140605093149id_/http://www.allbreedpedigree.com:80/al-marah+rooz"
+    ],
+    [
+     "mother_id",
+     "46844 (ROSE OF LUZON (GB))",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20140605093149id_/http://www.allbreedpedigree.com:80/al-marah+rooz"
+    ]
+   ]
+  },
+  {
+   "horse_id": 27037,
+   "fields": {
+    "birth_year": 1994,
+    "color_desc": "Bay"
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "birth_year",
+     "1994",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20070901131209id_/http://www.allbreedpedigree.com:80/almonito"
+    ],
+    [
+     "color_desc",
+     "Bay",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20070901131209id_/http://www.allbreedpedigree.com:80/almonito"
+    ]
+   ]
+  },
+  {
+   "horse_id": 27065,
+   "fields": {
+    "mother_id": 10003303
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "mother_id",
+     "10003303 (MUNTASIRA (NL))",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20080614210819id_/http://www.allbreedpedigree.com:80/ashour+s"
+    ]
+   ]
+  },
+  {
+   "horse_id": 27071,
+   "fields": {
+    "birth_year": 1989,
+    "color_desc": "Bay",
+    "father_id": 15830,
+    "mother_id": 29109
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "birth_year",
+     "1989",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20170820142754id_/http://www.allbreedpedigree.com:80/baco+du+cassou"
+    ],
+    [
+     "color_desc",
+     "Bay",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20170820142754id_/http://www.allbreedpedigree.com:80/baco+du+cassou"
+    ],
+    [
+     "father_id",
+     "15830 (CHERI BIBI (FR))",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20170820142754id_/http://www.allbreedpedigree.com:80/baco+du+cassou"
+    ],
+    [
+     "mother_id",
+     "29109 (NERVA DU CASSOU (FR))",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20170820142754id_/http://www.allbreedpedigree.com:80/baco+du+cassou"
+    ]
+   ]
+  },
+  {
+   "horse_id": 27089,
+   "fields": {
+    "birth_year": 1996,
+    "color_desc": "Chestnut"
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "birth_year",
+     "1996",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20161029003441id_/http://www.allbreedpedigree.com:80/bj+alii+khartoum"
+    ],
+    [
+     "color_desc",
+     "Chestnut",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20161029003441id_/http://www.allbreedpedigree.com:80/bj+alii+khartoum"
+    ]
+   ]
+  },
+  {
+   "horse_id": 27126,
+   "fields": {
+    "birth_year": 1978,
+    "color_desc": "Grey"
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "birth_year",
+     "1978",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20130515112635id_/http://www.allbreedpedigree.com:80/daweish"
+    ],
+    [
+     "color_desc",
+     "Grey",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20130515112635id_/http://www.allbreedpedigree.com:80/daweish"
+    ]
+   ]
+  },
+  {
+   "horse_id": 27146,
+   "fields": {
+    "birth_year": 1974,
+    "color_desc": "Black"
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "birth_year",
+     "1974",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20070212070532id_/http://www.allbreedpedigree.com:80/el+abd"
+    ],
+    [
+     "color_desc",
+     "Black",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20070212070532id_/http://www.allbreedpedigree.com:80/el+abd"
+    ]
+   ]
+  },
+  {
+   "horse_id": 27147,
+   "fields": {
+    "birth_year": 1973,
+    "color_desc": "Grey"
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "birth_year",
+     "1973",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20120703001756id_/http://www.allbreedpedigree.com:80/el+azraff"
+    ],
+    [
+     "color_desc",
+     "Grey",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20120703001756id_/http://www.allbreedpedigree.com:80/el+azraff"
+    ]
+   ]
+  },
+  {
+   "horse_id": 27151,
+   "fields": {
+    "birth_year": 1981,
+    "color_desc": "Grey"
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "birth_year",
+     "1981",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20080314165929id_/http://www.allbreedpedigree.com:80/el+masri+amir"
+    ],
+    [
+     "color_desc",
+     "Grey",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20080314165929id_/http://www.allbreedpedigree.com:80/el+masri+amir"
+    ]
+   ]
+  },
+  {
+   "horse_id": 27184,
+   "fields": {
+    "birth_year": 1995,
+    "color_desc": "Grey"
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "birth_year",
+     "1995",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20091001195744id_/http://www.allbreedpedigree.com:80/falcon+bhf"
+    ],
+    [
+     "color_desc",
+     "Grey",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20091001195744id_/http://www.allbreedpedigree.com:80/falcon+bhf"
+    ]
+   ]
+  },
+  {
+   "horse_id": 28136,
+   "fields": {
+    "birth_year": 1994,
+    "color_desc": "Grey"
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "birth_year",
+     "1994",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20100521062659id_/http://www.allbreedpedigree.com:80/akiysha+moon+dmf"
+    ],
+    [
+     "color_desc",
+     "Grey",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20100521062659id_/http://www.allbreedpedigree.com:80/akiysha+moon+dmf"
+    ]
+   ]
+  },
+  {
+   "horse_id": 28174,
+   "fields": {
+    "birth_year": 1998,
+    "color_desc": "Black"
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "birth_year",
+     "1998",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20230327170827id_/https://www.allbreedpedigree.com/amira+magic"
+    ],
+    [
+     "color_desc",
+     "Black",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20230327170827id_/https://www.allbreedpedigree.com/amira+magic"
+    ]
+   ]
+  },
+  {
+   "horse_id": 28183,
+   "fields": {
+    "birth_year": 1999,
+    "color_desc": "Chestnut"
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "birth_year",
+     "1999",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20180316182333id_/http://www.allbreedpedigree.com:80/anita+bint+estetyk"
+    ],
+    [
+     "color_desc",
+     "Chestnut",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20180316182333id_/http://www.allbreedpedigree.com:80/anita+bint+estetyk"
+    ]
+   ]
+  },
+  {
+   "horse_id": 28281,
+   "fields": {
+    "birth_year": 1995,
+    "color_desc": "Grey"
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "birth_year",
+     "1995",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20071017192827id_/http://www.allbreedpedigree.com:80/bint+saida+al+nasser"
+    ],
+    [
+     "color_desc",
+     "Grey",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20071017192827id_/http://www.allbreedpedigree.com:80/bint+saida+al+nasser"
+    ]
+   ]
+  },
+  {
+   "horse_id": 28325,
+   "fields": {
+    "birth_year": 1980,
+    "color_desc": "Bay"
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "birth_year",
+     "1980",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20121004083831id_/http://www.allbreedpedigree.com:80/century+canadiann"
+    ],
+    [
+     "color_desc",
+     "Bay",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20121004083831id_/http://www.allbreedpedigree.com:80/century+canadiann"
+    ]
+   ]
+  },
+  {
+   "horse_id": 28331,
+   "fields": {
+    "birth_year": 1973,
+    "color_desc": "Grey"
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "birth_year",
+     "1973",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20100518180526id_/http://www.allbreedpedigree.com:80/chazana"
+    ],
+    [
+     "color_desc",
+     "Grey",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20100518180526id_/http://www.allbreedpedigree.com:80/chazana"
+    ]
+   ]
+  },
+  {
+   "horse_id": 28366,
+   "fields": {
+    "birth_year": 1995,
+    "color_desc": "Black"
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "birth_year",
+     "1995",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20130902155350id_/http://www.allbreedpedigree.com:80/dar+thumbelina"
+    ],
+    [
+     "color_desc",
+     "Black",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20130902155350id_/http://www.allbreedpedigree.com:80/dar+thumbelina"
+    ]
+   ]
+  },
+  {
+   "horse_id": 28543,
+   "fields": {
+    "birth_year": 1969,
+    "color_desc": "Bay",
+    "father_id": 40550
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "birth_year",
+     "1969",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20170601162354id_/http://www.allbreedpedigree.com:80/fladra"
+    ],
+    [
+     "color_desc",
+     "Bay",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20170601162354id_/http://www.allbreedpedigree.com:80/fladra"
+    ],
+    [
+     "father_id",
+     "40550 (CELEBES (PL))",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20170601162354id_/http://www.allbreedpedigree.com:80/fladra"
+    ]
+   ]
+  },
+  {
+   "horse_id": 28675,
+   "fields": {
+    "birth_year": 1979
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "birth_year",
+     "1979",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20131005033041id_/http://www.allbreedpedigree.com:80/haboub"
+    ]
+   ]
+  },
+  {
+   "horse_id": 29872,
+   "fields": {
+    "color_desc": "Bay"
+   },
+   "sources": [
+    "wayback_pedigreequery"
+   ],
+   "details": [
+    [
+     "color_desc",
+     "Bay",
+     "wayback_pedigreequery",
+     "https://web.archive.org/web/20051104011402id_/http://www.pedigreequery.com:80/rose+coral"
+    ]
+   ]
+  },
+  {
+   "horse_id": 40367,
+   "fields": {
+    "birth_year": 1976,
+    "color_desc": "Bay",
+    "father_id": 15541,
+    "mother_id": 45794
+   },
+   "sources": [
+    "wayback_sporthorse"
+   ],
+   "details": [
+    [
+     "birth_year",
+     "1976",
+     "wayback_sporthorse",
+     "https://web.archive.org/web/20191215095637id_/https://sporthorse-data.com/pedigree/bataan-0"
+    ],
+    [
+     "color_desc",
+     "Bay",
+     "wayback_sporthorse",
+     "https://web.archive.org/web/20191215095637id_/https://sporthorse-data.com/pedigree/bataan-0"
+    ],
+    [
+     "father_id",
+     "15541 (BANAT (PL))",
+     "wayback_sporthorse",
+     "https://web.archive.org/web/20191215095637id_/https://sporthorse-data.com/pedigree/bataan-0"
+    ],
+    [
+     "mother_id",
+     "45794 (CANTATA (SE))",
+     "wayback_sporthorse",
+     "https://web.archive.org/web/20191215095637id_/https://sporthorse-data.com/pedigree/bataan-0"
+    ]
+   ]
+  },
+  {
+   "horse_id": 40489,
+   "fields": {
+    "birth_year": 1970
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "birth_year",
+     "1970",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20050506035127id_/http://www.allbreedpedigree.com:80/bint+magidaa"
+    ]
+   ]
+  },
+  {
+   "horse_id": 40684,
+   "fields": {
+    "birth_year": 1987
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "birth_year",
+     "1987",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20081201064724id_/http://www.allbreedpedigree.com:80/daheda"
+    ]
+   ]
+  },
+  {
+   "horse_id": 40778,
+   "fields": {
+    "birth_year": 1948,
+    "color_desc": "Chestnut"
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "birth_year",
+     "1948",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20060331085128id_/http://www.allbreedpedigree.com:80/disaan"
+    ],
+    [
+     "color_desc",
+     "Chestnut",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20060331085128id_/http://www.allbreedpedigree.com:80/disaan"
+    ]
+   ]
+  },
+  {
+   "horse_id": 41011,
+   "fields": {
+    "father_id": 43806,
+    "mother_id": 47050
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "father_id",
+     "43806 (Raktha)",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20070324143202id_/http://www.allbreedpedigree.com:80/electric+silver"
+    ],
+    [
+     "mother_id",
+     "47050 (Silfina)",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20070324143202id_/http://www.allbreedpedigree.com:80/electric+silver"
+    ]
+   ]
+  },
+  {
+   "horse_id": 41239,
+   "fields": {
+    "father_id": 10016186
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "father_id",
+     "10016186 (TORNADO (US))",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20070107130638id_/http://www.allbreedpedigree.com:80/gold-n-flame"
+    ]
+   ]
+  },
+  {
+   "horse_id": 45841,
+   "fields": {
+    "birth_year": 1978,
+    "color_desc": "Grey"
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "birth_year",
+     "1978",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20130515112635id_/http://www.allbreedpedigree.com:80/daweish"
+    ],
+    [
+     "color_desc",
+     "Grey",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20130515112635id_/http://www.allbreedpedigree.com:80/daweish"
+    ]
+   ]
+  },
+  {
+   "horse_id": 45846,
+   "fields": {
+    "birth_year": 1982,
+    "color_desc": "Grey"
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "birth_year",
+     "1982",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20090226104816id_/http://www.allbreedpedigree.com:80/de+la+reina"
+    ],
+    [
+     "color_desc",
+     "Grey",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20090226104816id_/http://www.allbreedpedigree.com:80/de+la+reina"
+    ]
+   ]
+  },
+  {
+   "horse_id": 45886,
+   "fields": {
+    "birth_year": 1974
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "birth_year",
+     "1974",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20070212070532id_/http://www.allbreedpedigree.com:80/el+abd"
+    ]
+   ]
+  },
+  {
+   "horse_id": 47712,
+   "fields": {
+    "birth_year": 1964
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "birth_year",
+     "1964",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20121117075450id_/http://www.allbreedpedigree.com:80/doruhan"
+    ]
+   ]
+  },
+  {
+   "horse_id": 47773,
+   "fields": {
+    "birth_year": 1969,
+    "color_desc": "Chestnut"
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "birth_year",
+     "1969",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20080112145555id_/http://www.allbreedpedigree.com:80/elef"
+    ],
+    [
+     "color_desc",
+     "Chestnut",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20080112145555id_/http://www.allbreedpedigree.com:80/elef"
+    ]
+   ]
+  },
+  {
+   "horse_id": 48165,
+   "fields": {
+    "birth_year": 1977,
+    "color_desc": "Black"
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "birth_year",
+     "1977",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20080228015301id_/http://www.allbreedpedigree.com:80/dunabasque"
+    ],
+    [
+     "color_desc",
+     "Black",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20080228015301id_/http://www.allbreedpedigree.com:80/dunabasque"
+    ]
+   ]
+  },
+  {
+   "horse_id": 100277,
+   "fields": {
+    "birth_year": 1975,
+    "color_desc": "Grey"
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "birth_year",
+     "1975",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20141031085439id_/http://www.allbreedpedigree.com:80/gauchadita"
+    ],
+    [
+     "color_desc",
+     "Grey",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20141031085439id_/http://www.allbreedpedigree.com:80/gauchadita"
+    ]
+   ]
+  },
+  {
+   "horse_id": 100455,
+   "fields": {
+    "birth_year": 1987,
+    "color_desc": "Bay"
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "birth_year",
+     "1987",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20160608004209id_/http://www.allbreedpedigree.com:80/ba+duet"
+    ],
+    [
+     "color_desc",
+     "Bay",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20160608004209id_/http://www.allbreedpedigree.com:80/ba+duet"
+    ]
+   ]
+  },
+  {
+   "horse_id": 100549,
+   "fields": {
+    "father_id": 101721
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "father_id",
+     "101721 (DJERBA OUA (FR))",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20071221060715id_/http://www.allbreedpedigree.com:80/deborah+iv"
+    ]
+   ]
+  },
+  {
+   "horse_id": 100637,
+   "fields": {
+    "color_desc": "Grey"
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "color_desc",
+     "Grey",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20060813181119id_/http://www.allbreedpedigree.com:80/fikri"
+    ]
+   ]
+  },
+  {
+   "horse_id": 100824,
+   "fields": {
+    "color_desc": "Chestnut"
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "color_desc",
+     "Chestnut",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20071021183015id_/http://www.allbreedpedigree.com:80/esmet+ali"
+    ]
+   ]
+  },
+  {
+   "horse_id": 100916,
+   "fields": {
+    "color_desc": "Grey"
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "color_desc",
+     "Grey",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20130906015011id_/http://www.allbreedpedigree.com:80/alihana+el+jamaal"
+    ]
+   ]
+  },
+  {
+   "horse_id": 100918,
+   "fields": {
+    "birth_year": 1991,
+    "color_desc": "Grey"
+   },
+   "sources": [
+    "wayback_sporthorse"
+   ],
+   "details": [
+    [
+     "birth_year",
+     "1991",
+     "wayback_sporthorse",
+     "https://web.archive.org/web/20210813202834id_/https://sporthorse-data.com/pedigree/bint-maboubah"
+    ],
+    [
+     "color_desc",
+     "Grey",
+     "wayback_sporthorse",
+     "https://web.archive.org/web/20210813202834id_/https://sporthorse-data.com/pedigree/bint-maboubah"
+    ]
+   ]
+  },
+  {
+   "horse_id": 100971,
+   "fields": {
+    "birth_year": 1993,
+    "color_desc": "Bay"
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "birth_year",
+     "1993",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20170824023150id_/http://www.allbreedpedigree.com:80/ea+moongypsy+echo"
+    ],
+    [
+     "color_desc",
+     "Bay",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20170824023150id_/http://www.allbreedpedigree.com:80/ea+moongypsy+echo"
+    ]
+   ]
+  },
+  {
+   "horse_id": 101252,
+   "fields": {
+    "father_id": 15458
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "father_id",
+     "15458 (ALADDINN (SE))",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20070825111117id_/http://www.allbreedpedigree.com:80/ah+south+pacific"
+    ]
+   ]
+  },
+  {
+   "horse_id": 101705,
+   "fields": {
+    "color_desc": "Chestnut"
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "color_desc",
+     "Chestnut",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20071225212517id_/http://www.allbreedpedigree.com:80/djouran"
+    ]
+   ]
+  },
+  {
+   "horse_id": 101721,
+   "fields": {
+    "father_id": 15850
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "father_id",
+     "15850 (DRAGON (FR))",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20071022042615id_/http://www.allbreedpedigree.com:80/djerba+oua"
+    ]
+   ]
+  },
+  {
+   "horse_id": 200085,
+   "fields": {
+    "color_desc": "Bay"
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "color_desc",
+     "Bay",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20051025210238id_/http://www.allbreedpedigree.com:80/chevalerie"
+    ]
+   ]
+  },
+  {
+   "horse_id": 200092,
+   "fields": {
+    "color_desc": "Brown"
+   },
+   "sources": [
+    "wayback_pedigreequery",
+    "wayback_sporthorse"
+   ],
+   "details": [
+    [
+     "color_desc",
+     "Brown",
+     "wayback_sporthorse",
+     "https://web.archive.org/web/20250606094132id_/https://sporthorse-data.com/pedigree/bull-lea"
+    ]
+   ]
+  },
+  {
+   "horse_id": 602118,
+   "fields": {
+    "birth_year": 2002
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "birth_year",
+     "2002",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20090902091437id_/http://www.allbreedpedigree.com:80/continus+grannus"
+    ]
+   ]
+  },
+  {
+   "horse_id": 10001947,
+   "fields": {
+    "color_desc": "Bay"
+   },
+   "sources": [
+    "wayback_sporthorse"
+   ],
+   "details": [
+    [
+     "color_desc",
+     "Bay",
+     "wayback_sporthorse",
+     "https://web.archive.org/web/20191119125345id_/https://sporthorse-data.com/pedigree/cindy-59"
+    ]
+   ]
+  },
+  {
+   "horse_id": 10003298,
+   "fields": {
+    "birth_year": 1997,
+    "father_id": 603274,
+    "mother_id": 10108798
+   },
+   "sources": [
+    "wayback_horsetelex"
+   ],
+   "details": [
+    [
+     "birth_year",
+     "1997",
+     "wayback_horsetelex",
+     "https://web.archive.org/web/20190602182412id_/https://www.horsetelex.com/horses/pedigree/148714/cassandra-z"
+    ],
+    [
+     "father_id",
+     "603274 (CARTHAGO)",
+     "wayback_horsetelex",
+     "https://web.archive.org/web/20190602182412id_/https://www.horsetelex.com/horses/pedigree/148714/cassandra-z"
+    ],
+    [
+     "mother_id",
+     "10108798 (Astara)",
+     "wayback_horsetelex",
+     "https://web.archive.org/web/20190602182412id_/https://www.horsetelex.com/horses/pedigree/148714/cassandra-z"
+    ]
+   ]
+  },
+  {
+   "horse_id": 10003381,
+   "fields": {
+    "father_id": 603251
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "father_id",
+     "603251 (CONTENDER)",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20180429051121id_/http://www.allbreedpedigree.com/con+air"
+    ]
+   ]
+  },
+  {
+   "horse_id": 10005270,
+   "fields": {
+    "father_id": 43770,
+    "mother_id": 40440
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "father_id",
+     "43770 (PIETUSZOK (SU))",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20080302051001id_/http://www.allbreedpedigree.com:80/bajram"
+    ],
+    [
+     "mother_id",
+     "40440 (BANDOLA (PL))",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20080302051001id_/http://www.allbreedpedigree.com:80/bajram"
+    ]
+   ]
+  },
+  {
+   "horse_id": 10007289,
+   "fields": {
+    "father_id": 800061
+   },
+   "sources": [
+    "wayback_horsetelex"
+   ],
+   "details": [
+    [
+     "father_id",
+     "800061 (CARTHINO Z)",
+     "wayback_horsetelex",
+     "https://web.archive.org/web/20210308133645id_/https://www.horsetelex.com/horses/pedigree/1622821/diogrande"
+    ]
+   ]
+  },
+  {
+   "horse_id": 10008531,
+   "fields": {
+    "birth_year": 1985,
+    "color_desc": "Grey",
+    "father_id": 10011956,
+    "mother_id": 10011957
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "birth_year",
+     "1985",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20200617032930id_/https://www.allbreedpedigree.com/corrado"
+    ],
+    [
+     "color_desc",
+     "Grey",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20200617032930id_/https://www.allbreedpedigree.com/corrado"
+    ],
+    [
+     "father_id",
+     "10011956 (COR DE LA BRYERE)",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20200617032930id_/https://www.allbreedpedigree.com/corrado"
+    ],
+    [
+     "mother_id",
+     "10011957 (SOLEIL)",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20200617032930id_/https://www.allbreedpedigree.com/corrado"
+    ]
+   ]
+  },
+  {
+   "horse_id": 10009314,
+   "fields": {
+    "color_desc": "Bay"
+   },
+   "sources": [
+    "wayback_sporthorse"
+   ],
+   "details": [
+    [
+     "color_desc",
+     "Bay",
+     "wayback_sporthorse",
+     "https://web.archive.org/web/20210808230757id_/https://sporthorse-data.com/pedigree/calando-i"
+    ]
+   ]
+  },
+  {
+   "horse_id": 10013541,
+   "fields": {
+    "birth_year": 1988
+   },
+   "sources": [
+    "wayback_horsetelex"
+   ],
+   "details": [
+    [
+     "birth_year",
+     "1988",
+     "wayback_horsetelex",
+     "https://web.archive.org/web/20190920184353id_/https://www.horsetelex.com/horses/pedigree/167959/pretty"
+    ]
+   ]
+  },
+  {
+   "horse_id": 10014168,
+   "fields": {
+    "mother_id": 45848
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "mother_id",
+     "45848 (DEEANAH (US))",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20170812205422id_/http://www.allbreedpedigree.com:80/el+bahja+deamant"
+    ]
+   ]
+  },
+  {
+   "horse_id": 10014730,
+   "fields": {
+    "color_desc": "Black"
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "color_desc",
+     "Black",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20180614230853id_/http://www.allbreedpedigree.com:80/don+index"
+    ]
+   ]
+  },
+  {
+   "horse_id": 10015304,
+   "fields": {
+    "birth_year": 1990
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "birth_year",
+     "1990",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20130715023638id_/http://www.allbreedpedigree.com:80/erlanda"
+    ]
+   ]
+  },
+  {
+   "horse_id": 10016115,
+   "fields": {
+    "father_id": 100547,
+    "mother_id": 102012
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "father_id",
+     "100547 (BADR BEDUR (PL))",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20111108023028id_/http://www.allbreedpedigree.com:80/dratwa"
+    ],
+    [
+     "mother_id",
+     "102012 (DARDA (PL))",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20111108023028id_/http://www.allbreedpedigree.com:80/dratwa"
+    ]
+   ]
+  },
+  {
+   "horse_id": 10016290,
+   "fields": {
+    "father_id": 27802
+   },
+   "sources": [
+    "wayback_pedigreequery"
+   ],
+   "details": [
+    [
+     "father_id",
+     "27802 (BALDRIC (USA))",
+     "wayback_pedigreequery",
+     "https://web.archive.org/web/20050522163933id_/http://www.pedigreequery.com:80/without+fear"
+    ]
+   ]
+  },
+  {
+   "horse_id": 10016425,
+   "fields": {
+    "father_id": 10019154
+   },
+   "sources": [
+    "wayback_horsetelex"
+   ],
+   "details": [
+    [
+     "father_id",
+     "10019154 (RAMZES X)",
+     "wayback_horsetelex",
+     "https://web.archive.org/web/20190919022427id_/https://www.horsetelex.com/horses/pedigree/1701083/marion"
+    ]
+   ]
+  },
+  {
+   "horse_id": 10016620,
+   "fields": {
+    "birth_year": 1984,
+    "mother_id": 10001280
+   },
+   "sources": [
+    "wayback_sporthorse"
+   ],
+   "details": [
+    [
+     "birth_year",
+     "1984",
+     "wayback_sporthorse",
+     "https://web.archive.org/web/20191214212116id_/https://sporthorse-data.com/pedigree/cent-3"
+    ],
+    [
+     "mother_id",
+     "10001280 (CESA (SE))",
+     "wayback_sporthorse",
+     "https://web.archive.org/web/20191214212116id_/https://sporthorse-data.com/pedigree/cent-3"
+    ]
+   ]
+  },
+  {
+   "horse_id": 10018605,
+   "fields": {
+    "father_id": 10002629
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "father_id",
+     "10002629 (FLORESTAN I)",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20070311094641id_/http://www.allbreedpedigree.com:80/florencio"
+    ]
+   ]
+  },
+  {
+   "horse_id": 10019063,
+   "fields": {
+    "father_id": 35145
+   },
+   "sources": [
+    "wayback_pedigreequery"
+   ],
+   "details": [
+    [
+     "father_id",
+     "35145 (ALYCIDON (GB))",
+     "wayback_pedigreequery",
+     "https://web.archive.org/web/20050516150328id_/http://www.pedigreequery.com:80/shadow"
+    ]
+   ]
+  },
+  {
+   "horse_id": 10019067,
+   "fields": {
+    "father_id": 27840,
+    "mother_id": 10019035
+   },
+   "sources": [
+    "wayback_pedigreequery"
+   ],
+   "details": [
+    [
+     "father_id",
+     "27840 (GREY SOVEREIGN (GB))",
+     "wayback_pedigreequery",
+     "https://web.archive.org/web/20050518190107id_/http://www.pedigreequery.com:80/matatina"
+    ],
+    [
+     "mother_id",
+     "10019035 (ZANZARA (GB))",
+     "wayback_pedigreequery",
+     "https://web.archive.org/web/20050518190107id_/http://www.pedigreequery.com:80/matatina"
+    ]
+   ]
+  },
+  {
+   "horse_id": 10019240,
+   "fields": {
+    "color_desc": "Brown"
+   },
+   "sources": [
+    "wayback_horsetelex"
+   ],
+   "details": [
+    [
+     "color_desc",
+     "Brown",
+     "wayback_horsetelex",
+     "https://web.archive.org/web/20190331200043id_/https://www.horsetelex.com/horses/pedigree/1453/marlon-xx"
+    ]
+   ]
+  },
+  {
+   "horse_id": 10020425,
+   "fields": {
+    "birth_year": 1985,
+    "father_id": 15811,
+    "mother_id": 101005
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "birth_year",
+     "1985",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20170225152809id_/http://www.allbreedpedigree.com:80/darlei"
+    ],
+    [
+     "father_id",
+     "15811 (ASWAN (EG))",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20170225152809id_/http://www.allbreedpedigree.com:80/darlei"
+    ],
+    [
+     "mother_id",
+     "101005 (NATURSHITSA (SU))",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20170225152809id_/http://www.allbreedpedigree.com:80/darlei"
+    ]
+   ]
+  },
+  {
+   "horse_id": 10021260,
+   "fields": {
+    "birth_year": 2000
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "birth_year",
+     "2000",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20070220040931id_/http://www.allbreedpedigree.com:80/dorina"
+    ]
+   ]
+  },
+  {
+   "horse_id": 10021316,
+   "fields": {
+    "father_id": 603274,
+    "mother_id": 10013282
+   },
+   "sources": [
+    "wayback_horsetelex"
+   ],
+   "details": [
+    [
+     "father_id",
+     "603274 (CARTHAGO)",
+     "wayback_horsetelex",
+     "https://web.archive.org/web/20200926024003id_/https://www.horsetelex.com/horses/pedigree/1675514/thorradina-jpc"
+    ],
+    [
+     "mother_id",
+     "10013282 (JULIETTA)",
+     "wayback_horsetelex",
+     "https://web.archive.org/web/20200926024003id_/https://www.horsetelex.com/horses/pedigree/1675514/thorradina-jpc"
+    ]
+   ]
+  },
+  {
+   "horse_id": 10022660,
+   "fields": {
+    "birth_year": 1990,
+    "father_id": 600285
+   },
+   "sources": [
+    "wayback_horsetelex"
+   ],
+   "details": [
+    [
+     "birth_year",
+     "1990",
+     "wayback_horsetelex",
+     "https://web.archive.org/web/20190427212003id_/https://www.horsetelex.com/horses/pedigree/16386/nonstop"
+    ],
+    [
+     "father_id",
+     "600285 (DARCO)",
+     "wayback_horsetelex",
+     "https://web.archive.org/web/20190427212003id_/https://www.horsetelex.com/horses/pedigree/16386/nonstop"
+    ]
+   ]
+  },
+  {
+   "horse_id": 10026122,
+   "fields": {
+    "color_desc": "Brown"
+   },
+   "sources": [
+    "wayback_horsetelex"
+   ],
+   "details": [
+    [
+     "color_desc",
+     "Brown",
+     "wayback_horsetelex",
+     "https://web.archive.org/web/20190719075407id_/https://www.horsetelex.com/horses/pedigree/1678136/action-blue"
+    ]
+   ]
+  },
+  {
+   "horse_id": 10102314,
+   "fields": {
+    "mother_id": 10023191
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "mother_id",
+     "10023191 (DESKA HJE (AE))",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20160704123332id_/http://www.allbreedpedigree.com:80/aj+dinar"
+    ]
+   ]
+  },
+  {
+   "horse_id": 10106241,
+   "fields": {
+    "father_id": 12691,
+    "mother_id": 12243
+   },
+   "sources": [
+    "wayback_allbreed"
+   ],
+   "details": [
+    [
+     "father_id",
+     "12691 (MURISCH (IT))",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20130314155337id_/http://www.allbreedpedigree.com:80/dalila+lip"
+    ],
+    [
+     "mother_id",
+     "12243 (DAAFINA (US))",
+     "wayback_allbreed",
+     "https://web.archive.org/web/20130314155337id_/http://www.allbreedpedigree.com:80/dalila+lip"
+    ]
+   ]
+  }
+ ]
+}
