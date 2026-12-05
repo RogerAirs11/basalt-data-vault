@@ -1,33 +1,33 @@
 #!/usr/bin/env python3
 """Catch-up sync for Cloudflare D1 after daily free-tier read quota (code 7500) resets at 00:00 UTC:
-1) Cleans false homonym parent links identified in the Waves 2-6 audit.
-2) Applies Wave 7 BLUP.SE Sport Horse updates (/home/user/wave7_blup_validated.json).
-3) Applies Wave 8 internal canonical normalizations (/home/user/wave8_internal_validated.json).
-4) Applies Wave 8 Wayback Machine updates (/home/user/wave8_wb_validated.json).
-5) Applies sex_code normalization from sex_desc and dam roles.
-6) Verifies D1 parity against Turso/Supabase.
+1) Cleans confirmed false homonym parent links from Waves 2-6.
+2) Applies Waves 7, 8 (internal + Wayback), 9A, 9B, and 9C SQL batches in idempotent 40-stmt chunks
+   WITHOUT repeating full-table state/facet scans after every wave (keeps total D1 row reads well
+   inside the 5,000,000/day free-tier cap).
+3) Applies sex_code normalization from sex_desc and dam roles.
+4) Runs ONE final state/facet/filter-count + deduplicated incremental FTS5/trigram sync and verifies D1 parity.
 """
 import json
 import re
-import subprocess
 import sys
+import urllib.error
 import urllib.request
+
+sys.path.insert(0, "/home/user")
+from apply_enrichment_parity import build_sqlite_state_sync, build_sql_batches
 
 CREDS_PATH = "/home/user/uploads/RogerAirs11-Creds.md"
 D1_URL = "https://api.cloudflare.com/client/v4/accounts/d75bc9215eaa1c0fc53b7f716195fdfc/d1/database/f527d88f-c274-4a11-8d17-37dc43ba9027/query"
 
-BAD_FIDS = [
-    27037, 29794, 34994, 40472, 100958, 500148, 800182, 800291, 10001674,
-    10001950, 10015230, 10016474, 10022806, 10024130, 10024132, 10026824,
-    10103475, 10120736, 10121146,
+BUNDLES = [
+    "/home/user/wave7_blup_validated.json",
+    "/home/user/wave8_internal_validated.json",
+    "/home/user/wave8_wb_validated.json",
+    "/home/user/wave9a_internal_validated.json",
+    "/home/user/wave9b_iran_validated.json",
+    "/home/user/wave9c_wb_validated.json",
 ]
-BAD_MIDS = [
-    27612, 29794, 30051, 100651, 101652, 200112, 200492, 200751, 600762,
-    602810, 800082, 800182, 10001249, 10001482, 10001911, 10002901, 10013581,
-    10014731, 10019297, 10019963, 10020748, 10021117, 10022851, 10024130,
-    10024132, 10102694, 10105098, 10120324,
-]
-# Keep only actual confirmed false homonyms (excluding true TB matches 100958, 10016474, 10024130, 10024132)
+
 CONFIRMED_BAD_FIDS = [
     27037, 29794, 34994, 40472, 500148, 800182, 800291, 10001674,
     10001950, 10015230, 10022806, 10026824, 10103475, 10120736, 10121146,
@@ -39,14 +39,28 @@ CONFIRMED_BAD_MIDS = [
     10105098, 10120324,
 ]
 
+TOTAL_ROWS_READ = 0
+TOTAL_ROWS_WRITTEN = 0
 
-def d1_exec(cf_tok: str, sql: str):
+
+def d1_exec(cf_tok: str, sql: str, timeout: int = 60):
+    global TOTAL_ROWS_READ, TOTAL_ROWS_WRITTEN
     req = urllib.request.Request(
         D1_URL,
         headers={"Authorization": f"Bearer {cf_tok}", "Content-Type": "application/json"},
-        method="POST", data=json.dumps({"sql": sql}).encode(),
+        method="POST",
+        data=json.dumps({"sql": sql}).encode(),
     )
-    return json.loads(urllib.request.urlopen(req, timeout=60).read().decode())["result"]
+    try:
+        resp = json.loads(urllib.request.urlopen(req, timeout=timeout).read().decode())
+    except urllib.error.HTTPError as e:
+        body = e.read().decode()
+        raise RuntimeError(f"D1 HTTP {e.code}: {body[:300]}") from e
+    for r in resp.get("result", []):
+        m = r.get("meta") or {}
+        TOTAL_ROWS_READ += int(m.get("rows_read", 0))
+        TOTAL_ROWS_WRITTEN += int(m.get("rows_written", 0))
+    return resp["result"]
 
 
 def main():
@@ -59,38 +73,85 @@ def main():
 
     f_csv = ",".join(map(str, CONFIRMED_BAD_FIDS))
     m_csv = ",".join(map(str, CONFIRMED_BAD_MIDS))
-    d1_exec(cf_tok, f"UPDATE horses SET father_id=NULL WHERE id IN ({f_csv})")
-    d1_exec(cf_tok, f"UPDATE horses SET mother_id=NULL WHERE id IN ({m_csv})")
-    d1_exec(cf_tok, f"DELETE FROM horse_public_source_details WHERE field='father_id' AND horse_id IN ({f_csv})")
-    d1_exec(cf_tok, f"DELETE FROM horse_public_source_details WHERE field='mother_id' AND horse_id IN ({m_csv})")
-    d1_exec(cf_tok, f"UPDATE horse_search_source SET father_name='' WHERE horse_id IN ({f_csv})")
-    d1_exec(cf_tok, f"UPDATE horse_search_source SET mother_name='' WHERE horse_id IN ({m_csv})")
+    cleanup_stmts = [
+        f"UPDATE horses SET father_id=NULL WHERE id IN ({f_csv})",
+        f"UPDATE horses SET mother_id=NULL WHERE id IN ({m_csv})",
+        f"DELETE FROM horse_public_source_details WHERE field='father_id' AND horse_id IN ({f_csv})",
+        f"DELETE FROM horse_public_source_details WHERE field='mother_id' AND horse_id IN ({m_csv})",
+        f"UPDATE horse_search_source SET father_name='' WHERE horse_id IN ({f_csv})",
+        f"UPDATE horse_search_source SET mother_name='' WHERE horse_id IN ({m_csv})",
+    ]
+    d1_exec(cf_tok, ";\n".join(cleanup_stmts) + ";")
     print("D1 false-homonym cleanup applied.")
 
-    for bundle_path in [
-        "/home/user/wave7_blup_validated.json",
-        "/home/user/wave8_internal_validated.json",
-        "/home/user/wave8_wb_validated.json",
-        "/home/user/wave9a_internal_validated.json",
-        "/home/user/wave9b_iran_validated.json",
-        "/home/user/wave9c_wb_validated.json",
-    ]:
-        subprocess.run([
-            "python3", "/home/user/apply_enrichment_parity.py",
-            "--bundle-in", bundle_path,
-            "--apply-d1",
-        ], check=True)
+    all_changed_ids = set(CONFIRMED_BAD_FIDS) | set(CONFIRMED_BAD_MIDS)
+    for bundle_path in BUNDLES:
+        bundle = json.load(open(bundle_path, encoding="utf-8"))
+        updates = bundle["updates"]
+        stmts = build_sql_batches(updates, "sqlite")
+        for u in updates:
+            if any(k in u["fields"] for k in ("breed_desc", "microchip_no", "father_id", "mother_id")):
+                all_changed_ids.add(int(u["horse_id"]))
+        for i in range(0, len(stmts), 40):
+            d1_exec(cf_tok, ";\n".join(stmts[i:i + 40]) + ";")
+        print(f"Applied {bundle_path} ({len(updates)} horses, {len(stmts)} stmts) | cum rows_read={TOTAL_ROWS_READ:,}, rows_written={TOTAL_ROWS_WRITTEN:,}")
 
-    d1_exec(cf_tok, "UPDATE horses SET sex_code='1' WHERE deleted_at IS NULL AND COALESCE(TRIM(sex_code),'') IN ('','0') AND sex_desc IN ('Colt','Stallion','نریان')")
-    d1_exec(cf_tok, "UPDATE horses SET sex_code='2' WHERE deleted_at IS NULL AND COALESCE(TRIM(sex_code),'') IN ('','0') AND sex_desc IN ('Filly','Mare','مادیان')")
-    d1_exec(cf_tok, (
-        "UPDATE horses SET sex_code='2' "
-        "WHERE deleted_at IS NULL AND is_active=1 AND COALESCE(TRIM(sex_code),'') IN ('','0') "
-        "AND EXISTS(SELECT 1 FROM horses c WHERE c.deleted_at IS NULL AND c.is_active=1 AND c.mother_id=horses.id) "
-        "AND NOT EXISTS(SELECT 1 FROM horses c WHERE c.deleted_at IS NULL AND c.is_active=1 AND c.father_id=horses.id)"
-    ))
+    sex_stmts = [
+        "UPDATE horses SET sex_code='1' WHERE deleted_at IS NULL AND COALESCE(TRIM(sex_code),'') IN ('','0') AND sex_desc IN ('Colt','Stallion','نریان')",
+        "UPDATE horses SET sex_code='2' WHERE deleted_at IS NULL AND COALESCE(TRIM(sex_code),'') IN ('','0') AND sex_desc IN ('Filly','Mare','مادیان')",
+        (
+            "UPDATE horses SET sex_code='2' "
+            "WHERE deleted_at IS NULL AND is_active=1 AND COALESCE(TRIM(sex_code),'') IN ('','0') "
+            "AND EXISTS(SELECT 1 FROM horses c WHERE c.deleted_at IS NULL AND c.is_active=1 AND c.mother_id=horses.id) "
+            "AND NOT EXISTS(SELECT 1 FROM horses c WHERE c.deleted_at IS NULL AND c.is_active=1 AND c.father_id=horses.id)"
+        ),
+    ]
+    d1_exec(cf_tok, ";\n".join(sex_stmts) + ";", timeout=90)
+    print("D1 sex_code normalization applied.")
 
-    res = d1_exec(cf_tok, (
+    # Single final state + facet + filter_counts + targeted FTS5/trigram sync
+    q = ";\n".join([
+        "SELECT COUNT(*) AS c FROM horses WHERE deleted_at IS NULL AND is_active=1 AND father_id IS NOT NULL AND mother_id IS NOT NULL",
+        "SELECT COUNT(*) AS c FROM horses WHERE deleted_at IS NULL AND father_id IS NOT NULL",
+        "SELECT COUNT(*) AS c FROM horses WHERE deleted_at IS NULL AND mother_id IS NOT NULL",
+        "SELECT breed_desc AS v, COUNT(*) AS c FROM horses WHERE deleted_at IS NULL AND is_active=1 AND breed_desc IS NOT NULL AND TRIM(breed_desc) NOT IN ('','----') GROUP BY breed_desc ORDER BY c DESC",
+        "SELECT color_desc AS v, COUNT(*) AS c FROM horses WHERE deleted_at IS NULL AND is_active=1 AND color_desc IS NOT NULL AND TRIM(color_desc) NOT IN ('','----') GROUP BY color_desc ORDER BY c DESC",
+        "SELECT (birth_year/10)*10 AS v, COUNT(*) AS c FROM horses WHERE deleted_at IS NULL AND is_active=1 AND birth_year BETWEEN 1850 AND 2029 GROUP BY (birth_year/10)*10 ORDER BY v DESC",
+        "SELECT revision, payload_json FROM registry_public_meta_state WHERE id=1",
+        "SELECT revision, payload_json FROM registry_public_facet_state WHERE id=1",
+    ])
+    res = d1_exec(cf_tok, q, timeout=90)
+    both_cnt = int(res[0]["results"][0]["c"])
+    sire_cnt = int(res[1]["results"][0]["c"])
+    dam_cnt = int(res[2]["results"][0]["c"])
+    breeds = [{"count": int(r["c"]), "value": r["v"]} for r in res[3]["results"]]
+    colors = [{"count": int(r["c"]), "value": r["v"]} for r in res[4]["results"]]
+    decades = [{"count": int(r["c"]), "value": int(r["v"])} for r in res[5]["results"]]
+    m_row = res[6]["results"][0]
+    f_row = res[7]["results"][0]
+
+    fc_stmts = build_sqlite_state_sync(
+        both_cnt, sire_cnt, dam_cnt, breeds, colors, decades,
+        int(m_row["revision"]), json.loads(m_row["payload_json"]),
+        int(f_row["revision"]), json.loads(f_row["payload_json"]),
+        full_rebuild=False,
+    )
+    changed_ids = sorted(map(str, all_changed_ids))
+    for k in range(0, len(changed_ids), 200):
+        id_csv = ",".join(changed_ids[k:k + 200])
+        fc_stmts.append(f"DELETE FROM horse_search_fts WHERE rowid IN ({id_csv})")
+        fc_stmts.append(
+            "INSERT INTO horse_search_fts(rowid, name_latin, name_native, identifiers, owners, breeders, father_name, mother_name, places, breed, all_text) "
+            f"SELECT horse_id, name_latin, name_native, identifiers, owners, breeders, father_name, mother_name, places, breed, all_text FROM horse_search_source WHERE horse_id IN ({id_csv})"
+        )
+        fc_stmts.append(f"DELETE FROM horse_search_trigram WHERE rowid IN ({id_csv})")
+        fc_stmts.append(
+            f"INSERT INTO horse_search_trigram(rowid, all_text) SELECT horse_id, all_text FROM horse_search_source WHERE horse_id IN ({id_csv})"
+        )
+    for j in range(0, len(fc_stmts), 25):
+        d1_exec(cf_tok, ";\n".join(fc_stmts[j:j + 25]) + ";", timeout=90)
+
+    parity = d1_exec(cf_tok, (
         "SELECT COUNT(*) total_horses, "
         "SUM(CASE WHEN deleted_at IS NULL AND is_active=1 THEN 1 ELSE 0 END) active_horses, "
         "SUM(CASE WHEN deleted_at IS NULL AND is_active=1 AND father_id IS NOT NULL THEN 1 ELSE 0 END) active_sire, "
@@ -103,7 +164,7 @@ def main():
         "SUM(CASE WHEN deleted_at IS NULL AND is_active=1 AND COALESCE(TRIM(sex_code),'') NOT IN ('','0') THEN 1 ELSE 0 END) active_sex "
         "FROM horses"
     ))[0]["results"][0]
-    print("D1 post-catchup parity:", res)
+    print(f"D1 post-catchup parity (cum rows_read={TOTAL_ROWS_READ:,}, rows_written={TOTAL_ROWS_WRITTEN:,}):", parity)
 
 
 if __name__ == "__main__":
