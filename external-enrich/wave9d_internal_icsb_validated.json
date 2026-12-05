@@ -1,0 +1,386 @@
+{
+  "stats": {
+    "wave": "wave9d_internal_icsb",
+    "total_horses": 22,
+    "field_counts": {
+      "breed_desc": 14,
+      "color_desc": 8
+    }
+  },
+  "updates": [
+    {
+      "horse_id": 10109617,
+      "fields": {
+        "breed_desc": "Thoroughbred"
+      },
+      "sources": [
+        "internal_parent_breeds"
+      ],
+      "details": [
+        [
+          "breed_desc",
+          "Thoroughbred",
+          "internal_parent_breeds",
+          "parents:ThoroughbredxThoroughbred"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10109720,
+      "fields": {
+        "breed_desc": "Thoroughbred"
+      },
+      "sources": [
+        "internal_parent_breeds"
+      ],
+      "details": [
+        [
+          "breed_desc",
+          "Thoroughbred",
+          "internal_parent_breeds",
+          "parents:ThoroughbredxThoroughbred"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10109775,
+      "fields": {
+        "breed_desc": "Thoroughbred"
+      },
+      "sources": [
+        "internal_parent_breeds"
+      ],
+      "details": [
+        [
+          "breed_desc",
+          "Thoroughbred",
+          "internal_parent_breeds",
+          "parents:ThoroughbredxThoroughbred"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10109786,
+      "fields": {
+        "breed_desc": "Thoroughbred"
+      },
+      "sources": [
+        "internal_parent_breeds"
+      ],
+      "details": [
+        [
+          "breed_desc",
+          "Thoroughbred",
+          "internal_parent_breeds",
+          "parents:ThoroughbredxThoroughbred"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10109916,
+      "fields": {
+        "breed_desc": "Thoroughbred"
+      },
+      "sources": [
+        "internal_parent_breeds"
+      ],
+      "details": [
+        [
+          "breed_desc",
+          "Thoroughbred",
+          "internal_parent_breeds",
+          "parents:ThoroughbredxThoroughbred"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10110241,
+      "fields": {
+        "breed_desc": "Thoroughbred"
+      },
+      "sources": [
+        "internal_parent_breeds"
+      ],
+      "details": [
+        [
+          "breed_desc",
+          "Thoroughbred",
+          "internal_parent_breeds",
+          "parents:ThoroughbredxThoroughbred"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10110797,
+      "fields": {
+        "breed_desc": "Thoroughbred"
+      },
+      "sources": [
+        "internal_parent_breeds"
+      ],
+      "details": [
+        [
+          "breed_desc",
+          "Thoroughbred",
+          "internal_parent_breeds",
+          "parents:ThoroughbredxThoroughbred"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10110877,
+      "fields": {
+        "breed_desc": "Thoroughbred"
+      },
+      "sources": [
+        "internal_parent_breeds"
+      ],
+      "details": [
+        [
+          "breed_desc",
+          "Thoroughbred",
+          "internal_parent_breeds",
+          "parents:ThoroughbredxThoroughbred"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10111496,
+      "fields": {
+        "breed_desc": "Thoroughbred"
+      },
+      "sources": [
+        "internal_parent_breeds"
+      ],
+      "details": [
+        [
+          "breed_desc",
+          "Thoroughbred",
+          "internal_parent_breeds",
+          "parents:ThoroughbredxThoroughbred"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10113966,
+      "fields": {
+        "breed_desc": "Part Bred"
+      },
+      "sources": [
+        "internal_parent_breeds"
+      ],
+      "details": [
+        [
+          "breed_desc",
+          "Part Bred",
+          "internal_parent_breeds",
+          "parents:Part BredxThoroughbred"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10113970,
+      "fields": {
+        "breed_desc": "Thoroughbred"
+      },
+      "sources": [
+        "internal_parent_breeds"
+      ],
+      "details": [
+        [
+          "breed_desc",
+          "Thoroughbred",
+          "internal_parent_breeds",
+          "parents:ThoroughbredxThoroughbred"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10113983,
+      "fields": {
+        "breed_desc": "Part Bred"
+      },
+      "sources": [
+        "internal_parent_breeds"
+      ],
+      "details": [
+        [
+          "breed_desc",
+          "Part Bred",
+          "internal_parent_breeds",
+          "parents:ThoroughbredxSport Horses"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10113984,
+      "fields": {
+        "breed_desc": "Part Bred"
+      },
+      "sources": [
+        "internal_parent_breeds"
+      ],
+      "details": [
+        [
+          "breed_desc",
+          "Part Bred",
+          "internal_parent_breeds",
+          "parents:KurdishxArabian"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10130492,
+      "fields": {
+        "breed_desc": "Arabian"
+      },
+      "sources": [
+        "internal_parent_breeds"
+      ],
+      "details": [
+        [
+          "breed_desc",
+          "Arabian",
+          "internal_parent_breeds",
+          "parents:ArabianxArabian"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10101198,
+      "fields": {
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "icsb_studbook"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "icsb_studbook",
+          "https://caspianhorse.org/ics-studbook/#1841"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10102834,
+      "fields": {
+        "color_desc": "Black"
+      },
+      "sources": [
+        "icsb_studbook"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Black",
+          "icsb_studbook",
+          "https://caspianhorse.org/ics-studbook/#608"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10102941,
+      "fields": {
+        "color_desc": "Bay"
+      },
+      "sources": [
+        "icsb_studbook"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "icsb_studbook",
+          "https://caspianhorse.org/ics-studbook/#805"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10103307,
+      "fields": {
+        "color_desc": "Bay"
+      },
+      "sources": [
+        "icsb_studbook"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "icsb_studbook",
+          "https://caspianhorse.org/ics-studbook/#713"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10104589,
+      "fields": {
+        "color_desc": "Bay"
+      },
+      "sources": [
+        "icsb_studbook"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "icsb_studbook",
+          "https://caspianhorse.org/ics-studbook/#3"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10108030,
+      "fields": {
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "icsb_studbook"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "icsb_studbook",
+          "https://caspianhorse.org/ics-studbook/#23"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10108248,
+      "fields": {
+        "color_desc": "Cremello"
+      },
+      "sources": [
+        "icsb_studbook"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Cremello",
+          "icsb_studbook",
+          "https://caspianhorse.org/ics-studbook/#931"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10109486,
+      "fields": {
+        "color_desc": "Black"
+      },
+      "sources": [
+        "icsb_studbook"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Black",
+          "icsb_studbook",
+          "https://caspianhorse.org/ics-studbook/#926"
+        ]
+      ]
+    }
+  ]
+}
