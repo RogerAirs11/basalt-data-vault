@@ -2,51 +2,40 @@
 
 _Last updated: 2026-12-05 (post-Wave 8 + false-homonym pedigree audit)_
 
-## Current Baseline (Turso = Supabase `Horse-DB`)
+## Current Baseline (Turso = Supabase `Horse-DB`, post-Wave 9A + Wave 9B Iran)
 - **Total horses:** `96,540` (`91,883` active, `4,118` inactive/archived)
-- **Parents:** `father_id`: `64,543` | `mother_id`: `59,800` | `bothParents`: `58,531`
-- **Metadata:** `birth_year > 1920`: `81,602` | `breed_desc`: `86,954` | `color_desc`: `68,930` | `microchip_no`: `58,076` | `sex_code`: `91,210`
-- **Remaining active gaps:** `33,352` missing >=1 parent (`3,459` with explicit foreign country suffixes like `(US)`, `(GB)`, `(DE)`, `(FR)`, `(PL)`, `(RU)`), `10,357` missing/`<=1920` `birth_year`, `22,953` missing/placeholder `color_desc`, `4,931` missing `breed_desc`.
-- **Supabase storage watch:** `479 MB` (`502.1M` bytes / `500 MiB` free-tier cap = ~`22 MiB` headroom).
+- **Parents:** `father_id`: `65,249` | `mother_id`: `60,463` | `bothParents`: `59,310` (`+779` from Wave 9A)
+- **Metadata:** `birth_year > 1920`: `81,607` | `breed_desc`: `90,500` (`+3,546`!) | `color_desc`: `73,717` (`+4,787`!) | `microchip_no`: `58,076` | `sex_code`: `91,210`
+- **Remaining active gaps:** `32,573` missing >=1 parent, `10,352` missing/`<=1920` `birth_year`, `18,166` missing/placeholder `color_desc`, `1,383` missing `breed_desc`.
+- **Supabase storage:** `468 MB` (`490.5M` bytes / `500 MiB` free-tier cap = ~`33.8 MB` headroom after `VACUUM FULL`).
 
 ---
 
 ## P0 — Immediate Operations & 3-Way Parity
 - [ ] **Sync Cloudflare D1 after `00:00 UTC` quota reset (`code 7500`):**
-  Run `python3 external-enrich/sync_wave7_d1.py` (or `/home/user/sync_wave7_d1.py`) to apply:
-  1. Waves 2–6 false-homonym parent link cleanup (`CONFIRMED_BAD_FIDS` / `CONFIRMED_BAD_MIDS`),
-  2. Wave 7 (`blup.se`, `211` horses),
-  3. Wave 8 internal canonical normalizations (`1,341` horses),
-  4. Wave 8 Wayback Machine (`179` horses),
-  5. `sex_code` normalization & dam-role inference.
-  Verify `/api/health` returns `database.active = "d1"` and `failoverUsed = false`, and `/api/platform/meta` matches `horsesWithBothParents = 58531`.
-- [ ] **Supabase storage headroom management:**
-  Keep `horse_public_source_details` inserts lean (`< 524 MB` cap), and run `VACUUM` on `horses` / `horse_search_source` after bulk updates (or evaluate archiving redundant provenance/staging bloat if approaching `495 MiB`).
+  Run `python3 external-enrich/sync_wave7_d1.py` (or `/home/user/sync_wave7_d1.py`, already updated to include Waves 7, 8, 9A, and 9B) to restore 3-way parity (`Turso = Supabase = D1` at `bothParents = 59,310`) and bring live Worker `failoverUsed` back to `false`.
+- [ ] **Ingest finished Wave 9 Wayback artifacts when GHA runs complete:**
+  - `47543225607` (`Wave 9 Wayback Machine Drain` — 12 shards draining remaining ~9,800 URLs in `wb_queue_v2.json.gz`)
+  - `47543227304` (`Wave 9 PedigreeQuery Wayback CDX` — 4 shards querying `4,448` TB/imported targets on `pedigreequery.com`)
+  Validate against Turso with strict anti-homonym guardrails, apply to Turso + Supabase (+ D1), and archive.
 
 ---
 
-## P1 — Wave 9A: Internal Turso Mining (High ROI, Zero Scraping Risk)
-- [ ] **Mine unlinked records in already-ingested internal tables:**
-  Cross-validate gaps against:
-  - `src_sheyhe_horse` (`35,483` rows) & `src_sheyhe_pedigree` (`47,901` edges)
-  - `src_icsb_horse` (`2,120` Caspian rows)
-  - `horse_detail_supplement` (`4,669` rows)
-  - `horse_reference_intelligence` (`71,545` rows)
-  - `breeding_records` (`48,603` rows)
-  - `lineage_edges.csv.gz` / `lineage_names.csv.gz` in this repo
-- [ ] **Duplicate microchip sibling reconciliation (`1,932` raw pairs):**
-  Extract only pairs sharing `microchip_no` (len >= 8) **AND** matching normalized `name_latin` + `birth_year` (e.g. `50838` / `500519 CHITA MARANDI`, `50966` / `500521 GALIN 2 YAZDANI`, `51081` / `500496 DORNA TAK MARANI`), copying verified missing `father_id` / `mother_id` / `birth_year`. *(Never match on `microchip_no` alone—some placeholder/reused chips span unrelated horses.)*
-- [ ] **Normalize remaining Persian/raw fields & audit `1900`/`1863` years:**
-  - Map `430+` Persian `color_desc` values (`ابرش`, `کهر`, `کرنگ`, `قره کهر`, `مشکی`, `سمند`, `سفید`, `نیله`) or ensure UI/search facets treat them consistently.
-  - Evaluate `EMPTY`-breed (`4,931` horses) crossbred rules (e.g. `Arabian × Thoroughbred` -> `Part Bred`, `Sport Horses × Sport Horses`).
-  - Parse high-confidence Persian curator notes in `horses.description` (`21,913` non-empty rows on gap horses).
-  - Audit `19000101` (`556` rows) / `18630729` (`78` rows) `birth_date` clusters to separate legacy import placeholders from authentic historical foundation horses.
+## P1 — Wave 9A: Internal Turso Mining (Completed 2026-12-05 — `5,706` horses)
+- [x] **Mine unlinked records in already-ingested internal tables & verified duplicate-chip twins:**
+  Applied `wave9a_internal_validated.json` (`710` `father_id`, `666` `mother_id`, `4,809` `color_desc`, `292` `breed_desc`, `5` `birth_year`) across `src_sheyhe_horse`, `src_sheyhe_pedigree`, `horse_detail_supplement`, `racing_results`, `breeding_records`, `src_icsb_horse`, and verified exact-name+year microchip twins.
+- [ ] **Remaining internal cleanup (optional):**
+  - Normalize `~430` raw Persian `color_desc` values (`ابرش`, `کهر`, `کرنگ`, `قره کهر`, `مشکی`, `سمند`, `سفید`, `نیله`) already stored in `horses.color_desc`.
+  - Evaluate remaining `1,383` `EMPTY`-breed crossbred rules (`Arabian × Thoroughbred` -> `Part Bred`).
+  - Audit `19000101` (`556` rows) / `18630729` (`78` rows) `birth_date` clusters.
 
 ---
 
 ## P1/P2 — Wave 9B: Remaining Online & Wayback Machine Scraping
-- [ ] **Drain the remaining ~8,600 already-matched Wayback Machine URLs (`external-enrich/wb_queue_v2.json.gz`):**
-  Only `2,095` of `10,697` queued URLs (`AllBreedPedigree`, `Sporthorse-Data`, `HorseTelex`) completed before Wayback throttled concurrent Azure GHA runners. Re-run remaining un-fetched URLs in smaller, gentler batches (`1` worker per shard, `~1 req/s`) so all `~8,600` complete cleanly.
+- [x] **Iranian Live Delta Scrape (`47543223737` completed 2026-12-05):**
+  Pulled `3,506` `asbdavani.app` GraphQL horse records, `1,500` `sheyhe.com` gap records, `CASPIANstudbook.pdf` (`121` pages / `2,088` parsed entries), `asri.ir` WordPress dumps, and `feiri_asbdavani` Telegram feed; applied `wave9b_iran_validated.json` (`3,256` horses: `3,254` `breed_desc`, `2` `father_id`, `1` `color_desc`).
+- [ ] **Drain the remaining ~9,800 Wayback URLs (`47543225607` in progress) & PedigreeQuery CDX (`47543227304` in progress):**
+  Collect artifacts once completed, cross-validate, and apply.
 - [ ] **Paginate capped Wayback CDX prefixes:**
   - `allbreedpedigree.com` `a*` and `m*` hit the `25,000` single-CDX limit (`aa*`, `ab*`, ..., `ma*`, `mb*`, ...).
   - `sporthorse-data.com/pedigree/*` hit the `100,000` single-CDX limit (`a*`..`z*`).
