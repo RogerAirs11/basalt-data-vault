@@ -1,0 +1,37 @@
+name: Wave 6 External Registry Enrichment
+
+on:
+  workflow_dispatch:
+
+jobs:
+  enrich:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        job:
+          - pq_w6
+          - vniik_2_3_4_5
+          - vniik_7_8_12_13
+          - vniik_14_15_16_17
+          - vniik_18_19_20_21
+          - vniik_22_23_24_25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            external-enrich
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run Wave 6 (${{ matrix.job }})
+        run: python3 external-enrich/wave6_worker.py --job "${{ matrix.job }}"
+      - name: Upload Wave 6 artifact
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: w6-${{ matrix.job }}
+          path: external-enrich/out/
+          retention-days: 30
