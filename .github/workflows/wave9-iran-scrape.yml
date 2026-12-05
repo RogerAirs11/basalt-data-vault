@@ -1,0 +1,26 @@
+name: Wave 9 Iranian Live Delta Scrape
+
+on:
+  workflow_dispatch:
+
+jobs:
+  scrape-iran:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            external-enrich
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q pypdf
+      - run: python3 external-enrich/wave9_iran_scrape.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: wave9-iran-delta
+          path: out_iran/
+          retention-days: 30
