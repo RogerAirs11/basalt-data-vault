@@ -2,22 +2,18 @@
 
 _Last updated: 2026-12-05 (post-Wave 8 + false-homonym pedigree audit)_
 
-## Current Baseline (Turso = Supabase `Horse-DB`, post-Wave 9A + Wave 9B Iran)
+## Current Baseline (Turso = Supabase `Horse-DB`, post-Wave 9A + 9B + 9C)
 - **Total horses:** `96,540` (`91,883` active, `4,118` inactive/archived)
-- **Parents:** `father_id`: `65,249` | `mother_id`: `60,463` | `bothParents`: `59,310` (`+779` from Wave 9A)
-- **Metadata:** `birth_year > 1920`: `81,607` | `breed_desc`: `90,500` (`+3,546`!) | `color_desc`: `73,717` (`+4,787`!) | `microchip_no`: `58,076` | `sex_code`: `91,210`
-- **Remaining active gaps:** `32,573` missing >=1 parent, `10,352` missing/`<=1920` `birth_year`, `18,166` missing/placeholder `color_desc`, `1,383` missing `breed_desc`.
+- **Parents:** `father_id`: `65,274` | `mother_id`: `60,479` | `bothParents`: `59,325` (`+794` in Wave 9)
+- **Metadata:** `birth_year > 1920`: `81,651` | `breed_desc`: `90,500` (`+3,546`) | `color_desc`: `73,757` (`+4,827`) | `microchip_no`: `58,076` | `sex_code`: `91,210`
+- **Remaining active gaps:** `32,558` missing >=1 parent, `10,308` missing/`<=1920` `birth_year`, `18,126` missing/placeholder `color_desc`, `1,383` missing `breed_desc`.
 - **Supabase storage:** `468 MB` (`490.5M` bytes / `500 MiB` free-tier cap = ~`33.8 MB` headroom after `VACUUM FULL`).
 
 ---
 
 ## P0 — Immediate Operations & 3-Way Parity
 - [ ] **Sync Cloudflare D1 after `00:00 UTC` quota reset (`code 7500`):**
-  Run `python3 external-enrich/sync_wave7_d1.py` (or `/home/user/sync_wave7_d1.py`, already updated to include Waves 7, 8, 9A, and 9B) to restore 3-way parity (`Turso = Supabase = D1` at `bothParents = 59,310`) and bring live Worker `failoverUsed` back to `false`.
-- [ ] **Ingest finished Wave 9 Wayback artifacts when GHA runs complete:**
-  - `47543225607` (`Wave 9 Wayback Machine Drain` — 12 shards draining remaining ~9,800 URLs in `wb_queue_v2.json.gz`)
-  - `47543227304` (`Wave 9 PedigreeQuery Wayback CDX` — 4 shards querying `4,448` TB/imported targets on `pedigreequery.com`)
-  Validate against Turso with strict anti-homonym guardrails, apply to Turso + Supabase (+ D1), and archive.
+  Run `python3 external-enrich/sync_wave7_d1.py` (or `/home/user/sync_wave7_d1.py`, already updated to include Waves 7, 8, 9A, 9B, and 9C) to restore 3-way parity (`Turso = Supabase = D1` at `bothParents = 59,325`) and bring live Worker `failoverUsed` back to `false`.
 
 ---
 
@@ -34,8 +30,9 @@ _Last updated: 2026-12-05 (post-Wave 8 + false-homonym pedigree audit)_
 ## P1/P2 — Wave 9B: Remaining Online & Wayback Machine Scraping
 - [x] **Iranian Live Delta Scrape (`47543223737` completed 2026-12-05):**
   Pulled `3,506` `asbdavani.app` GraphQL horse records, `1,500` `sheyhe.com` gap records, `CASPIANstudbook.pdf` (`121` pages / `2,088` parsed entries), `asri.ir` WordPress dumps, and `feiri_asbdavani` Telegram feed; applied `wave9b_iran_validated.json` (`3,256` horses: `3,254` `breed_desc`, `2` `father_id`, `1` `color_desc`).
-- [ ] **Drain the remaining ~9,800 Wayback URLs (`47543225607` in progress) & PedigreeQuery CDX (`47543227304` in progress):**
-  Collect artifacts once completed, cross-validate, and apply.
+- [x] **Wave 9C Wayback Machine Drain (`47543225607`) & PedigreeQuery CDX (`47543227304`) completed 2026-12-05:**
+  Downloaded all 16 shard artifacts (`903` WB + `231` PQ = `1,134` parsed pages); cross-validated with strict anti-homonym corroboration into `wave9c_wb_validated.json` (`75` horses: `44` `birth_year`, `40` `color_desc`, `25` `father_id`, `16` `mother_id`) and applied to Turso + Supabase.
+  *(Note: Wayback shards hit their 45–50 min timeout before finishing the tail of `wb_queue_v2.json.gz` / `wave9_pq_targets.json.gz`; remaining un-checked items can be resumed in a follow-up wave if desired.)*
 - [ ] **Paginate capped Wayback CDX prefixes:**
   - `allbreedpedigree.com` `a*` and `m*` hit the `25,000` single-CDX limit (`aa*`, `ab*`, ..., `ma*`, `mb*`, ...).
   - `sporthorse-data.com/pedigree/*` hit the `100,000` single-CDX limit (`a*`..`z*`).
