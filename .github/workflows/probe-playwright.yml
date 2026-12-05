@@ -1,0 +1,30 @@
+name: Playwright Blocked Sources Probe
+
+on:
+  workflow_dispatch:
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            external-enrich
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install playwright chromium
+        run: |
+          pip install playwright
+          playwright install chromium
+      - name: Run Playwright probe
+        run: python3 external-enrich/probe_playwright.py
+      - name: Upload probe results
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: probe-playwright
+          path: probe_playwright_results.json
