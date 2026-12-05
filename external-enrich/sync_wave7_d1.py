@@ -26,6 +26,7 @@ BUNDLES = [
     "/home/user/wave9a_internal_validated.json",
     "/home/user/wave9b_iran_validated.json",
     "/home/user/wave9c_wb_validated.json",
+    "/home/user/wave9d_internal_icsb_validated.json",
 ]
 
 CONFIRMED_BAD_FIDS = [
