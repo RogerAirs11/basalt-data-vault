@@ -53,7 +53,8 @@ _Last updated: 2026-12-05 (post-Wave 8 + false-homonym pedigree audit)_
   *(Remaining truly offline/gated: `feiri.ir` hosting suspended; `forum.horse.ir` DNS dead; `abc.org.ir` login-gated.)*
 - [ ] **Run GHA incremental delta sync (`basalt-data-vault`):**
   - Backfill newly-raced `asbdavani.app` horses missing parents in Turso (e.g. `10140040 وارنینگ` -> `سیتی لیدر` × `ساقه`) + monitor `https://t.me/s/feiri_asbdavani`.
-  - Check `sheyhe.com` for new horse slugs added since `2026-11-22` (`35,483` baseline) and compare `https://caspianhorse.org/wp-content/uploads/2018/05/CASPIANstudbook.pdf` against `src_icsb_horse` (`2,120`).
+  - Check `sheyhe.com` for new horse slugs added since `2026-11-22` (`35,483` baseline).
+  - *(Verified 2026-12-05)* Diffed `https://caspianhorse.org/wp-content/uploads/2018/05/CASPIANstudbook.pdf` (`icsb_2017_pages.json`, `2,138` entries) against `src_icsb_horse` (`2,120` rows): only `18` `X`-appendix entries (`X1556..X2135`) are absent from `src_icsb_horse`, matching just `1` active horse (`10101559 Paula Trakai`), which already has full parents, `birth_year=2012`, and `color_desc='Chestnut'`.
 
 ---
 
