@@ -2,18 +2,20 @@
 
 _Last updated: 2026-12-05 (post-Wave 8 + false-homonym pedigree audit)_
 
-## Current Baseline (Turso = Supabase `Horse-DB`, post-Wave 9A + 9B + 9C)
-- **Total horses:** `96,540` (`91,883` active, `4,118` inactive/archived)
+## Current Baseline (Turso = Supabase `Horse-DB`, post-Wave 9A + 9B + 9C + 9D)
+- **Total active horses:** `91,883` (`96,001` non-deleted, `4,118` inactive/archived)
 - **Parents:** `father_id`: `65,274` | `mother_id`: `60,479` | `bothParents`: `59,325` (`+794` in Wave 9)
-- **Metadata:** `birth_year > 1920`: `81,651` | `breed_desc`: `90,500` (`+3,546`) | `color_desc`: `73,757` (`+4,827`) | `microchip_no`: `58,076` | `sex_code`: `91,210`
-- **Remaining active gaps:** `32,558` missing >=1 parent, `10,308` missing/`<=1920` `birth_year`, `18,126` missing/placeholder `color_desc`, `1,383` missing `breed_desc`.
-- **Supabase storage:** `468 MB` (`490.5M` bytes / `500 MiB` free-tier cap = ~`33.8 MB` headroom after `VACUUM FULL`).
+- **Metadata:** `birth_year > 1920`: `81,651` | `breed_desc`: `90,514` (`+3,560`) | `color_desc`: `73,765` (`+4,835`) | `microchip_no`: `58,076` | `sex_code`: `91,210`
+- **Remaining active gaps:** `32,558` missing >=1 parent, `10,232` missing/`<=1920` `birth_year`, `18,118` missing/placeholder `color_desc`, `1,369` missing `breed_desc`.
+- **Supabase storage:** `467.8 MiB` (`490.56M` bytes / `500 MiB` free-tier cap = ~`32.2 MiB` headroom after `VACUUM FULL`).
 
 ---
 
 ## P0 — Immediate Operations & 3-Way Parity
 - [ ] **Sync Cloudflare D1 after `00:00 UTC` quota reset (`code 7500`):**
-  Run `python3 external-enrich/sync_wave7_d1.py` (or `/home/user/sync_wave7_d1.py`, already updated to include Waves 7, 8, 9A, 9B, and 9C) to restore 3-way parity (`Turso = Supabase = D1` at `bothParents = 59,325`) and bring live Worker `failoverUsed` back to `false`.
+  Run `python3 /home/user/sync_wave7_d1.py` (single-pass optimized for Waves 7, 8, 9A, 9B, 9C, 9D, plus any validated Wave 10 bundle) to restore 3-way parity (`Turso = Supabase = D1`) and bring live Worker `failoverUsed` back to `false`.
+- [ ] **Ingest Wave 10 Live Pedigree Enrichment (`47576515861`, running across 24 shards):**
+  Collect `beta10-shard-0..23` artifacts once `47576515861` finishes (`6,197` foreign-suffixed / Thoroughbred / Friesian targets via `beta.allbreedpedigree.com` + `beta.pedigreequery.com`), cross-validate against Turso with strict anti-homonym corroboration, apply to Turso + Supabase (+ D1), and archive.
 
 ---
 
