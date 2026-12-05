@@ -1,0 +1,29 @@
+name: Wave 9 PedigreeQuery Wayback CDX
+
+on:
+  workflow_dispatch:
+
+jobs:
+  pq-cdx:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            external-enrich
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 external-enrich/wave9_pq_cdx.py --shard ${{ matrix.shard }} --total-shards 4
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pq9-shard-${{ matrix.shard }}
+          path: external-enrich/out_pq/
+          retention-days: 30
