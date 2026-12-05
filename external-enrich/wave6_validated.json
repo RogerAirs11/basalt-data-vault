@@ -873,19 +873,12 @@
     {
       "horse_id": 27037,
       "fields": {
-        "father_id": 10015727,
         "mother_id": 28151
       },
       "sources": [
         "arabianessence"
       ],
       "details": [
-        [
-          "father_id",
-          "10015727 (MONITOR)",
-          "arabianessence",
-          "https://www.arabianessence.tv/horses/5157/"
-        ],
         [
           "mother_id",
           "28151 (ALDARA (PL))",
@@ -1831,8 +1824,7 @@
       "horse_id": 27612,
       "fields": {
         "birth_year": 1998,
-        "father_id": 12897,
-        "mother_id": 10019147
+        "father_id": 12897
       },
       "sources": [
         "arabianessence"
@@ -1847,12 +1839,6 @@
         [
           "father_id",
           "12897 (SIAM (DE))",
-          "arabianessence",
-          "https://www.arabianessence.tv/horses/41450/"
-        ],
-        [
-          "mother_id",
-          "10019147 (SENECA (FR))",
           "arabianessence",
           "https://www.arabianessence.tv/horses/41450/"
         ]
@@ -4837,23 +4823,6 @@
           "101208 (ROHARA AMBER FYRE (US))",
           "arabianessence",
           "https://www.arabianessence.tv/horses/480/"
-        ]
-      ]
-    },
-    {
-      "horse_id": 40472,
-      "fields": {
-        "father_id": 10018727
-      },
-      "sources": [
-        "arabianessence"
-      ],
-      "details": [
-        [
-          "father_id",
-          "10018727 (DJEBEL (FR))",
-          "arabianessence",
-          "https://www.arabianessence.tv/horses/86487/"
         ]
       ]
     },
@@ -9096,23 +9065,6 @@
       ]
     },
     {
-      "horse_id": 101652,
-      "fields": {
-        "mother_id": 10115747
-      },
-      "sources": [
-        "arabianessence"
-      ],
-      "details": [
-        [
-          "mother_id",
-          "10115747 (Farsa)",
-          "arabianessence",
-          "https://www.arabianessence.tv/horses/6299/"
-        ]
-      ]
-    },
-    {
       "horse_id": 101663,
       "fields": {
         "father_id": 101527
@@ -9986,23 +9938,6 @@
       ]
     },
     {
-      "horse_id": 500148,
-      "fields": {
-        "father_id": 34644
-      },
-      "sources": [
-        "wikidata"
-      ],
-      "details": [
-        [
-          "father_id",
-          "34644 (KRIS (GB))",
-          "wikidata",
-          "http://www.wikidata.org/entity/Q22006656"
-        ]
-      ]
-    },
-    {
       "horse_id": 500920,
       "fields": {
         "father_id": 10001393,
@@ -10264,8 +10199,7 @@
     {
       "horse_id": 10001249,
       "fields": {
-        "father_id": 102289,
-        "mother_id": 43898
+        "father_id": 102289
       },
       "sources": [
         "arabianessence"
@@ -10274,12 +10208,6 @@
         [
           "father_id",
           "102289 (MESAOUD (EG))",
-          "arabianessence",
-          "https://www.arabianessence.tv/horses/95619/"
-        ],
-        [
-          "mother_id",
-          "43898 (ROSEMARY (IRN))",
           "arabianessence",
           "https://www.arabianessence.tv/horses/95619/"
         ]
@@ -13079,8 +13007,7 @@
     {
       "horse_id": 10013581,
       "fields": {
-        "father_id": 15474,
-        "mother_id": 47524
+        "father_id": 15474
       },
       "sources": [
         "arabianessence"
@@ -13089,12 +13016,6 @@
         [
           "father_id",
           "15474 (EL HILAL (US))",
-          "arabianessence",
-          "https://www.arabianessence.tv/horses/1350/"
-        ],
-        [
-          "mother_id",
-          "47524 (BUTTERFLY (FR))",
           "arabianessence",
           "https://www.arabianessence.tv/horses/1350/"
         ]
@@ -15185,8 +15106,7 @@
     {
       "horse_id": 10022851,
       "fields": {
-        "father_id": 44802,
-        "mother_id": 10106468
+        "father_id": 44802
       },
       "sources": [
         "arabianessence"
@@ -15195,12 +15115,6 @@
         [
           "father_id",
           "44802 (UZACUR (ES))",
-          "arabianessence",
-          "https://www.arabianessence.tv/horses/13043/"
-        ],
-        [
-          "mother_id",
-          "10106468 (Iran 3)",
           "arabianessence",
           "https://www.arabianessence.tv/horses/13043/"
         ]
