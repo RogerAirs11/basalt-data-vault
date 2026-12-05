@@ -1,0 +1,3906 @@
+{
+  "stats": {
+    "wave": "wave7_blup",
+    "matched_horses": 212,
+    "field_counts": {
+      "father_id": 167,
+      "birth_year": 27,
+      "mother_id": 38,
+      "microchip_no": 20,
+      "color_desc": 1
+    }
+  },
+  "updates": [
+    {
+      "horse_id": 600120,
+      "fields": {
+        "father_id": 603270
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "603270 (ACORADO I)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/228395-acolord"
+        ]
+      ]
+    },
+    {
+      "horse_id": 600175,
+      "fields": {
+        "birth_year": 1987
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1987",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/239057-balucci"
+        ]
+      ]
+    },
+    {
+      "horse_id": 600377,
+      "fields": {
+        "birth_year": 1993
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1993",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/196603-granni"
+        ]
+      ]
+    },
+    {
+      "horse_id": 600537,
+      "fields": {
+        "birth_year": 1994
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1994",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/344027-milottie"
+        ]
+      ]
+    },
+    {
+      "horse_id": 600595,
+      "fields": {
+        "birth_year": 1977
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1977",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/3599-picard"
+        ]
+      ]
+    },
+    {
+      "horse_id": 600762,
+      "fields": {
+        "father_id": 10014556,
+        "mother_id": 41367
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10014556 (LIBERO H)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/177377-ustinov"
+        ],
+        [
+          "mother_id",
+          "41367 (HAIFA)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/177377-ustinov"
+        ]
+      ]
+    },
+    {
+      "horse_id": 602059,
+      "fields": {
+        "father_id": 10001527
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10001527 (CAPITOL I)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/337076-helga"
+        ]
+      ]
+    },
+    {
+      "horse_id": 603011,
+      "fields": {
+        "birth_year": 2002
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "2002",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/254037-labradoras-ii-mg"
+        ]
+      ]
+    },
+    {
+      "horse_id": 603073,
+      "fields": {
+        "mother_id": 10011932
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "10011932 (MACIDIN)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/316805-king-kong"
+        ]
+      ]
+    },
+    {
+      "horse_id": 603233,
+      "fields": {
+        "birth_year": 2005
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "2005",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/250648-lamberk"
+        ]
+      ]
+    },
+    {
+      "horse_id": 603238,
+      "fields": {
+        "father_id": 600396
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "600396 (HOLLAND (NL))",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/206197-oklund"
+        ]
+      ]
+    },
+    {
+      "horse_id": 603252,
+      "fields": {
+        "birth_year": 1991
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1991",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/204616-jesprit"
+        ]
+      ]
+    },
+    {
+      "horse_id": 603253,
+      "fields": {
+        "birth_year": 2002
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "2002",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/251156-very-nouvelle"
+        ]
+      ]
+    },
+    {
+      "horse_id": 603264,
+      "fields": {
+        "birth_year": 1982
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1982",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/3438-landadel"
+        ]
+      ]
+    },
+    {
+      "horse_id": 603278,
+      "fields": {
+        "father_id": 10022756
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10022756 (LANSING)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/159978-lucky-boy"
+        ]
+      ]
+    },
+    {
+      "horse_id": 603298,
+      "fields": {
+        "birth_year": 1995
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1995",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/201769-klara-i"
+        ]
+      ]
+    },
+    {
+      "horse_id": 603316,
+      "fields": {
+        "father_id": 10013131
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10013131 (CALYPSO II)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/123684-ribecka"
+        ]
+      ]
+    },
+    {
+      "horse_id": 603319,
+      "fields": {
+        "microchip_no": "528210000907063",
+        "father_id": 10001480,
+        "mother_id": 10014868
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "microchip_no",
+          "528210000907063",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/215201-canturano"
+        ],
+        [
+          "father_id",
+          "10001480 (CANTURO (DE))",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/215201-canturano"
+        ],
+        [
+          "mother_id",
+          "10014868 (MADONNA (DE))",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/215201-canturano"
+        ]
+      ]
+    },
+    {
+      "horse_id": 603320,
+      "fields": {
+        "father_id": 10019285
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10019285 (SILBERSEE)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/108689-selecta"
+        ]
+      ]
+    },
+    {
+      "horse_id": 603327,
+      "fields": {
+        "birth_year": 1995
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1995",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/125370-arpeggio"
+        ]
+      ]
+    },
+    {
+      "horse_id": 603328,
+      "fields": {
+        "birth_year": 1991
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1991",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/332552-world-cup"
+        ]
+      ]
+    },
+    {
+      "horse_id": 603332,
+      "fields": {
+        "birth_year": 1982
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1982",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/342688-urte-i"
+        ]
+      ]
+    },
+    {
+      "horse_id": 603339,
+      "fields": {
+        "father_id": 602145,
+        "mother_id": 602146
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "602145 (WHITAKER)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/333620-donckervoort"
+        ],
+        [
+          "mother_id",
+          "602146 (SATIJN)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/333620-donckervoort"
+        ]
+      ]
+    },
+    {
+      "horse_id": 603346,
+      "fields": {
+        "birth_year": 1998
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1998",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/287499-victory-vt-hazelarenhoekje"
+        ]
+      ]
+    },
+    {
+      "horse_id": 603353,
+      "fields": {
+        "birth_year": 1985
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1985",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/40100-diancara"
+        ]
+      ]
+    },
+    {
+      "horse_id": 603356,
+      "fields": {
+        "father_id": 10001530
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10001530 (CALETTO II)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/760-caretino"
+        ]
+      ]
+    },
+    {
+      "horse_id": 800095,
+      "fields": {
+        "father_id": 600122
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "600122 (ACORD II (HOL))",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/274271-orina"
+        ]
+      ]
+    },
+    {
+      "horse_id": 800118,
+      "fields": {
+        "father_id": 10015155
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10015155 (CASCAVELLE (HOLST) (DE))",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/151568-casco"
+        ]
+      ]
+    },
+    {
+      "horse_id": 800139,
+      "fields": {
+        "father_id": 10001740
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10001740 (VOLTAIRE)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/200344-latoya"
+        ]
+      ]
+    },
+    {
+      "horse_id": 800181,
+      "fields": {
+        "father_id": 602151
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "602151 (CONCORDE (KWPN))",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/216126-namelus-r"
+        ]
+      ]
+    },
+    {
+      "horse_id": 800240,
+      "fields": {
+        "microchip_no": "528210002132726",
+        "father_id": 10012278,
+        "mother_id": 10019314
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "microchip_no",
+          "528210002132726",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/244508-durrant"
+        ],
+        [
+          "father_id",
+          "10012278 (WARRANT)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/244508-durrant"
+        ],
+        [
+          "mother_id",
+          "10019314 (TANAGRA)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/244508-durrant"
+        ]
+      ]
+    },
+    {
+      "horse_id": 800252,
+      "fields": {
+        "microchip_no": "528219000077658",
+        "father_id": 600511
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "microchip_no",
+          "528219000077658",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/174680-up-to-date"
+        ],
+        [
+          "father_id",
+          "600511 (LUX Z)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/174680-up-to-date"
+        ]
+      ]
+    },
+    {
+      "horse_id": 800274,
+      "fields": {
+        "father_id": 10019111
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10019111 (JALISCO B)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/278239-allegreto-sf"
+        ]
+      ]
+    },
+    {
+      "horse_id": 800277,
+      "fields": {
+        "birth_year": 2001
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "2001",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/201767-quintender"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10001453,
+      "fields": {
+        "birth_year": 1975
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1975",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/122667-monoline"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10001464,
+      "fields": {
+        "birth_year": 1989
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1989",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/1576-linaro"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10001493,
+      "fields": {
+        "birth_year": 1988
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1988",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/176535-cortina-l"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10001746,
+      "fields": {
+        "birth_year": 1992
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1992",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/5109-cortus"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10001817,
+      "fields": {
+        "father_id": 10002007
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10002007 (FALDO)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/192919-mandy"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10001853,
+      "fields": {
+        "father_id": 600344
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "600344 (FERRO)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/151592-negro"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10001911,
+      "fields": {
+        "mother_id": 7118
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "7118 (REBECCA)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/247307-matilde"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10001935,
+      "fields": {
+        "mother_id": 10015244
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "10015244 (HELENA (OLD))",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/255070-clay"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10002238,
+      "fields": {
+        "birth_year": 1995
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1995",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/215055-lord-pezi"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10002888,
+      "fields": {
+        "birth_year": 1996
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1996",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/180326-orville"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10002950,
+      "fields": {
+        "father_id": 10001740
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10001740 (VOLTAIRE)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/294623-klara"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10002962,
+      "fields": {
+        "father_id": 10001787
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10001787 (NARCOS II)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/123535-hinault"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10002965,
+      "fields": {
+        "father_id": 10001527
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10001527 (CAPITOL I)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/158502-cassini-ii"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10002989,
+      "fields": {
+        "mother_id": 10019314
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "10019314 (TANAGRA)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/303077-mill-reef-vdl"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10003011,
+      "fields": {
+        "father_id": 10011653
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10011653 (CONTENDRO I)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/233578-colandro"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10003017,
+      "fields": {
+        "mother_id": 10015714
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "10015714 (TSCHITA)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/3704-acobat-ii"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10003225,
+      "fields": {
+        "father_id": 800280
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "800280 (STAKKATO (HANN))",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/245058-semper-fi"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10003236,
+      "fields": {
+        "father_id": 10014552
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10014552 (QUINTERO)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/275690-quick-fire"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10003437,
+      "fields": {
+        "father_id": 600207
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "600207 (BURGGRAAF)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/304799-gisnette"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10003529,
+      "fields": {
+        "microchip_no": "056098100388288",
+        "father_id": 10013620
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "microchip_no",
+          "056098100388288",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/225286-favorit-ask"
+        ],
+        [
+          "father_id",
+          "10013620 (DIAMANT DE SEMILLY)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/225286-favorit-ask"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10003542,
+      "fields": {
+        "father_id": 10019254
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10019254 (LAVALL II)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/242906-larimar"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10004919,
+      "fields": {
+        "father_id": 10014760
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10014760 (EMERALD VAN'T RUYTERSHOF)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/244954-im-special-de-muze"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10006832,
+      "fields": {
+        "birth_year": 2001,
+        "microchip_no": "981100000079465"
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "2001",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/249778-chellana-z"
+        ],
+        [
+          "microchip_no",
+          "981100000079465",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/249778-chellana-z"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10006925,
+      "fields": {
+        "father_id": 10001480,
+        "mother_id": 10011814
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10001480 (CANTURO (DE))",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/276162-capri-van-overis-z"
+        ],
+        [
+          "mother_id",
+          "10011814 (AROMA)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/276162-capri-van-overis-z"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10006979,
+      "fields": {
+        "father_id": 10022140,
+        "mother_id": 10027053
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10022140 (GOOD FELLOW VDL)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/368303-macinthe-vdl"
+        ],
+        [
+          "mother_id",
+          "10027053 (GANNACINTHE VDL)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/368303-macinthe-vdl"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10007035,
+      "fields": {
+        "mother_id": 13584
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "13584 (BINT BEY SHAH (US))",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/351609-psytadel-ox"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10007132,
+      "fields": {
+        "father_id": 10003544,
+        "mother_id": 10003545
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10003544 (CLICK AND CASH)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/222790-just-click-and-see-swb"
+        ],
+        [
+          "mother_id",
+          "10003545 (JUST SEE (SWB))",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/222790-just-click-and-see-swb"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10007156,
+      "fields": {
+        "mother_id": 10018805
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "10018805 (KOKOSCHKA)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/222146-cizzi-chanel-swb"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10007227,
+      "fields": {
+        "father_id": 10003555
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10003555 (DALLAS VDL)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/305878-irelena-vdl"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10007242,
+      "fields": {
+        "father_id": 10015186
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10015186 (VITTORIO (KWPN))",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/256760-gold-rush"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10007471,
+      "fields": {
+        "father_id": 600387,
+        "mother_id": 603346
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "600387 (HEARTBREAKER (NL))",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/272635-dynamite-vt-hazelarenhoekje"
+        ],
+        [
+          "mother_id",
+          "603346 (VICTORY VT HAZELARENHOEKJE)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/272635-dynamite-vt-hazelarenhoekje"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10007696,
+      "fields": {
+        "father_id": 600387,
+        "mother_id": 10013560
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "600387 (HEARTBREAKER (NL))",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/267927-darousi-tojope-hoeve"
+        ],
+        [
+          "mother_id",
+          "10013560 (PAROUSIE VAN HERIKHAVE)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/267927-darousi-tojope-hoeve"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10007897,
+      "fields": {
+        "father_id": 10011851,
+        "mother_id": 10011852
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10011851 (CARLAND)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/217618-aquavera-t-23-swb"
+        ],
+        [
+          "mother_id",
+          "10011852 (AYLA (23) (SWB))",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/217618-aquavera-t-23-swb"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10007899,
+      "fields": {
+        "father_id": 10011913
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10011913 (CHELLANO Z)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/260524-cerrado-z"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10008226,
+      "fields": {
+        "father_id": 10018829
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10018829 (HIP HOP (SWB))",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/251824-icona-pop-swb"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10008535,
+      "fields": {
+        "birth_year": 1980
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1980",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/480-wellington"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10009096,
+      "fields": {
+        "father_id": 600511
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "600511 (LUX Z)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/260860-oluxiapina"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10009317,
+      "fields": {
+        "birth_year": 1982
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1982",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/150460-san-carlos"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10010015,
+      "fields": {
+        "father_id": 10011653
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10011653 (CONTENDRO I)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/301386-codex-one"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10010193,
+      "fields": {
+        "father_id": 602142
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "602142 (INDOCTRO)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/229185-nancara"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10011010,
+      "fields": {
+        "mother_id": 10114757
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "10114757 (Almira)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/272146-ramira"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10011770,
+      "fields": {
+        "father_id": 10015157
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10015157 (KIGALI)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/347321-ursly-tetti"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10011927,
+      "fields": {
+        "father_id": 10001740
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10001740 (VOLTAIRE)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/281520-inantoltien"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10011932,
+      "fields": {
+        "father_id": 10008535
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10008535 (WELLINGTON)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/316806-macidin"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10011933,
+      "fields": {
+        "father_id": 10001740
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10001740 (VOLTAIRE)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/350964-vonula-n"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10011938,
+      "fields": {
+        "father_id": 603251
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "603251 (CONTENDER)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/249604-chello-iii-vdl"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10011943,
+      "fields": {
+        "mother_id": 10013274
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "10013274 (MANIETA)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/240609-zapatero-vdl"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10012224,
+      "fields": {
+        "father_id": 10011653,
+        "mother_id": 10015153
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10011653 (CONTENDRO I)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/255805-brainpower"
+        ],
+        [
+          "mother_id",
+          "10015153 (SOTERMA)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/255805-brainpower"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10012252,
+      "fields": {
+        "mother_id": 10019415
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "10019415 (RENAISSANCE)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/278052-crespo-vdl"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10012253,
+      "fields": {
+        "father_id": 800166
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "800166 (WITTINGER VDL)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/311809-cyberlina-h"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10012278,
+      "fields": {
+        "microchip_no": "528210000666182",
+        "father_id": 10024848
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "microchip_no",
+          "528210000666182",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/215196-warrant"
+        ],
+        [
+          "father_id",
+          "10024848 (NUMERO UNO)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/215196-warrant"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10012862,
+      "fields": {
+        "father_id": 10001530
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10001530 (CALETTO II)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/123159-vanessa-vii"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10013086,
+      "fields": {
+        "father_id": 10014945
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10014945 (QUITE EASY 958)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/274056-quincy"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10013266,
+      "fields": {
+        "father_id": 10027270
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10027270 (EQUADOR)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/249438-kentuckys"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10013401,
+      "fields": {
+        "microchip_no": "528210000631739",
+        "father_id": 10018837
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "microchip_no",
+          "528210000631739",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/271575-arena"
+        ],
+        [
+          "father_id",
+          "10018837 (ORAME)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/271575-arena"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10013445,
+      "fields": {
+        "birth_year": 1987
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1987",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/215054-miss-playback"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10013516,
+      "fields": {
+        "father_id": 10019160
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10019160 (ALOUBE Z)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/183657-zerzie"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10013524,
+      "fields": {
+        "father_id": 603241
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "603241 (LANDGRAF I)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/3046-landino"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10013525,
+      "fields": {
+        "mother_id": 10024363
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "10024363 (PRINZESS V)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/315732-prinzessin"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10013560,
+      "fields": {
+        "mother_id": 603310
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "603310 (KELLY)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/282757-parousie-van-herikhave"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10013610,
+      "fields": {
+        "microchip_no": "528210002830528",
+        "father_id": 10014648
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "microchip_no",
+          "528210002830528",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/308777-hampshire-vdl"
+        ],
+        [
+          "father_id",
+          "10014648 (AREZZO VDL)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/308777-hampshire-vdl"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10013754,
+      "fields": {
+        "father_id": 10011924
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10011924 (TOULON)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/245548-etoulon-vdl"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10013834,
+      "fields": {
+        "microchip_no": "752093200029410",
+        "father_id": 10014945
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "microchip_no",
+          "752093200029410",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/168638-quality"
+        ],
+        [
+          "father_id",
+          "10014945 (QUITE EASY 958)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/168638-quality"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10013844,
+      "fields": {
+        "father_id": 10002965
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10002965 (CASSINI II)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/232304-castino"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10013893,
+      "fields": {
+        "father_id": 800142
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "800142 (INDORADO)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/294890-rocky-b"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10013954,
+      "fields": {
+        "father_id": 602151
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "602151 (CONCORDE (KWPN))",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/272532-uraine"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10014125,
+      "fields": {
+        "father_id": 10014784
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10014784 (LE TOT DE SEMILLY)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/294884-erosia-de-semilly-sf"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10014274,
+      "fields": {
+        "father_id": 602893
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "602893 (COLMAN)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/344464-companiero"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10014282,
+      "fields": {
+        "microchip_no": "528210000518401"
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "microchip_no",
+          "528210000518401",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/219070-tuschinski"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10014531,
+      "fields": {
+        "father_id": 800017
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "800017 (ANDIAMO)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/264703-andiamo-special"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10014549,
+      "fields": {
+        "father_id": 10020470
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10020470 (TRIPLE)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/343308-bahama"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10014655,
+      "fields": {
+        "father_id": 603344
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "603344 (NIMMERDOR)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/327492-marquarita"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10014749,
+      "fields": {
+        "father_id": 800070,
+        "mother_id": 10023875
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "800070 (CORLAND)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/354297-elodie"
+        ],
+        [
+          "mother_id",
+          "10023875 (VALENTINE)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/354297-elodie"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10014790,
+      "fields": {
+        "father_id": 600249
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "600249 (CLINTON)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/238239-cliostro"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10014794,
+      "fields": {
+        "father_id": 600615
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "600615 (QUICK STAR)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/378883-voila"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10014797,
+      "fields": {
+        "microchip_no": "528210000362302",
+        "father_id": 10011653
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "microchip_no",
+          "528210000362302",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/197459-callahan-vdl"
+        ],
+        [
+          "father_id",
+          "10011653 (CONTENDRO I)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/197459-callahan-vdl"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10014800,
+      "fields": {
+        "father_id": 10018837
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10018837 (ORAME)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/266606-unsulady"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10014819,
+      "fields": {
+        "father_id": 10013670
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10013670 (PARCO)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/274239-cato-van-de-werf"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10014855,
+      "fields": {
+        "father_id": 600236
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "600236 (CELANO)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/357291-outline"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10014869,
+      "fields": {
+        "father_id": 10019285
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10019285 (SILBERSEE)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/114479-spender-s-swb"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10014946,
+      "fields": {
+        "father_id": 800142
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "800142 (INDORADO)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/283909-nonnes"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10014953,
+      "fields": {
+        "birth_year": 2004
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "2004",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/236842-carosso-vdl"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10015004,
+      "fields": {
+        "father_id": 10001452
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10001452 (CALETTO I)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/183237-concetto"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10015012,
+      "fields": {
+        "father_id": 10002569
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10002569 (IROKO)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/310867-silverna"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10015028,
+      "fields": {
+        "father_id": 10024848
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10024848 (NUMERO UNO)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/263834-unorette"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10015177,
+      "fields": {
+        "father_id": 800280
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "800280 (STAKKATO (HANN))",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/309740-starpower"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10015180,
+      "fields": {
+        "mother_id": 10102756
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "10102756 (Rubina)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/249288-delatio"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10015197,
+      "fields": {
+        "father_id": 602151
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "602151 (CONCORDE (KWPN))",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/346428-wersina"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10015222,
+      "fields": {
+        "father_id": 600695
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "600695 (SILVIO I)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/219885-sir-shutterfly"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10015238,
+      "fields": {
+        "mother_id": 10011959
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "10011959 (GRAFIN)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/332090-celebration-z"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10015262,
+      "fields": {
+        "father_id": 10014465
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10014465 (CORNET OBOLENSKY)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/335914-zahna"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10015266,
+      "fields": {
+        "father_id": 10002939
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10002939 (GUIDAM)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/251603-wietvot"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10015271,
+      "fields": {
+        "father_id": 600511
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "600511 (LUX Z)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/198961-nilona"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10015284,
+      "fields": {
+        "father_id": 600230
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "600230 (CASSINI I)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/240890-massimo"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10015285,
+      "fields": {
+        "father_id": 602151
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "602151 (CONCORDE (KWPN))",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/350115-oranka"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10015497,
+      "fields": {
+        "father_id": 10002965
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10002965 (CASSINI II)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/195386-carmargue"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10015539,
+      "fields": {
+        "father_id": 10014556
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10014556 (LIBERO H)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/271531-iggy"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10016646,
+      "fields": {
+        "father_id": 600503
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "600503 (LORDANOS (DE))",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/241155-legolas"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10016648,
+      "fields": {
+        "father_id": 602945
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "602945 (CASALL)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/233899-connor"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10016864,
+      "fields": {
+        "father_id": 800123
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "800123 (TYGO)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/300951-barella"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10016866,
+      "fields": {
+        "microchip_no": "528210000697075",
+        "father_id": 800142
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "microchip_no",
+          "528210000697075",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/243416-ulona"
+        ],
+        [
+          "father_id",
+          "800142 (INDORADO)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/243416-ulona"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10016919,
+      "fields": {
+        "father_id": 600511
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "600511 (LUX Z)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/329310-nilota"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10017184,
+      "fields": {
+        "father_id": 600207
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "600207 (BURGGRAAF)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/184863-mermus-r"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10017217,
+      "fields": {
+        "microchip_no": "752098100284572"
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "microchip_no",
+          "752098100284572",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/165071-radiator"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10018219,
+      "fields": {
+        "father_id": 602151
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "602151 (CONCORDE (KWPN))",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/162086-jumbojet"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10018221,
+      "fields": {
+        "father_id": 602142
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "602142 (INDOCTRO)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/304941-udalma"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10018629,
+      "fields": {
+        "father_id": 800070,
+        "mother_id": 10015244
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "800070 (CORLAND)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/305876-relena-vdl"
+        ],
+        [
+          "mother_id",
+          "10015244 (HELENA (OLD))",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/305876-relena-vdl"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10018631,
+      "fields": {
+        "father_id": 602945,
+        "mother_id": 10022764
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "602945 (CASALL)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/307893-casago"
+        ],
+        [
+          "mother_id",
+          "10022764 (LARTHAGO)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/307893-casago"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10018632,
+      "fields": {
+        "microchip_no": "528210000540649",
+        "father_id": 600567
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "microchip_no",
+          "528210000540649",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/271057-zanzi"
+        ],
+        [
+          "father_id",
+          "600567 (NO LIMIT)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/271057-zanzi"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10018660,
+      "fields": {
+        "microchip_no": "528210000840768",
+        "father_id": 603019,
+        "mother_id": 10023875
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "microchip_no",
+          "528210000840768",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/311317-bella-donna"
+        ],
+        [
+          "father_id",
+          "603019 (GOODTIMES)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/311317-bella-donna"
+        ],
+        [
+          "mother_id",
+          "10023875 (VALENTINE)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/311317-bella-donna"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10018662,
+      "fields": {
+        "father_id": 600249
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "600249 (CLINTON)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/377704-ultraviolet"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10018672,
+      "fields": {
+        "father_id": 10002569
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10002569 (IROKO)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/318035-pacordia"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10018717,
+      "fields": {
+        "father_id": 800017
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "800017 (ANDIAMO)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/274046-ureina-ii"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10018752,
+      "fields": {
+        "father_id": 10013494
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10013494 (POLYDOR)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/246261-gasayas-piquea"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10018802,
+      "fields": {
+        "father_id": 10019229
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10019229 (CAMBRIDGE)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/327580-terina-i"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10018809,
+      "fields": {
+        "father_id": 800280
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "800280 (STAKKATO (HANN))",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/264058-saffier"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10019159,
+      "fields": {
+        "father_id": 10019195,
+        "mother_id": 10019196
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10019195 (SACRAMENTO SONG XX)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/123835-restelle"
+        ],
+        [
+          "mother_id",
+          "10019196 (ESTELLE)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/123835-restelle"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10019161,
+      "fields": {
+        "father_id": 10013131
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10013131 (CALYPSO II)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/150404-una-corda"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10019195,
+      "fields": {
+        "father_id": 10019042
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10019042 (SICAMBRE (FR))",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/79-sacramento-song-xx"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10019223,
+      "fields": {
+        "father_id": 10013463
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10013463 (LORD (HOLST))",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/122923-option"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10019240,
+      "fields": {
+        "father_id": 200750
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "200750 (TAMERLANE (GB))",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/215-marlon-xx"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10019286,
+      "fields": {
+        "father_id": 10011956,
+        "mother_id": 10002901
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10011956 (COR DE LA BRYERE)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/147332-lcordula"
+        ],
+        [
+          "mother_id",
+          "10002901 (ESTHER)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/147332-lcordula"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10019291,
+      "fields": {
+        "father_id": 10001530
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10001530 (CALETTO II)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/236840-wille"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10019294,
+      "fields": {
+        "father_id": 600122
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "600122 (ACORD II (HOL))",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/206986-linda-v"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10019298,
+      "fields": {
+        "father_id": 602131
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "602131 (CORRADO I)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/245296-nessaya"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10019303,
+      "fields": {
+        "father_id": 603356,
+        "mother_id": 10005398
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "603356 (CARETINO)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/243215-vision-v"
+        ],
+        [
+          "mother_id",
+          "10005398 (FANCY I)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/243215-vision-v"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10019309,
+      "fields": {
+        "father_id": 10013131
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10013131 (CALYPSO II)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/146966-casaretto"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10019325,
+      "fields": {
+        "father_id": 800053
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "800053 (IRCOLANDO)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/263847-olvera-sk"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10019331,
+      "fields": {
+        "father_id": 600503
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "600503 (LORDANOS (DE))",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/272999-paloma-i"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10019332,
+      "fields": {
+        "father_id": 10014556
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10014556 (LIBERO H)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/239242-sans-soucis"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10019336,
+      "fields": {
+        "father_id": 603241
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "603241 (LANDGRAF I)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/206264-taggi"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10019337,
+      "fields": {
+        "father_id": 10013463
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10013463 (LORD (HOLST))",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/1965-lord-liberty"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10019418,
+      "fields": {
+        "father_id": 10001393
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10001393 (QUIDAM DE REVEL)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/331827-oakley"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10019962,
+      "fields": {
+        "father_id": 10008535
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10008535 (WELLINGTON)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/2891-glennridge"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10019963,
+      "fields": {
+        "father_id": 35041,
+        "mother_id": 28999
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "35041 (MARDUK (GER))",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/185778-dominique"
+        ],
+        [
+          "mother_id",
+          "28999 (MARTINIQUE (DE))",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/185778-dominique"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10019992,
+      "fields": {
+        "father_id": 600511
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "600511 (LUX Z)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/161552-niveau"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10020003,
+      "fields": {
+        "father_id": 600207
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "600207 (BURGGRAAF)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/358243-roxanne-b"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10020249,
+      "fields": {
+        "father_id": 10011919
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10011919 (ASKOLL PETER PAN)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/299138-ogriomf"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10020427,
+      "fields": {
+        "microchip_no": "528210001190092",
+        "father_id": 800280
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "microchip_no",
+          "528210001190092",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/179956-wallenberg"
+        ],
+        [
+          "father_id",
+          "800280 (STAKKATO (HANN))",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/179956-wallenberg"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10020717,
+      "fields": {
+        "father_id": 600801
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "600801 (ZIROCCO BLUE VDL)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/364039-ever-blue"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10020802,
+      "fields": {
+        "mother_id": 10001744
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "10001744 (ULANDA)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/266676-pulanda"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10020804,
+      "fields": {
+        "father_id": 10001765
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10001765 (LANCELOT)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/339624-reimolga"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10020963,
+      "fields": {
+        "father_id": 602893
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "602893 (COLMAN)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/232585-con-cosmos"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10020978,
+      "fields": {
+        "father_id": 603267,
+        "mother_id": 10001674
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "603267 (ARGENTINUS)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/338298-donnatina-esc"
+        ],
+        [
+          "mother_id",
+          "10001674 (DONNA)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/338298-donnatina-esc"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10021311,
+      "fields": {
+        "father_id": 600230
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "600230 (CASSINI I)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/295658-cephale-2000"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10021312,
+      "fields": {
+        "father_id": 10001706
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10001706 (KANNAN (KWPN))",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/245781-supardi"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10021317,
+      "fields": {
+        "father_id": 603274
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "603274 (CARTHAGO)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/320150-carte-blanche-z"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10021318,
+      "fields": {
+        "father_id": 600387
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "600387 (HEARTBREAKER (NL))",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/246362-wonder-as"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10022127,
+      "fields": {
+        "father_id": 10017184
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10017184 (MERMUS R)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/335198-usance"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10022129,
+      "fields": {
+        "father_id": 800070,
+        "mother_id": 10021312
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "800070 (CORLAND)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/329125-apardi"
+        ],
+        [
+          "mother_id",
+          "10021312 (SUPARDI)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/329125-apardi"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10022168,
+      "fields": {
+        "father_id": 602142
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "602142 (INDOCTRO)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/277116-inaico-vdl"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10022199,
+      "fields": {
+        "father_id": 603267
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "603267 (ARGENTINUS)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/255449-alee-spring-power"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10022200,
+      "fields": {
+        "father_id": 10008535
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10008535 (WELLINGTON)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/265868-jacobien"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10022203,
+      "fields": {
+        "father_id": 603259
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "603259 (RAMIRO Z)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/260496-najadiene"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10022813,
+      "fields": {
+        "father_id": 600210
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "600210 (CALATO)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/274412-cara-z"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10022830,
+      "fields": {
+        "microchip_no": "752098100295343",
+        "mother_id": 600505
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "microchip_no",
+          "752098100295343",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/147118-tirza"
+        ],
+        [
+          "mother_id",
+          "600505 (LOTTA)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/147118-tirza"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10023454,
+      "fields": {
+        "father_id": 603259
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "603259 (RAMIRO Z)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/224565-kristal-star"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10024400,
+      "fields": {
+        "father_id": 800280
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "800280 (STAKKATO (HANN))",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/211361-stakkato-gold"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10025469,
+      "fields": {
+        "father_id": 10001740
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10001740 (VOLTAIRE)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/300374-ninka-bella"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10025955,
+      "fields": {
+        "father_id": 602151
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "602151 (CONCORDE (KWPN))",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/245381-marius-claudius"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10026126,
+      "fields": {
+        "father_id": 10019397
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10019397 (CENTO)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/220754-chepetto"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10026382,
+      "fields": {
+        "father_id": 603019
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "603019 (GOODTIMES)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/299987-real-chessnut"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10026689,
+      "fields": {
+        "father_id": 800142
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "800142 (INDORADO)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/322269-vaantje-r"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10027053,
+      "fields": {
+        "microchip_no": "528210002707213",
+        "father_id": 800026
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "microchip_no",
+          "528210002707213",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/368296-gannacinthe-vdl"
+        ],
+        [
+          "father_id",
+          "800026 (MR BLUE)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/368296-gannacinthe-vdl"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10027076,
+      "fields": {
+        "father_id": 800032
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "800032 (TOLAN R)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/377465-famelusiena-r-11"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10027178,
+      "fields": {
+        "father_id": 603268
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "603268 (LANDOS)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/248966-lyjanero"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10027279,
+      "fields": {
+        "microchip_no": "528210002062040",
+        "father_id": 800166,
+        "mother_id": 10020320
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "microchip_no",
+          "528210002062040",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/286404-cidane"
+        ],
+        [
+          "father_id",
+          "800166 (WITTINGER VDL)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/286404-cidane"
+        ],
+        [
+          "mother_id",
+          "10020320 (UNIQUE)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/286404-cidane"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10027280,
+      "fields": {
+        "father_id": 600772
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "600772 (VERMONT)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/307713-berlinneke"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10027318,
+      "fields": {
+        "father_id": 10001706
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10001706 (KANNAN (KWPN))",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/300769-jardonnay-vdl"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10027338,
+      "fields": {
+        "father_id": 10021306
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10021306 (COMME IL FAUT)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/353510-comthago-van-de-helle"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10027365,
+      "fields": {
+        "father_id": 10029262
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10029262 (DUTCH DESIGN)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/335782-heineken-girl-l"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10027366,
+      "fields": {
+        "father_id": 10013836
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10013836 (CHACCO-BLUE)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/327796-qchacco-blue-van-essene"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10028925,
+      "fields": {
+        "father_id": 10003297
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10003297 (DIARADO)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/242908-elando"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10029004,
+      "fields": {
+        "father_id": 10013492
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10013492 (GRAF GRANNUS)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/260160-grand-de-la-cour"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10029199,
+      "fields": {
+        "father_id": 10013620
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10013620 (DIAMANT DE SEMILLY)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/338382-le-diamant-horta"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10029206,
+      "fields": {
+        "father_id": 10003603
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10003603 (HARLEY VDL)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/346170-justice-hl"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10029368,
+      "fields": {
+        "father_id": 600207
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "father_id",
+          "600207 (BURGGRAAF)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/240098-zacha"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10105829,
+      "fields": {
+        "color_desc": "Bay",
+        "microchip_no": "528210002800606",
+        "father_id": 10001943
+      },
+      "sources": [
+        "blup_se"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/301946-hinault"
+        ],
+        [
+          "microchip_no",
+          "528210002800606",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/301946-hinault"
+        ],
+        [
+          "father_id",
+          "10001943 (VERDI)",
+          "blup_se",
+          "https://www.blup.se/sv-SE/horses/301946-hinault"
+        ]
+      ]
+    }
+  ]
+}
