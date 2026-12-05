@@ -2685,9 +2685,7 @@
     {
       "horse_id": 29794,
       "fields": {
-        "birth_year": 1966,
-        "father_id": 27897,
-        "mother_id": 35025
+        "birth_year": 1966
       },
       "sources": [
         "pedigreequery",
@@ -2699,18 +2697,6 @@
           "1966",
           "pedigreequery",
           "https://www.pedigreequery.com/lyrical"
-        ],
-        [
-          "father_id",
-          "27897 (SHIRLEY HEIGHTS (GB))",
-          "vniik_1",
-          "https://www.base.ruhorses.ru/horse/1075274/card/en"
-        ],
-        [
-          "mother_id",
-          "35025 (LA SKY (IRE))",
-          "vniik_1",
-          "https://www.base.ruhorses.ru/horse/1075274/card/en"
         ]
       ]
     },
@@ -4136,8 +4122,7 @@
       "horse_id": 30051,
       "fields": {
         "birth_year": 1997,
-        "father_id": 1402018,
-        "mother_id": 8737
+        "father_id": 1402018
       },
       "sources": [
         "pedigreequery"
@@ -4152,12 +4137,6 @@
         [
           "father_id",
           "1402018 (PRINCE RUPERT (FR))",
-          "pedigreequery",
-          "https://www.pedigreequery.com/gol+kamelia"
-        ],
-        [
-          "mother_id",
-          "8737 (KAMELIA)",
           "pedigreequery",
           "https://www.pedigreequery.com/gol+kamelia"
         ]
@@ -5784,7 +5763,6 @@
     {
       "horse_id": 34994,
       "fields": {
-        "father_id": 10016188,
         "mother_id": 48010,
         "birth_year": 1987
       },
@@ -5792,12 +5770,6 @@
         "pedigreequery"
       ],
       "details": [
-        [
-          "father_id",
-          "10016188 (NIJINSKY (RU))",
-          "pedigreequery",
-          "https://www.pedigreequery.com/sky+classic"
-        ],
         [
           "mother_id",
           "48010 (NO CLASS (USA))",
@@ -7202,8 +7174,7 @@
       "horse_id": 100651,
       "fields": {
         "birth_year": 1962,
-        "father_id": 42146,
-        "mother_id": 10011872
+        "father_id": 42146
       },
       "sources": [
         "vniik_6"
@@ -7220,12 +7191,6 @@
           "42146 (KNIPPEL (SU))",
           "vniik_6",
           "https://www.base.ruhorses.ru/horse/814690/card/en"
-        ],
-        [
-          "mother_id",
-          "10011872 (NINIA (SU))",
-          "vniik_6",
-          "https://www.base.ruhorses.ru/horse/816288/card/en"
         ]
       ]
     },
@@ -8117,23 +8082,6 @@
       ]
     },
     {
-      "horse_id": 200112,
-      "fields": {
-        "mother_id": 10022523
-      },
-      "sources": [
-        "pedigreequery"
-      ],
-      "details": [
-        [
-          "mother_id",
-          "10022523 (LADY BIRD)",
-          "pedigreequery",
-          "https://www.pedigreequery.com/saira"
-        ]
-      ]
-    },
-    {
       "horse_id": 200141,
       "fields": {
         "father_id": 27893
@@ -8801,24 +8749,6 @@
           "200092 (BULL LEA (USA))",
           "pedigreequery",
           "https://www.pedigreequery.com/delta+queen"
-        ]
-      ]
-    },
-    {
-      "horse_id": 200492,
-      "fields": {
-        "mother_id": 28912
-      },
-      "sources": [
-        "pedigreequery",
-        "vniik_1"
-      ],
-      "details": [
-        [
-          "mother_id",
-          "28912 (LA DIVA (BE))",
-          "pedigreequery",
-          "https://www.pedigreequery.com/la+divine"
         ]
       ]
     },
@@ -9604,24 +9534,6 @@
           "35669 (PERSIAN GULF (GB))",
           "pedigreequery",
           "https://www.pedigreequery.com/tamerlane"
-        ]
-      ]
-    },
-    {
-      "horse_id": 200751,
-      "fields": {
-        "mother_id": 10013757
-      },
-      "sources": [
-        "pedigreequery",
-        "vniik_1"
-      ],
-      "details": [
-        [
-          "mother_id",
-          "10013757 (DONATELLA)",
-          "pedigreequery",
-          "https://www.pedigreequery.com/donna+diana"
         ]
       ]
     },
@@ -10795,23 +10707,6 @@
       ]
     },
     {
-      "horse_id": 602810,
-      "fields": {
-        "mother_id": 10102824
-      },
-      "sources": [
-        "vniik_9"
-      ],
-      "details": [
-        [
-          "mother_id",
-          "10102824 (Angara)",
-          "vniik_9",
-          "https://www.base.ruhorses.ru/horse/1180895/card/en"
-        ]
-      ]
-    },
-    {
       "horse_id": 603012,
       "fields": {
         "birth_year": 1977
@@ -11066,8 +10961,7 @@
     {
       "horse_id": 800082,
       "fields": {
-        "birth_year": 1997,
-        "mother_id": 100987
+        "birth_year": 1997
       },
       "sources": [
         "vniik_9"
@@ -11076,12 +10970,6 @@
         [
           "birth_year",
           "1997",
-          "vniik_9",
-          "https://www.base.ruhorses.ru/horse/935484/card/en"
-        ],
-        [
-          "mother_id",
-          "100987 (NEPOSEDA (SU))",
           "vniik_9",
           "https://www.base.ruhorses.ru/horse/935484/card/en"
         ]
@@ -11165,9 +11053,7 @@
     {
       "horse_id": 800182,
       "fields": {
-        "birth_year": 1993,
-        "father_id": 13370,
-        "mother_id": 10102824
+        "birth_year": 1993
       },
       "sources": [
         "vniik_10"
@@ -11176,18 +11062,6 @@
         [
           "birth_year",
           "1993",
-          "vniik_10",
-          "https://www.base.ruhorses.ru/horse/1007334/card/en"
-        ],
-        [
-          "father_id",
-          "13370 (PARTNER (PL))",
-          "vniik_10",
-          "https://www.base.ruhorses.ru/horse/1007334/card/en"
-        ],
-        [
-          "mother_id",
-          "10102824 (Angara)",
           "vniik_10",
           "https://www.base.ruhorses.ru/horse/1007334/card/en"
         ]
@@ -11213,8 +11087,7 @@
     {
       "horse_id": 800291,
       "fields": {
-        "birth_year": 1987,
-        "father_id": 10001796
+        "birth_year": 1987
       },
       "sources": [
         "vniik_10"
@@ -11225,12 +11098,6 @@
           "1987",
           "vniik_10",
           "https://www.base.ruhorses.ru/horse/1033264/card/en"
-        ],
-        [
-          "father_id",
-          "10001796 (GRAND CRU)",
-          "vniik_10",
-          "https://www.base.ruhorses.ru/horse/1123348/card/en"
         ]
       ]
     },
@@ -11398,8 +11265,7 @@
       "horse_id": 10001482,
       "fields": {
         "birth_year": 1991,
-        "father_id": 10009314,
-        "mother_id": 12836
+        "father_id": 10009314
       },
       "sources": [
         "vniik_10",
@@ -11417,12 +11283,6 @@
           "10009314 (CALANDO I)",
           "vniik_10",
           "https://www.base.ruhorses.ru/horse/1141043/card/en"
-        ],
-        [
-          "mother_id",
-          "12836 (RIVA (AT))",
-          "vniik_9",
-          "https://www.base.ruhorses.ru/horse/1195151/card/en"
         ]
       ]
     },
@@ -11489,8 +11349,7 @@
       "horse_id": 10001674,
       "fields": {
         "birth_year": 1977,
-        "mother_id": 10013277,
-        "father_id": 10004686
+        "mother_id": 10013277
       },
       "sources": [
         "vniik_10",
@@ -11508,12 +11367,6 @@
           "10013277 (FAYETTE 21)",
           "vniik_10",
           "https://www.base.ruhorses.ru/horse/1128796/card/en"
-        ],
-        [
-          "father_id",
-          "10004686 (CANCARA)",
-          "vniik_10",
-          "https://www.base.ruhorses.ru/horse/1028632/card/en"
         ]
       ]
     },
@@ -11728,7 +11581,6 @@
       "horse_id": 10001950,
       "fields": {
         "birth_year": 1991,
-        "father_id": 10022611,
         "mother_id": 10001797
       },
       "sources": [
@@ -11738,12 +11590,6 @@
         [
           "birth_year",
           "1991",
-          "vniik_10",
-          "https://www.base.ruhorses.ru/horse/1036374/card/en"
-        ],
-        [
-          "father_id",
-          "10022611 (ESPRI (SE))",
           "vniik_10",
           "https://www.base.ruhorses.ru/horse/1036374/card/en"
         ],
@@ -11792,8 +11638,7 @@
     {
       "horse_id": 10002901,
       "fields": {
-        "birth_year": 1940,
-        "mother_id": 14016
+        "birth_year": 1940
       },
       "sources": [
         "vniik_10"
@@ -11804,12 +11649,6 @@
           "1940",
           "vniik_10",
           "https://www.base.ruhorses.ru/horse/996073/card/en"
-        ],
-        [
-          "mother_id",
-          "14016 (ASSA (SU))",
-          "vniik_10",
-          "https://www.base.ruhorses.ru/horse/1113757/card/en"
         ]
       ]
     },
@@ -13958,8 +13797,7 @@
     {
       "horse_id": 10014731,
       "fields": {
-        "birth_year": 2004,
-        "mother_id": 29117
+        "birth_year": 2004
       },
       "sources": [
         "vniik_10",
@@ -13971,12 +13809,6 @@
           "2004",
           "vniik_10",
           "https://www.base.ruhorses.ru/horse/1178575/card/en"
-        ],
-        [
-          "mother_id",
-          "29117 (NEVA (AT))",
-          "vniik_9",
-          "https://www.base.ruhorses.ru/horse/936783/card/en"
         ]
       ]
     },
@@ -14085,19 +13917,12 @@
     {
       "horse_id": 10015230,
       "fields": {
-        "father_id": 10022611,
         "mother_id": 10001797
       },
       "sources": [
         "vniik_10"
       ],
       "details": [
-        [
-          "father_id",
-          "10022611 (ESPRI (SE))",
-          "vniik_10",
-          "https://www.base.ruhorses.ru/horse/1092024/card/en"
-        ],
         [
           "mother_id",
           "10001797 (ATHENE (HANN))",
@@ -20976,19 +20801,12 @@
     {
       "horse_id": 10019297,
       "fields": {
-        "mother_id": 29411,
         "father_id": 10001489
       },
       "sources": [
         "vniik_10"
       ],
       "details": [
-        [
-          "mother_id",
-          "29411 (SHURA (ES))",
-          "vniik_10",
-          "https://www.base.ruhorses.ru/horse/1133892/card/en"
-        ],
         [
           "father_id",
           "10001489 (GRANNUS)",
@@ -21234,8 +21052,7 @@
     {
       "horse_id": 10020748,
       "fields": {
-        "birth_year": 2025,
-        "mother_id": 10106162
+        "birth_year": 2025
       },
       "sources": [
         "vniik_9"
@@ -21244,12 +21061,6 @@
         [
           "birth_year",
           "2025",
-          "vniik_9",
-          "https://www.base.ruhorses.ru/horse/1377559/card/en"
-        ],
-        [
-          "mother_id",
-          "10106162 (Laguna)",
           "vniik_9",
           "https://www.base.ruhorses.ru/horse/1377559/card/en"
         ]
@@ -21453,8 +21264,7 @@
     {
       "horse_id": 10021117,
       "fields": {
-        "birth_year": 1993,
-        "mother_id": 101407
+        "birth_year": 1993
       },
       "sources": [
         "vniik_9"
@@ -21463,12 +21273,6 @@
         [
           "birth_year",
           "1993",
-          "vniik_9",
-          "https://www.base.ruhorses.ru/horse/949141/card/en"
-        ],
-        [
-          "mother_id",
-          "101407 (BALLADA (PL))",
           "vniik_9",
           "https://www.base.ruhorses.ru/horse/949141/card/en"
         ]
@@ -22010,8 +21814,7 @@
     {
       "horse_id": 10022806,
       "fields": {
-        "birth_year": 1984,
-        "father_id": 600230
+        "birth_year": 1984
       },
       "sources": [
         "vniik_10"
@@ -22022,12 +21825,6 @@
           "1984",
           "vniik_10",
           "https://www.base.ruhorses.ru/horse/1223562/card/en"
-        ],
-        [
-          "father_id",
-          "600230 (CASSINI I)",
-          "vniik_10",
-          "https://www.base.ruhorses.ru/horse/1035329/card/en"
         ]
       ]
     },
@@ -23283,8 +23080,7 @@
     {
       "horse_id": 10026824,
       "fields": {
-        "birth_year": 1994,
-        "father_id": 10022163
+        "birth_year": 1994
       },
       "sources": [
         "vniik_10"
@@ -23293,12 +23089,6 @@
         [
           "birth_year",
           "1994",
-          "vniik_10",
-          "https://www.base.ruhorses.ru/horse/1131901/card/en"
-        ],
-        [
-          "father_id",
-          "10022163 (COULEUR-RUBIN)",
           "vniik_10",
           "https://www.base.ruhorses.ru/horse/1131901/card/en"
         ]
@@ -24448,7 +24238,6 @@
       "fields": {
         "birth_year": 2004,
         "color_desc": "Bay",
-        "father_id": 41110,
         "microchip_no": "643090000350425"
       },
       "sources": [
@@ -24467,12 +24256,6 @@
           "Bay",
           "vniik_10",
           "https://www.base.ruhorses.ru/horse/1026742/card/en"
-        ],
-        [
-          "father_id",
-          "41110 (GAZON (US))",
-          "vniik_9",
-          "https://www.base.ruhorses.ru/horse/931179/card/en"
         ],
         [
           "microchip_no",
@@ -24852,8 +24635,7 @@
     {
       "horse_id": 10105098,
       "fields": {
-        "birth_year": 1985,
-        "mother_id": 10108800
+        "birth_year": 1985
       },
       "sources": [
         "pedigreequery"
@@ -24862,12 +24644,6 @@
         [
           "birth_year",
           "1985",
-          "pedigreequery",
-          "https://www.pedigreequery.com/sima"
-        ],
-        [
-          "mother_id",
-          "10108800 (Sita)",
           "pedigreequery",
           "https://www.pedigreequery.com/sima"
         ]
@@ -26106,8 +25882,7 @@
       "fields": {
         "birth_year": 1997,
         "color_desc": "Chestnut",
-        "breed_desc": "Arabian",
-        "mother_id": 10019089
+        "breed_desc": "Arabian"
       },
       "sources": [
         "vniik_6"
@@ -26130,12 +25905,6 @@
           "Arabian",
           "vniik_6",
           "https://www.base.ruhorses.ru/horse/817209/card/en"
-        ],
-        [
-          "mother_id",
-          "10019089 (PRINCESSA (GB))",
-          "vniik_6",
-          "https://www.base.ruhorses.ru/horse/819672/card/en"
         ]
       ]
     },
@@ -26271,8 +26040,7 @@
       "fields": {
         "birth_year": 2014,
         "color_desc": "Golden Chestnut",
-        "breed_desc": "Sport Horses",
-        "father_id": 43760
+        "breed_desc": "Sport Horses"
       },
       "sources": [
         "vniik_9"
@@ -26293,12 +26061,6 @@
         [
           "breed_desc",
           "Sport Horses",
-          "vniik_9",
-          "https://www.base.ruhorses.ru/horse/1135005/card/en"
-        ],
-        [
-          "father_id",
-          "43760 (RAFID (GB))",
           "vniik_9",
           "https://www.base.ruhorses.ru/horse/1135005/card/en"
         ]
@@ -26378,8 +26140,7 @@
       "fields": {
         "birth_year": 1923,
         "color_desc": "Bay",
-        "breed_desc": "Sport Horses",
-        "father_id": 15590
+        "breed_desc": "Sport Horses"
       },
       "sources": [
         "vniik_9"
@@ -26402,12 +26163,6 @@
           "Sport Horses",
           "vniik_9",
           "https://www.base.ruhorses.ru/horse/927877/card/en"
-        ],
-        [
-          "father_id",
-          "15590 (VERESK (SU))",
-          "vniik_9",
-          "https://www.base.ruhorses.ru/horse/917719/card/en"
         ]
       ]
     },
