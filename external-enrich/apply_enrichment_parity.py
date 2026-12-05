@@ -263,11 +263,11 @@ def build_sql_batches(updates: list[dict], dialect: str = "sqlite") -> list[str]
         if "birth_year" in f:
             sets.append(f"birth_year = CASE WHEN birth_year IS NULL OR birth_year <= 1920 THEN {int(f['birth_year'])} ELSE birth_year END")
         if "color_desc" in f:
-            sets.append(f"color_desc = CASE WHEN color_desc IS NULL OR TRIM(color_desc) = '' THEN {esc(f['color_desc'])} ELSE color_desc END")
+            sets.append(f"color_desc = CASE WHEN color_desc IS NULL OR TRIM(color_desc) IN ('', '---', '----', '0') THEN {esc(f['color_desc'])} ELSE color_desc END")
         if "microchip_no" in f:
             sets.append(f"microchip_no = CASE WHEN microchip_no IS NULL OR TRIM(microchip_no) = '' THEN {esc(f['microchip_no'])} ELSE microchip_no END")
         if "breed_desc" in f:
-            sets.append(f"breed_desc = CASE WHEN breed_desc IS NULL OR TRIM(breed_desc) IN ('', '----', 'Unknown') THEN {esc(f['breed_desc'])} ELSE breed_desc END")
+            sets.append(f"breed_desc = CASE WHEN breed_desc IS NULL OR TRIM(breed_desc) IN ('', '---', '----', 'EMPTY', 'Unknown') THEN {esc(f['breed_desc'])} ELSE breed_desc END")
         if "father_id" in f:
             sets.append(f"father_id = CASE WHEN father_id IS NULL THEN {int(f['father_id'])} ELSE father_id END")
         if "mother_id" in f:
@@ -277,7 +277,7 @@ def build_sql_batches(updates: list[dict], dialect: str = "sqlite") -> list[str]
 
         hss_sets = []
         if "breed_desc" in f:
-            hss_sets.append(f"breed = CASE WHEN breed IS NULL OR TRIM(breed) IN ('', '----', 'Unknown') THEN {esc(f['breed_desc'])} ELSE breed END")
+            hss_sets.append(f"breed = CASE WHEN breed IS NULL OR TRIM(breed) IN ('', '---', '----', 'EMPTY', 'Unknown') THEN {esc(f['breed_desc'])} ELSE breed END")
         if "microchip_no" in f:
             chip_esc = esc(f["microchip_no"])
             hss_sets.append(f"identifiers = CASE WHEN COALESCE(identifiers,'') LIKE '%' || {chip_esc} || '%' THEN identifiers ELSE TRIM(COALESCE(identifiers,'') || ' ' || {chip_esc}) END")
