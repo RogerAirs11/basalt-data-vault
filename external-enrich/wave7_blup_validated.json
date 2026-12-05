@@ -99,8 +99,7 @@
     {
       "horse_id": 600762,
       "fields": {
-        "father_id": 10014556,
-        "mother_id": 41367
+        "father_id": 10014556
       },
       "sources": [
         "blup_se"
@@ -109,12 +108,6 @@
         [
           "father_id",
           "10014556 (LIBERO H)",
-          "blup_se",
-          "https://www.blup.se/sv-SE/horses/177377-ustinov"
-        ],
-        [
-          "mother_id",
-          "41367 (HAIFA)",
           "blup_se",
           "https://www.blup.se/sv-SE/horses/177377-ustinov"
         ]
@@ -737,23 +730,6 @@
           "600344 (FERRO)",
           "blup_se",
           "https://www.blup.se/sv-SE/horses/151592-negro"
-        ]
-      ]
-    },
-    {
-      "horse_id": 10001911,
-      "fields": {
-        "mother_id": 7118
-      },
-      "sources": [
-        "blup_se"
-      ],
-      "details": [
-        [
-          "mother_id",
-          "7118 (REBECCA)",
-          "blup_se",
-          "https://www.blup.se/sv-SE/horses/247307-matilde"
         ]
       ]
     },
@@ -3087,8 +3063,7 @@
     {
       "horse_id": 10019963,
       "fields": {
-        "father_id": 35041,
-        "mother_id": 28999
+        "father_id": 35041
       },
       "sources": [
         "blup_se"
@@ -3097,12 +3072,6 @@
         [
           "father_id",
           "35041 (MARDUK (GER))",
-          "blup_se",
-          "https://www.blup.se/sv-SE/horses/185778-dominique"
-        ],
-        [
-          "mother_id",
-          "28999 (MARTINIQUE (DE))",
           "blup_se",
           "https://www.blup.se/sv-SE/horses/185778-dominique"
         ]
