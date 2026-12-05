@@ -71,6 +71,8 @@ def main():
         "/home/user/wave7_blup_validated.json",
         "/home/user/wave8_internal_validated.json",
         "/home/user/wave8_wb_validated.json",
+        "/home/user/wave9a_internal_validated.json",
+        "/home/user/wave9b_iran_validated.json",
     ]:
         subprocess.run([
             "python3", "/home/user/apply_enrichment_parity.py",
