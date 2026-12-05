@@ -58,12 +58,16 @@ _Last updated: 2026-12-05 (post-Wave 8 + false-homonym pedigree audit)_
 
 ---
 
-## P2 — Iranian Domestic Sources (Requires Iranian IP / Relay)
+## P2 — Iranian Domestic Sources (Reachable via GitHub Actions / `fetch_page` / Common Crawl)
 - **Already deeply ingested:** `asbdavani.app` (`13,070` races through `2026-12-03`, `123,600` results, `13,401` profiles, `4,283` ratings, `159` doping sanctions), `sheyhe.com` (`35,483` horses, `47,901` pedigree edges, `48,603` breeding records), `icsb` (`2,120` Caspian horses), `feiri.ir` rankings (`1,106` rows).
-- **Current access barriers from non-Iranian datacenters:** `.ir`/Iran-hosted sites (`sheyhe.com`, `asbdavani.app`, `asri.ir`, `caspianhorse.org`, `madioon.ir`) fail/timeout TLS from outside Iran; `feiri.ir` live hosting shows `"Account Suspended"`; `abc.org.ir` (Ministry of Agriculture animal ID portal) is login-gated.
-- [ ] **Periodic delta sync from an Iranian IP/relay:**
-  - Incremental `asbdavani.app` raceweek & horse-profile updates (1405+ seasons) + monitor `https://t.me/s/feiri_asbdavani` (public Telegram feed, reachable globally).
-  - Incremental `sheyhe.com` deltas since `2026-11-22` (new foal registrations & updated pedigrees).
+- **Access workaround (verified 2026-12-05):** E2B sandbox `bash` egress drops TLS handshakes to `.ir`/Iran-hosted sites, **but** they ARE reachable via:
+  1. **GitHub Actions (`ubuntu-latest` in `RogerAirs11/basalt-data-vault`):** Direct access works (`delta-fetch-2026-12-03.yml` queries `https://asbdavani.app/api/graphql` directly; `scrape.yml` scrapes `sheyhe.com` directly without a proxy).
+  2. **`fetch_page` tool:** Reaches `asbdavani.app`, `www.sheyhe.com`, `asri.ir`, `caspianhorse.org`, and `madioon.ir` live.
+  3. **Common Crawl (`data.commoncrawl.org`):** Byte-range WARC extraction works from any environment (`cc_racecards2.py`).
+  *(Remaining truly offline/gated: `feiri.ir` hosting suspended; `forum.horse.ir` DNS dead; `abc.org.ir` login-gated.)*
+- [ ] **Run GHA incremental delta sync (`basalt-data-vault`):**
+  - Backfill newly-raced `asbdavani.app` horses missing parents in Turso (e.g. `10140040 وارنینگ` -> `سیتی لیدر` × `ساقه`) + monitor `https://t.me/s/feiri_asbdavani`.
+  - Check `sheyhe.com` for new horse slugs added since `2026-11-22` (`35,483` baseline) and compare `https://caspianhorse.org/wp-content/uploads/2018/05/CASPIANstudbook.pdf` against `src_icsb_horse` (`2,120`).
 
 ---
 
