@@ -1,0 +1,6920 @@
+{
+  "stats": {
+    "wave": "wave10_beta_pedigree",
+    "run_id": 47576515861,
+    "raw_matched": 1024,
+    "matched_horses": 367,
+    "field_counts": {
+      "color_desc": 237,
+      "father_id": 103,
+      "mother_id": 53,
+      "birth_year": 69
+    }
+  },
+  "updates": [
+    {
+      "horse_id": 27049,
+      "fields": {
+        "color_desc": "Bay"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/ansambl-qCLoEGik/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27132,
+      "fields": {
+        "father_id": 13977,
+        "mother_id": 15854
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "13977 (MANGANATE (FR))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/djel-bon-VhM5pUHD/pedigree"
+        ],
+        [
+          "mother_id",
+          "15854 (DJEBELLA II (FR))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/djel-bon-VhM5pUHD/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27367,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/laheeb-oV07ZNfg/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27452,
+      "fields": {
+        "color_desc": "Bay",
+        "birth_year": 1985
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/narew-giX0ndGt/pedigree"
+        ],
+        [
+          "birth_year",
+          "1985",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/narew-giX0ndGt/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27767,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/werter-iSRjfmM3/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28479,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/euskara-GwqIDhju/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29187,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/panika-YVpJfhSD/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29239,
+      "fields": {
+        "color_desc": "Bay"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/poslannitsa-gyd5S0HG/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29386,
+      "fields": {
+        "color_desc": "Bay"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/sharene-h3Gd8gdj/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 45912,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/ernal-yTz9FVYw/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 101124,
+      "fields": {
+        "father_id": 10004412
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10004412 (KANKAN (SU))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/skala-pnoE3hNq/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 101987,
+      "fields": {
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/jazira-2uklc4PP/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10016110,
+      "fields": {
+        "father_id": 23698
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "23698 (NABEG (SU))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/nanuk-7fJ0ol60/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10016675,
+      "fields": {
+        "father_id": 27394
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "27394 (MADKOUR I (DE))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/samara-ii-acwDExCM/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10016891,
+      "fields": {
+        "father_id": 46080
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "46080 (HAMRAH (US))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/poka-L9ObqKXp/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27245,
+      "fields": {
+        "father_id": 12301,
+        "mother_id": 28581,
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "12301 (ELDON (PL))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/gulden-u59VFhwH/pedigree"
+        ],
+        [
+          "mother_id",
+          "28581 (GEHENNA (PL))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/gulden-u59VFhwH/pedigree"
+        ],
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/gulden-u59VFhwH/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27453,
+      "fields": {
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/nariadni-sdgYZEVr/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27648,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/sinus-tlY5i74w/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27769,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/wiliam-DBrYaDuu/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28221,
+      "fields": {
+        "color_desc": "Bay"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/assol-f0Kebefy/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28425,
+      "fields": {
+        "color_desc": "Bay"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/elia-4lVvCRCB/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28892,
+      "fields": {
+        "color_desc": "Grey",
+        "birth_year": 1990
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/kohlan-dvaJvzqE/pedigree"
+        ],
+        [
+          "birth_year",
+          "1990",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/kohlan-dvaJvzqE/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29243,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/premera-premiera-LQYJ5EvL/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29388,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/sharon-el-kendal-huxiyVOZ/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29574,
+      "fields": {
+        "color_desc": "Bay",
+        "birth_year": 1992
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/wawona-3CC3VzPV/pedigree"
+        ],
+        [
+          "birth_year",
+          "1992",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/wawona-3CC3VzPV/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 101130,
+      "fields": {
+        "father_id": 101628,
+        "mother_id": 101102
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "101628 (GEDYMIN (PL))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/embargo-YPK7HDKP/pedigree"
+        ],
+        [
+          "mother_id",
+          "101102 (EMILIA (PL))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/embargo-YPK7HDKP/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10016164,
+      "fields": {
+        "father_id": 40648
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "40648 (COMET (PL))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/sedan-6FRG83vk/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10016895,
+      "fields": {
+        "father_id": 43806
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "43806 (Raktha)",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/rithyana-g04lkSaL/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10028576,
+      "fields": {
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/skiphall-o3WHSLLq/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10100648,
+      "fields": {
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/anna-matrushka-mZH9HeRh/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 15481,
+      "fields": {
+        "father_id": 15483
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "15483 (ARISTON (US))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/india-rose-tn2iykiG/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28253,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/baza-Noom2er1/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28393,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/dumka-DKJU88v0/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28449,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/eria-SWpTfjMH/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28581,
+      "fields": {
+        "color_desc": "Grey",
+        "birth_year": 1955
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/gehenna-cNr8Geg2/pedigree"
+        ],
+        [
+          "birth_year",
+          "1955",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/gehenna-cNr8Geg2/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29017,
+      "fields": {
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/meana-B440H6Xk/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29206,
+      "fields": {
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/pelisa-iXEWRAPm/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29348,
+      "fields": {
+        "color_desc": "Bay"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/saragossa-iaUdZ6jY/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 41614,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/icomb-jGHDlaBf/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 100651,
+      "fields": {
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/nevidimka-7KqVRHgV/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 101630,
+      "fields": {
+        "father_id": 41467
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "41467 (HARDY (PL))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/pieszczota-YTeDSNw7/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28311,
+      "fields": {
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/cacanka-4OjBuG9U/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28356,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/czeczotka-jjOYYZu7/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28452,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/ernestyna-gLEJmEol/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28787,
+      "fields": {
+        "color_desc": "Bay"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/kaaba-alhQ09u8/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29133,
+      "fields": {
+        "color_desc": "Bay"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/nitra-vltfaKtV/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29349,
+      "fields": {
+        "color_desc": "Grey",
+        "birth_year": 1996
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/sarai-bint-navarrone-d-BoYxhMVw/pedigree"
+        ],
+        [
+          "birth_year",
+          "1996",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/sarai-bint-navarrone-d-BoYxhMVw/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29497,
+      "fields": {
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/veronia-8AIPXTqS/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29597,
+      "fields": {
+        "color_desc": "Grey",
+        "birth_year": 1950
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/yasmeena-UTRObxCo/pedigree"
+        ],
+        [
+          "birth_year",
+          "1950",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/yasmeena-UTRObxCo/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29843,
+      "fields": {
+        "color_desc": "Bay"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/opernprobe-qbvEtgb5/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 40499,
+      "fields": {
+        "father_id": 27402
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "27402 (MALABAR DUKE (US))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/black-mariah-VQv18nNf/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 43770,
+      "fields": {
+        "father_id": 43782,
+        "mother_id": 101046
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "43782 (PRIBOJ (SU))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/pietuszok-6ELoal9T/pedigree"
+        ],
+        [
+          "mother_id",
+          "101046 (TAKTIKA (SU))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/pietuszok-6ELoal9T/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 100979,
+      "fields": {
+        "father_id": 100650
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "100650 (LAK (SU))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/trel-OhRmwS2P/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 101095,
+      "fields": {
+        "father_id": 41664
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "41664 (IREX (GB))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/greatheart-kbLqapBO/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 102043,
+      "fields": {
+        "father_id": 102158
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "102158 (BAHARBAHIR (TR))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/almimruhiye12-eNk0YY3F/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 102150,
+      "fields": {
+        "father_id": 27695
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "27695 (TULRAB (TR))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/sergen-L3m4GoRP/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10003303,
+      "fields": {
+        "father_id": 43118
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "43118 (Moneef)",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/muntasira-MBT229j5/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27030,
+      "fields": {
+        "color_desc": "Bay"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/alegro-ZEYengW8/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27174,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/endel-BHw0IlnZ/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27517,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/orayan-1Y7wi04W/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27676,
+      "fields": {
+        "color_desc": "Chestnut",
+        "birth_year": 1967
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/tayssir-XTB4P5Va/pedigree"
+        ],
+        [
+          "birth_year",
+          "1967",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/tayssir-XTB4P5Va/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28199,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/antenna-OClEJ2gr/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28401,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/egna-2Xtyvjm3/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28522,
+      "fields": {
+        "color_desc": "Chestnut",
+        "birth_year": 2006
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/fazia-b-Mf97AdXN/pedigree"
+        ],
+        [
+          "birth_year",
+          "2006",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/fazia-b-Mf97AdXN/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28946,
+      "fields": {
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/lisa-mine-d2OaPQvT/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29263,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/pytia-Qqe6snPR/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 47724,
+      "fields": {
+        "father_id": 10019521
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10019521 (MEKE (FR))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/fleur-davril-5f9F2eb1/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 101096,
+      "fields": {
+        "father_id": 44496
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "44496 (SILVER VANITY (GB))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/vain-love-FfoGTYQm/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 101676,
+      "fields": {
+        "father_id": 101110,
+        "mother_id": 15833
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "101110 (OUROUR (FR))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/nanic-cfg97oXx/pedigree"
+        ],
+        [
+          "mother_id",
+          "15833 (NEVADA II (FR))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/nanic-cfg97oXx/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 101805,
+      "fields": {
+        "color_desc": "Bay",
+        "birth_year": 1985
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/shariha-BGjtlYAv/pedigree"
+        ],
+        [
+          "birth_year",
+          "1985",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/shariha-BGjtlYAv/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10016184,
+      "fields": {
+        "father_id": 15504
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "15504 (KHEMOSABI (US))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/sun-streaker-9qfWKPTS/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 13536,
+      "fields": {
+        "birth_year": 1979
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1979",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/imana-Dc869vzW/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 14020,
+      "fields": {
+        "mother_id": 28379
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "28379 (DIKUSHA (SU))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/djimma-RG1LQ0j1/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27032,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/ali-valentino-zJUHiqXA/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27417,
+      "fields": {
+        "color_desc": "Grey",
+        "birth_year": 1969
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/masri-i8PMHxGt/pedigree"
+        ],
+        [
+          "birth_year",
+          "1969",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/masri-i8PMHxGt/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29929,
+      "fields": {
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/wyresdale-SOeMz4wr/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 43177,
+      "fields": {
+        "birth_year": 1960
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1960",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/nabilahh-NOOWmeRl/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 45823,
+      "fields": {
+        "father_id": 40690
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "40690 (DARGEE (GB))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/crystal-fire-lCVHvFCR/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 46206,
+      "fields": {
+        "father_id": 46004
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "46004 (GULASTRA (GB))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/katar-hfrnl0mU/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 100825,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/rafiaa-Ti52uRNB/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10005533,
+      "fields": {
+        "father_id": 27285
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "27285 (JAMIL (DE))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/nahbay-ygv7SJkP/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10025019,
+      "fields": {
+        "father_id": 27275,
+        "mother_id": 13594
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "27275 (IBN NARAV (DE))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/menna-Ze93vB77/pedigree"
+        ],
+        [
+          "mother_id",
+          "13594 (MENINA (DE))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/menna-Ze93vB77/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27099,
+      "fields": {
+        "color_desc": "Black",
+        "birth_year": 1998
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Black",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/bs-summerset-V5dzwcPs/pedigree"
+        ],
+        [
+          "birth_year",
+          "1998",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/bs-summerset-V5dzwcPs/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27303,
+      "fields": {
+        "father_id": 15811
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "15811 (ASWAN (EG))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/kapron-AV8iq9gf/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27420,
+      "fields": {
+        "color_desc": "Grey",
+        "birth_year": 1997
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/maymoun-urGcYd5s/pedigree"
+        ],
+        [
+          "birth_year",
+          "1997",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/maymoun-urGcYd5s/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27616,
+      "fields": {
+        "father_id": 27362,
+        "color_desc": "dk/Ch"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "27362 (KUMIR (SU))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/sarkazm-BXm6WSBj/pedigree"
+        ],
+        [
+          "color_desc",
+          "dk/Ch",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/sarkazm-BXm6WSBj/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28361,
+      "fields": {
+        "father_id": 12704,
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "12704 (NARAV IBN ASWAN (SU))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/dalia-ii-k2GeMl30/pedigree"
+        ],
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/dalia-ii-k2GeMl30/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28403,
+      "fields": {
+        "color_desc": "Grey",
+        "birth_year": 1982
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/egzotyka-4iNSvlNL/pedigree"
+        ],
+        [
+          "birth_year",
+          "1982",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/egzotyka-4iNSvlNL/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28951,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/loretta-Mz0ZJKLe/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29357,
+      "fields": {
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/secret-wish-QocaVpqr/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 42736,
+      "fields": {
+        "father_id": 41654
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "41654 (IBN MONIET EL NEFOUS (US))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/maar-khaliq-QOKria5b/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 101638,
+      "fields": {
+        "color_desc": "Grey",
+        "birth_year": 1974
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/seja-NXYTuT8J/pedigree"
+        ],
+        [
+          "birth_year",
+          "1974",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/seja-NXYTuT8J/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 101967,
+      "fields": {
+        "father_id": 102158
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "102158 (BAHARBAHIR (TR))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/necme30-jH5eAgR7/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 102047,
+      "fields": {
+        "father_id": 13497,
+        "mother_id": 13427
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "13497 (UMUT.2 (TR))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/evren-1-19aJciXN/pedigree"
+        ],
+        [
+          "mother_id",
+          "13427 (NEAME.39 (TR))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/evren-1-19aJciXN/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10005537,
+      "fields": {
+        "father_id": 40877
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "40877 (DENOUSTE (FR))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/sultan-z2jfvctW/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10016095,
+      "fields": {
+        "mother_id": 40414
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "40414 (BINT MONA (EG))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/illaila-vRNIx7J0/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10016142,
+      "fields": {
+        "father_id": 46621
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "46621 (NEGATIW (SU))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/leliwa-57Dk4fTr/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27307,
+      "fields": {
+        "color_desc": "dk/Ch"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "dk/Ch",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/kauri-9LCeLQsw/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27422,
+      "fields": {
+        "color_desc": "Bay",
+        "birth_year": 2002
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/mazkarade-tJKnftd6/pedigree"
+        ],
+        [
+          "birth_year",
+          "2002",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/mazkarade-tJKnftd6/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27689,
+      "fields": {
+        "color_desc": "Bay"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/toreador-B8GFTtel/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28144,
+      "fields": {
+        "color_desc": "Chestnut",
+        "birth_year": 1991
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/al-harimba-GDluXDVU/pedigree"
+        ],
+        [
+          "birth_year",
+          "1991",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/al-harimba-GDluXDVU/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28463,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/espadrilla-879orHlt/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29220,
+      "fields": {
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/petreena-yHupbCXA/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29438,
+      "fields": {
+        "color_desc": "Bay"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/star-of-the-hills-UZdQaNGc/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29808,
+      "fields": {
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/milly-moss-qwWciYm3/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 41041,
+      "fields": {
+        "birth_year": 1982
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1982",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/example-DHQ8nWpz/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 41684,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/jassen-X8FOw3UI/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 42751,
+      "fields": {
+        "father_id": 27027,
+        "mother_id": 46575
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "27027 (ALAA EL DIN (EG))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/mahiba-tJsmNAvp/pedigree"
+        ],
+        [
+          "mother_id",
+          "46575 (MOUNA (EG))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/mahiba-tJsmNAvp/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 100614,
+      "fields": {
+        "color_desc": "Grey",
+        "birth_year": 1980
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/edykt-wYHgGTo6/pedigree"
+        ],
+        [
+          "birth_year",
+          "1980",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/edykt-wYHgGTo6/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 100837,
+      "fields": {
+        "color_desc": "Bay"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/gemini-d6jxjukR/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 101418,
+      "fields": {
+        "father_id": 41664,
+        "mother_id": 43376
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "41664 (IREX (GB))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/indian-pride-PmtBiIHa/pedigree"
+        ],
+        [
+          "mother_id",
+          "43376 (NISREEN (EG))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/indian-pride-PmtBiIHa/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10013463,
+      "fields": {
+        "mother_id": 10027602
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "10027602 (VIOLA)",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/lord-a9Nv3KyB/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10014939,
+      "fields": {
+        "mother_id": 10014943
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "10014943 (ARILLA (ES))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/finta-8Eklk74o/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10016934,
+      "fields": {
+        "father_id": 43074,
+        "mother_id": 10016719
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "43074 (MORAFIC (EG))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/morgana-5t7e7iWS/pedigree"
+        ],
+        [
+          "mother_id",
+          "10016719 (DAHMA IL ASHEKWAR (US))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/morgana-5t7e7iWS/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10023732,
+      "fields": {
+        "father_id": 10023734,
+        "mother_id": 10023735
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10023734 (GENERAL GOLD (GB))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/valiant-gold-YwSkZA6c/pedigree"
+        ],
+        [
+          "mother_id",
+          "10023735 (DREAMING GOLD (GB))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/valiant-gold-YwSkZA6c/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27199,
+      "fields": {
+        "color_desc": "Bay"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/furiat-PfO6Kfh9/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28205,
+      "fields": {
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/arenda-X57wsHXZ/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28537,
+      "fields": {
+        "color_desc": "Grey",
+        "birth_year": 1990
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/fifa-o12CMT3k/pedigree"
+        ],
+        [
+          "birth_year",
+          "1990",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/fifa-o12CMT3k/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28817,
+      "fields": {
+        "color_desc": "Bay"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/keepsake-v-4zghOLPV/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 41042,
+      "fields": {
+        "father_id": 100521
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "100521 (AQUINOR (PL))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/exelsjor-XOrfXz8w/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 47759,
+      "fields": {
+        "color_desc": "Grey",
+        "birth_year": 1981
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/estela-rNhVyfPD/pedigree"
+        ],
+        [
+          "birth_year",
+          "1981",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/estela-rNhVyfPD/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 100838,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/wadim-r42lAfgD/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 101692,
+      "fields": {
+        "father_id": 101721,
+        "mother_id": 101722
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "101721 (DJERBA OUA (FR))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/maderba-r93JvAto/pedigree"
+        ],
+        [
+          "mother_id",
+          "101722 (MADONE (FR))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/maderba-r93JvAto/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 102116,
+      "fields": {
+        "father_id": 43969
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "43969 (RODAN (US))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/ghazi-J4AxtcGo/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10003331,
+      "fields": {
+        "father_id": 100547
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "100547 (BADR BEDUR (PL))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/habdur-nTDiKraD/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10009317,
+      "fields": {
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/san-carlos-r4x0O1K0/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10016520,
+      "fields": {
+        "father_id": 200530
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "200530 (DANTE (GB))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/baby-doll-ii-GnuxZSla/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10021288,
+      "fields": {
+        "mother_id": 10012580
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "10012580 (SCHEHERAZADE (DE))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/sadika-rimgG8Lg/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27540,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/pentari-jAHpW6VH/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28959,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/mackenzie-IU9R9LpY/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29036,
+      "fields": {
+        "color_desc": "Bay"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/meta-0N1414RY/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29085,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/namibia-qgoKCUmv/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 45863,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/dolores-vppn2l6z/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 47767,
+      "fields": {
+        "mother_id": 28137
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "28137 (AKTORKA (PL))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/adelajda-wk3GGfHS/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 100268,
+      "fields": {
+        "color_desc": "Grey",
+        "birth_year": 1979
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/weczera-WgyGVwDb/pedigree"
+        ],
+        [
+          "birth_year",
+          "1979",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/weczera-WgyGVwDb/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 100551,
+      "fields": {
+        "father_id": 13160,
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "13160 (MONOMAH (RU))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/pomona-r9OxLQSI/pedigree"
+        ],
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/pomona-r9OxLQSI/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 100621,
+      "fields": {
+        "color_desc": "Black"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Black",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/fortel-yIQ3Eocy/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 100839,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/szansa-9feZGKAB/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10008278,
+      "fields": {
+        "color_desc": "Black",
+        "birth_year": 1984
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Black",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/hoogheid-qM3Px6lm/pedigree"
+        ],
+        [
+          "birth_year",
+          "1984",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/hoogheid-qM3Px6lm/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10019369,
+      "fields": {
+        "father_id": 13028
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "13028 (EL SHAKLAN (DE))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/exquisite-design-4mmgaWXk/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10021313,
+      "fields": {
+        "color_desc": "Bay"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/ratina-z-ZDLqgQkX/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10023735,
+      "fields": {
+        "father_id": 40501
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "40501 (BLUE DOMINO (GB))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/dreaming-gold-fMrmrG1i/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 13561,
+      "fields": {
+        "birth_year": 1995
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1995",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/zalim-YoRhIS0e/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28470,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/esteria-na0jIplO/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29172,
+      "fields": {
+        "mother_id": 12168
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "12168 (BINT BINT OMERA (DE))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/omera-JS0Kuv3B/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29226,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/pilarka-XIfNI8za/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29368,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/shadwanah-hhYFDXdZ/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29860,
+      "fields": {
+        "color_desc": "Bay"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/promised-princess-wNgKgPfs/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 100554,
+      "fields": {
+        "color_desc": "Grey",
+        "birth_year": 1971
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/maymoonah-VavjC2S0/pedigree"
+        ],
+        [
+          "birth_year",
+          "1971",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/maymoonah-VavjC2S0/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 102355,
+      "fields": {
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/java-WoJ8pw6o/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10016232,
+      "fields": {
+        "father_id": 102391,
+        "mother_id": 40407
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "102391 (EMAM (SU))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/nefrotete-xmjvyW03/pedigree"
+        ],
+        [
+          "mother_id",
+          "40407 (BINT FOLLA (EG))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/nefrotete-xmjvyW03/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10021320,
+      "fields": {
+        "father_id": 12889,
+        "mother_id": 10001314
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "12889 (SHANGHAI EA (ES))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/zeus-ea-QHUbkHON/pedigree"
+        ],
+        [
+          "mother_id",
+          "10001314 (ESSENCE OF MARWAN EA (ES))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/zeus-ea-QHUbkHON/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27436,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/montasir-BeFajVa4/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27546,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/phaaros-clhkNuYe/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27626,
+      "fields": {
+        "color_desc": "Grey",
+        "birth_year": 1993
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/shahir-j9S6cBf4/pedigree"
+        ],
+        [
+          "birth_year",
+          "1993",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/shahir-j9S6cBf4/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28209,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/arka-9vTtmQ5A/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28370,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/de-la-reina-uB0hEcyE/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28408,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/ekologia-h6X393tr/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29088,
+      "fields": {
+        "color_desc": "Grey",
+        "birth_year": 1986
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/narina-uIhJ1IX7/pedigree"
+        ],
+        [
+          "birth_year",
+          "1986",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/narina-uIhJ1IX7/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29227,
+      "fields": {
+        "color_desc": "Bay",
+        "birth_year": 1994
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/pilica-dboN34fr/pedigree"
+        ],
+        [
+          "birth_year",
+          "1994",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/pilica-dboN34fr/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29376,
+      "fields": {
+        "color_desc": "Bay"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/shahneekha-uFtgEFHS/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29622,
+      "fields": {
+        "color_desc": "Grey",
+        "birth_year": 1988
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/zenobia-Fi2suvqQ/pedigree"
+        ],
+        [
+          "birth_year",
+          "1988",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/zenobia-Fi2suvqQ/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 46568,
+      "fields": {
+        "mother_id": 40414
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "40414 (BINT MONA (EG))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/mohssen-KM0BF4Ux/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 48248,
+      "fields": {
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/flipper-WQGhkVsl/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 100273,
+      "fields": {
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/krucica-vnBwxaKK/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 100473,
+      "fields": {
+        "color_desc": "Grey",
+        "birth_year": 1970
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/kaiyoum-OYyKbnt6/pedigree"
+        ],
+        [
+          "birth_year",
+          "1970",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/kaiyoum-OYyKbnt6/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 100623,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/lydia-Q6AbY1UB/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 101198,
+      "fields": {
+        "mother_id": 100649
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "100649 (NOVELLA (SU))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/siniora-yWJ1VorU/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 101706,
+      "fields": {
+        "father_id": 101178,
+        "mother_id": 10016159
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "101178 (IRICHO (TN))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/bossa-nova-VP3ZwGPF/pedigree"
+        ],
+        [
+          "mother_id",
+          "10016159 (BASSALA (FR))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/bossa-nova-VP3ZwGPF/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 102061,
+      "fields": {
+        "father_id": 42693,
+        "mother_id": 43614
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "42693 (KREZUS (PL))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/orneta-j8J67Mqc/pedigree"
+        ],
+        [
+          "mother_id",
+          "43614 (ORLA (PL))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/orneta-j8J67Mqc/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10005740,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/valib-brdEBqjV/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10021002,
+      "fields": {
+        "father_id": 15850
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "15850 (DRAGON (FR))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/fatma-iii-e3ISZkLD/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10022438,
+      "fields": {
+        "mother_id": 43618
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "43618 (PALMIRA (SU))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/prichal-rSkAIAlP/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 15429,
+      "fields": {
+        "birth_year": 1977
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1977",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/mizan-taj-halim-Lwa0Tbe9/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27455,
+      "fields": {
+        "color_desc": "Bay"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/narym-AP9FNHb6/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28114,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/agata-CUmMuVYV/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28379,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/dikusha-wvJuH9dk/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28999,
+      "fields": {
+        "color_desc": "Grey",
+        "birth_year": 1997
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/martinique-TVYDRcmI/pedigree"
+        ],
+        [
+          "birth_year",
+          "1997",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/martinique-TVYDRcmI/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29576,
+      "fields": {
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/wenessa-YGDo2dZZ/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 43010,
+      "fields": {
+        "birth_year": 1969
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1969",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/mellon-JZUR0G2O/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 100569,
+      "fields": {
+        "color_desc": "Bay"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/mi-coytina-Ibt0IYiJ/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 101991,
+      "fields": {
+        "father_id": 100630
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "100630 (RAOUI (TN))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/flen-sqsxoyix/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10005184,
+      "fields": {
+        "father_id": 46621
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "46621 (NEGATIW (SU))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/wenera-ul2ZsHMq/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10016165,
+      "fields": {
+        "father_id": 15811
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "15811 (ASWAN (EG))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/pandora-9imlY2BL/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10016679,
+      "fields": {
+        "father_id": 46811
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "46811 (RAFFLES (GB))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/handeyraff-Hct5oJGj/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 13567,
+      "fields": {
+        "father_id": 27453
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "27453 (NARIADNI (SU))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/anette-JAo08LXl/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27044,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/amulet-ULxMdhgR/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27120,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/dahman-vsElDsOo/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27356,
+      "fields": {
+        "color_desc": "Grey",
+        "birth_year": 1993
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/koronec-nvSrRa3m/pedigree"
+        ],
+        [
+          "birth_year",
+          "1993",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/koronec-nvSrRa3m/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28154,
+      "fields": {
+        "color_desc": "Bay"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/aleuta-9KybPIaR/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28211,
+      "fields": {
+        "mother_id": 28177,
+        "color_desc": "Bay"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "28177 (AMUNITIA (SU))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/artemida-9UqPMlJA/pedigree"
+        ],
+        [
+          "color_desc",
+          "Bay",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/artemida-9UqPMlJA/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28323,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/cedula-lpfxBX2q/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28411,
+      "fields": {
+        "color_desc": "Bay"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/el-alia-jh2SBJjA/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28474,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/etnografia-TLGGXliL/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29041,
+      "fields": {
+        "color_desc": "Brown"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Brown",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/minoga-ur245adN/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29229,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/pipi-RzNvGF6C/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29547,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/wacpanna-q2y2VxDj/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 42867,
+      "fields": {
+        "father_id": 101982
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "101982 (SERAFIX (US))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/majdi-3XVLRCUR/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 47774,
+      "fields": {
+        "color_desc": "Bay",
+        "birth_year": 1966
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/wieza-9BvDjV2s/pedigree"
+        ],
+        [
+          "birth_year",
+          "1966",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/wieza-9BvDjV2s/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10004670,
+      "fields": {
+        "father_id": 100531
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "100531 (PRIZRAK (SU))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/papele-EoglET2c/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10005741,
+      "fields": {
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/piraulla-uX4yqKo5/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10016236,
+      "fields": {
+        "father_id": 45824
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "45824 (CZORT (PL))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/tirana-Q5VJTr24/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10020901,
+      "fields": {
+        "mother_id": 100825
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "100825 (RAFIAA (DZ))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/hadia-enbFDQPF/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28374,
+      "fields": {
+        "color_desc": "dk/Ch"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "dk/Ch",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/demona-kEsOKqaP/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28475,
+      "fields": {
+        "color_desc": "Bay"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/eubia-E6s9AhML/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28545,
+      "fields": {
+        "color_desc": "Grey",
+        "birth_year": 1981
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/flota-OANH6lAl/pedigree"
+        ],
+        [
+          "birth_year",
+          "1981",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/flota-OANH6lAl/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28736,
+      "fields": {
+        "color_desc": "Grey",
+        "birth_year": 1989
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/imdalia-Nt2DcQzx/pedigree"
+        ],
+        [
+          "birth_year",
+          "1989",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/imdalia-Nt2DcQzx/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28831,
+      "fields": {
+        "color_desc": "Black",
+        "birth_year": 1977
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Black",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/khamsa-UYUVNKVr/pedigree"
+        ],
+        [
+          "birth_year",
+          "1977",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/khamsa-UYUVNKVr/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28969,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/mahameh-TwCKqofM/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29232,
+      "fields": {
+        "color_desc": "Bay"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/pobeda-YjZJOAuF/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 41179,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/aiesha-XY6ncs1l/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 47361,
+      "fields": {
+        "father_id": 10103329
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10103329 (Laur)",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/worskla-Di9HUO84/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 100496,
+      "fields": {
+        "color_desc": "Grey",
+        "birth_year": 1983
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/euglena-4pTmRbil/pedigree"
+        ],
+        [
+          "birth_year",
+          "1983",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/euglena-4pTmRbil/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 101712,
+      "fields": {
+        "father_id": 41619
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "41619 (INDIAN MAGIC (GB))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/scindian-magic-p6cDPSCY/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10020014,
+      "fields": {
+        "father_id": 10009059
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10009059 (BEART 411)",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/maeije-440-DaF8hfMU/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10020902,
+      "fields": {
+        "father_id": 100628
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "100628 (IBN (TN))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/koraich-YfccF25F/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27441,
+      "fields": {
+        "color_desc": "Grey",
+        "birth_year": 1993
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/mujahid-xAjTiwNi/pedigree"
+        ],
+        [
+          "birth_year",
+          "1993",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/mujahid-xAjTiwNi/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28375,
+      "fields": {
+        "color_desc": "Bay"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/derjava-derzhava-GdI6QquN/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28418,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/elcantara-5mtUmobt/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28660,
+      "fields": {
+        "color_desc": "Bay"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/grenada-HBD0ipUU/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28837,
+      "fields": {
+        "color_desc": "Black",
+        "birth_year": 1990
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Black",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/khemala-lRb8ywo9/pedigree"
+        ],
+        [
+          "birth_year",
+          "1990",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/khemala-lRb8ywo9/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29043,
+      "fields": {
+        "color_desc": "Grey",
+        "birth_year": 1981
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/mirijam-sEr6e4i8/pedigree"
+        ],
+        [
+          "birth_year",
+          "1981",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/mirijam-sEr6e4i8/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29178,
+      "fields": {
+        "color_desc": "dk/Ch"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "dk/Ch",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/osaka-aJZG65Km/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29381,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/shalina-el-jamaal-HMTgk5oW/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 41185,
+      "fields": {
+        "birth_year": 1951
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1951",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/farasha-4MtsH09y/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 41888,
+      "fields": {
+        "father_id": 43074
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "43074 (MORAFIC (EG))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/kayed-24undH2Q/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 48160,
+      "fields": {
+        "color_desc": "Grey",
+        "birth_year": 1986
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/antwerpia-XGW4KpiX/pedigree"
+        ],
+        [
+          "birth_year",
+          "1986",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/antwerpia-XGW4KpiX/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 100560,
+      "fields": {
+        "color_desc": "Black"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Black",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/czata-XgLaDJwL/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 101024,
+      "fields": {
+        "father_id": 10004412
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10004412 (KANKAN (SU))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/mirta-y2LzgdCu/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 101113,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/raisha-AU8eCFjI/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 101254,
+      "fields": {
+        "father_id": 40373,
+        "mother_id": 15517
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "40373 (BASK (PL))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/crown-royale-8KdQU78b/pedigree"
+        ],
+        [
+          "mother_id",
+          "15517 (JEWEL DRIFT (US))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/crown-royale-8KdQU78b/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 101608,
+      "fields": {
+        "mother_id": 46801
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "46801 (PTASHKA (SU))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/pallada-PpqjYaOK/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 101984,
+      "fields": {
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/rizg-allah-8ls7UkzB/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10016201,
+      "fields": {
+        "mother_id": 10016135
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "10016135 (SHARI I (DE))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/shaika-ZC6tfQ3L/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10016240,
+      "fields": {
+        "father_id": 45962
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "45962 (GALERO (ES))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/negal-wvfQCZO1/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10022446,
+      "fields": {
+        "father_id": 46481
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "46481 (MAHOMED (EG))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/makalfa-itnRTUGx/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27048,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/an-mayrak-5kRRmarf/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27239,
+      "fields": {
+        "color_desc": "Bay"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/grabiec-ETgI9jv6/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27364,
+      "fields": {
+        "color_desc": "Bay"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/kupol-3VHV0TBf/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27451,
+      "fields": {
+        "color_desc": "Bay"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/nard-Dh8OUx79/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27563,
+      "fields": {
+        "color_desc": "Grey",
+        "birth_year": 1968
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/raadin-inshalla-PUBU3vzH/pedigree"
+        ],
+        [
+          "birth_year",
+          "1968",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/raadin-inshalla-PUBU3vzH/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27643,
+      "fields": {
+        "mother_id": 102015
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "102015 (LAYLA (EG))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/sid-abouhom-9D3iwc4A/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28477,
+      "fields": {
+        "color_desc": "Grey",
+        "birth_year": 1979
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/eulalia-yc6877SD/pedigree"
+        ],
+        [
+          "birth_year",
+          "1979",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/eulalia-yc6877SD/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 45524,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/zebeda-ZHBt4tu2/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 45904,
+      "fields": {
+        "father_id": 41012,
+        "mother_id": 41035
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "41012 (ELF (PL))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/elwira-68TxcGzP/pedigree"
+        ],
+        [
+          "mother_id",
+          "41035 (Estebna)",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/elwira-68TxcGzP/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 100630,
+      "fields": {
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/raoui-3yIiRGtl/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 101718,
+      "fields": {
+        "father_id": 101178,
+        "mother_id": 10016159
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "101178 (IRICHO (TN))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/belle-de-jour-y14PZlHz/pedigree"
+        ],
+        [
+          "mother_id",
+          "10016159 (BASSALA (FR))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/belle-de-jour-y14PZlHz/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 101985,
+      "fields": {
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/zhana-tfPnXywe/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10013539,
+      "fields": {
+        "father_id": 15811
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "15811 (ASWAN (EG))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/kura-Hbx9336p/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10021329,
+      "fields": {
+        "father_id": 12323
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "12323 (EMIGRANT (PL))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/cerelia-LvvewmKI/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 15573,
+      "fields": {
+        "birth_year": 1969
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1969",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/gai-parada-b04T2FG1/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27373,
+      "fields": {
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/legacy-of-gold-x7AAm5zp/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27458,
+      "fields": {
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/naum-5C6SyKeO/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28229,
+      "fields": {
+        "color_desc": "Chestnut",
+        "birth_year": 1986
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/azarja-ZHX9FVya/pedigree"
+        ],
+        [
+          "birth_year",
+          "1986",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/azarja-ZHX9FVya/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28434,
+      "fields": {
+        "color_desc": "Brown"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Brown",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/elzbietka-yGdyjAqK/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29053,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/mohebah-eDEO3W9i/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29191,
+      "fields": {
+        "color_desc": "Grey",
+        "birth_year": 1986
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/partytura-u0Xxv9fb/pedigree"
+        ],
+        [
+          "birth_year",
+          "1986",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/partytura-u0Xxv9fb/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29334,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/sajida-iSy459bi/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 41324,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/gulnare-dojmanPD/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 43648,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/panel-07YXCzNW/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 46801,
+      "fields": {
+        "mother_id": 101046
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "101046 (TAKTIKA (SU))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/ptashka-15ChVJxQ/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 100282,
+      "fields": {
+        "color_desc": "Black",
+        "birth_year": 1997
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Black",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/mascara-LgVkz6Ix/pedigree"
+        ],
+        [
+          "birth_year",
+          "1997",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/mascara-LgVkz6Ix/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 100517,
+      "fields": {
+        "color_desc": "Grey",
+        "birth_year": 1983
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/aleppo-8rTEM6cM/pedigree"
+        ],
+        [
+          "birth_year",
+          "1983",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/aleppo-8rTEM6cM/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 100571,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/indian-legend-u9L5RN0P/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 100641,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/naibn-moniet-3ZcwailB/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 101132,
+      "fields": {
+        "father_id": 27362
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "27362 (KUMIR (SU))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/grozd-ocN88LX7/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 101212,
+      "fields": {
+        "mother_id": 46801
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "46801 (PTASHKA (SU))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/pesnia-ejkNbzpu/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 101387,
+      "fields": {
+        "father_id": 46621,
+        "mother_id": 40868
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "46621 (NEGATIW (SU))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/dagmara-P9xq4P2L/pedigree"
+        ],
+        [
+          "mother_id",
+          "40868 (DASZAWA (US))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/dagmara-P9xq4P2L/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 101451,
+      "fields": {
+        "father_id": 44686
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "44686 (TUHOTMOS (EG))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/nana-DFfjv0j9/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 101617,
+      "fields": {
+        "father_id": 45824,
+        "mother_id": 40440
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "45824 (CZORT (PL))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/banzaj-PAPEfXLQ/pedigree"
+        ],
+        [
+          "mother_id",
+          "40440 (BANDOLA (PL))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/banzaj-PAPEfXLQ/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 102175,
+      "fields": {
+        "father_id": 40547
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "40547 (CARYCYN (PL))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/flama-xgyYT91n/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10001243,
+      "fields": {
+        "father_id": 43852
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "43852 (RASEEM (GB))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/astrella-LjXnWs5m/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10008264,
+      "fields": {
+        "color_desc": "Black",
+        "birth_year": 1989
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Black",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/siuwke-6SOsJkWK/pedigree"
+        ],
+        [
+          "birth_year",
+          "1989",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/siuwke-6SOsJkWK/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27063,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/ar-rahman-o6EfpOPl/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27144,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/egis-qB1vcKyJ/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27378,
+      "fields": {
+        "color_desc": "Grey",
+        "birth_year": 1990
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/liryk-mhdBXqOr/pedigree"
+        ],
+        [
+          "birth_year",
+          "1990",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/liryk-mhdBXqOr/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27459,
+      "fields": {
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/navar-wMzzpOCU/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27782,
+      "fields": {
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/zohair-i-Xjkdob01/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28436,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/emanta-W0ys51ww/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29337,
+      "fields": {
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/salama-WKXDJ84R/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 43907,
+      "fields": {
+        "father_id": 43192
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "43192 (NASIK (US))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/rifnas-aEWfGxTN/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 46802,
+      "fields": {
+        "color_desc": "Bay"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/purga-tuh9RELY/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 100518,
+      "fields": {
+        "color_desc": "Bay"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/arabella-4htMdBCj/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 100573,
+      "fields": {
+        "color_desc": "Grey",
+        "birth_year": 1991
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/moheeb-8uwPdeCG/pedigree"
+        ],
+        [
+          "birth_year",
+          "1991",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/moheeb-8uwPdeCG/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 100642,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/nashwah-mOE6RclM/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 101141,
+      "fields": {
+        "father_id": 46621
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "46621 (NEGATIW (SU))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/braga-6Qs3GpBJ/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 102140,
+      "fields": {
+        "father_id": 102042
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "102042 (MERTOL (TR))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/amber-jBJxUP49/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 200093,
+      "fields": {
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/jane-gail-85ItYHcp/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10001706,
+      "fields": {
+        "color_desc": "Brown"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Brown",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/kannan-nuEqNBXP/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10006117,
+      "fields": {
+        "father_id": 43752,
+        "mother_id": 28423
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "43752 (PROBAT (SE))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/el-wanga-I7301SWt/pedigree"
+        ],
+        [
+          "mother_id",
+          "28423 (ELEWACJA (PL))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/el-wanga-I7301SWt/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10016169,
+      "fields": {
+        "father_id": 46621
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "46621 (NEGATIW (SU))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/karmen-4CJhHGV7/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10016247,
+      "fields": {
+        "father_id": 15811,
+        "mother_id": 29079
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "15811 (ASWAN (EG))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/nevada-CmgfK2nQ/pedigree"
+        ],
+        [
+          "mother_id",
+          "29079 (NAINA (SU))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/nevada-CmgfK2nQ/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27067,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/assad-psXyZXRx/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27379,
+      "fields": {
+        "color_desc": "Bay",
+        "birth_year": 1975
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/litigator-B2PWpxNS/pedigree"
+        ],
+        [
+          "birth_year",
+          "1975",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/litigator-B2PWpxNS/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27577,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/richter-mh-IrrEsjx6/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28438,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/emigracja-5dVdd03n/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28503,
+      "fields": {
+        "mother_id": 100583
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "100583 (VASHARA ABASA (BE))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/faridah-a-HEFULttW/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28574,
+      "fields": {
+        "color_desc": "Bay"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/garonna-iTIZJgnr/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29340,
+      "fields": {
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/salinka-wnR5Tl2n/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 100643,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/penicylina-RanVMtYq/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 101142,
+      "fields": {
+        "father_id": 27155
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "27155 (EL PASO (PL))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/zadymka-EWeJrSdZ/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 102035,
+      "fields": {
+        "father_id": 100650
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "100650 (LAK (SU))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/pliaska-1cAcuPt4/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10016170,
+      "fields": {
+        "father_id": 10004412
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10004412 (KANKAN (SU))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/skazka-vPXJvCVu/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10016250,
+      "fields": {
+        "father_id": 43193
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "43193 (NASLEDNIK (SU))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/pechenga-oXXY3kTy/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 15473,
+      "fields": {
+        "father_id": 15474
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "15474 (EL HILAL (US))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/electrique-NbIzGmMD/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27012,
+      "fields": {
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/abha-harim-GDCjDq5A/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27485,
+      "fields": {
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/nimb-NpZqEFx7/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27794,
+      "fields": {
+        "father_id": 10016574
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10016574 (AMBIORIX (FR))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/ambehaving-9f7Am16T/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28180,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/anakonda-myDutlyU/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28239,
+      "fields": {
+        "mother_id": 101216
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "101216 (NUTRIA (SU))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/bakinka-LHLiRJUu/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28385,
+      "fields": {
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/dolina-QTdYGsOq/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28441,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/emira-or2XxoC3/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28576,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/gaskonia-FZJgnTsV/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29121,
+      "fields": {
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/newada-4UM1qu38/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29199,
+      "fields": {
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/pavlinka-NWImLYBq/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29416,
+      "fields": {
+        "color_desc": "Grey",
+        "birth_year": 1985
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/silhouette-x1ICdJ5N/pedigree"
+        ],
+        [
+          "birth_year",
+          "1985",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/silhouette-x1ICdJ5N/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 48266,
+      "fields": {
+        "color_desc": "Chestnut",
+        "birth_year": 1971
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/lohelia-4uMUaS63/pedigree"
+        ],
+        [
+          "birth_year",
+          "1971",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/lohelia-4uMUaS63/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 100522,
+      "fields": {
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/noma-ynN97RnL/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 101068,
+      "fields": {
+        "father_id": 40550
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "40550 (CELEBES (PL))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/rezus-p3hc8qk0/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10005268,
+      "fields": {
+        "father_id": 27155
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "27155 (EL PASO (PL))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/samosiera-Z4Tsr1C8/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10013574,
+      "fields": {
+        "father_id": 200530
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "200530 (DANTE (GB))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/darius-ii-ksvPuOP8/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10022660,
+      "fields": {
+        "color_desc": "Brown"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Brown",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/nonstop-UK98YwGY/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27394,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/madkour-i-ZRvQyJTe/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27486,
+      "fields": {
+        "color_desc": "Chestnut",
+        "birth_year": 1982
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/nizjni-dKNEM96b/pedigree"
+        ],
+        [
+          "birth_year",
+          "1982",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/nizjni-dKNEM96b/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28240,
+      "fields": {
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/balenina-Rj8YdxZY/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28444,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/emoza-ETpCvF6L/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29255,
+      "fields": {
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/psyches-amber-gem-kA0vzlCg/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 43963,
+      "fields": {
+        "mother_id": 43887
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "43887 (RISSLA (GB))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/rissalma-fttH3zvf/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 44491,
+      "fields": {
+        "mother_id": 47050
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "47050 (Silfina)",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/silent-wings-3ljpWlKP/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 48267,
+      "fields": {
+        "color_desc": "Chestnut",
+        "birth_year": 1992
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/kirah-YThcynHv/pedigree"
+        ],
+        [
+          "birth_year",
+          "1992",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/kirah-YThcynHv/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 100388,
+      "fields": {
+        "color_desc": "Grey",
+        "birth_year": 1982
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/titina-l9pAHal5/pedigree"
+        ],
+        [
+          "birth_year",
+          "1982",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/titina-l9pAHal5/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 100577,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/hathor-A0Si9KQ3/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 100645,
+      "fields": {
+        "color_desc": "Chestnut"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Chestnut",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/ima-lady-1jBsUvEb/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 101222,
+      "fields": {
+        "father_id": 46587
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "46587 (NABORR (SU))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/druzba-tykpj6rK/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 102039,
+      "fields": {
+        "father_id": 102135
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "102135 (SEKLAVI.31 (TR))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/seklavi37-LJsmYV9d/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 13490,
+      "fields": {
+        "mother_id": 10005400
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "10005400 (GUFRE.31 (TR))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/volga2-gj9Q1bvb/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27016,
+      "fields": {
+        "color_desc": "Bay",
+        "birth_year": 1991
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/aga-khan-nCELfCTq/pedigree"
+        ],
+        [
+          "birth_year",
+          "1991",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/aga-khan-nCELfCTq/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27667,
+      "fields": {
+        "color_desc": "Grey",
+        "birth_year": 1995
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/tahbal-StHhXuMd/pedigree"
+        ],
+        [
+          "birth_year",
+          "1995",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/tahbal-StHhXuMd/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28353,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/cometa-35EkWajE/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28446,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/empressa-SAY5lU07/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28514,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/fatiha-PTQZFkbO/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28783,
+      "fields": {
+        "color_desc": "Bay",
+        "birth_year": 1992
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/juliet-el-ludjin-iIlarsFT/pedigree"
+        ],
+        [
+          "birth_year",
+          "1992",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/juliet-el-ludjin-iIlarsFT/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28912,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/la-diva-74mKOsrP/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29256,
+      "fields": {
+        "mother_id": 43795,
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "43795 (PUSTINIA (SU))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/pula-y7EeJnWT/pedigree"
+        ],
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/pula-y7EeJnWT/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29344,
+      "fields": {
+        "color_desc": "Grey",
+        "birth_year": 1992
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/samira-ix-VLhOuGeE/pedigree"
+        ],
+        [
+          "birth_year",
+          "1992",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/samira-ix-VLhOuGeE/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 101070,
+      "fields": {
+        "father_id": 10016258
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "10016258 (DARDIR (PL))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/dakari-e8inznNB/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 101738,
+      "fields": {
+        "father_id": 46621
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "46621 (NEGATIW (SU))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/figaro-MooBGnvo/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10008269,
+      "fields": {
+        "color_desc": "Black",
+        "birth_year": 1992
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Black",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/brandus-345-To9zliyo/pedigree"
+        ],
+        [
+          "birth_year",
+          "1992",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/brandus-345-To9zliyo/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10013273,
+      "fields": {
+        "father_id": 603315,
+        "color_desc": "Brown"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "603315 (AHORN Z)",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/aida-ttpXpfD2/pedigree"
+        ],
+        [
+          "color_desc",
+          "Brown",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/aida-ttpXpfD2/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10024432,
+      "fields": {
+        "father_id": 15518,
+        "mother_id": 101005
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "15518 (SALON (SU))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/namiet-namet-OUa161JM/pedigree"
+        ],
+        [
+          "mother_id",
+          "101005 (NATURSHITSA (SU))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/namiet-namet-OUa161JM/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 13491,
+      "fields": {
+        "mother_id": 13704
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "13704 (NEAME.38 (TR))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/neame48-wWfjnvHp/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27401,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/makhsous-VrSfyvMY/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 27586,
+      "fields": {
+        "mother_id": 43992
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "43992 (Rucasja)",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/rumak-2ku8GwHH/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28447,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/eozyna-wqQoEF4r/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28705,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/hanan-al-thaniya-3EH2euji/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 28913,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/la-serena-RbaURzu9/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29128,
+      "fields": {
+        "father_id": 12704,
+        "color_desc": "Grey",
+        "birth_year": 1991
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "12704 (NARAV IBN ASWAN (SU))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/nikita-I4jetWVp/pedigree"
+        ],
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/nikita-I4jetWVp/pedigree"
+        ],
+        [
+          "birth_year",
+          "1991",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/nikita-I4jetWVp/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 29205,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/pelargonia-kxHkl5yF/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 40984,
+      "fields": {
+        "father_id": 27027,
+        "mother_id": 46575
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "27027 (ALAA EL DIN (EG))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/fayrooz-9fkYsJw9/pedigree"
+        ],
+        [
+          "mother_id",
+          "46575 (MOUNA (EG))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/fayrooz-9fkYsJw9/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 47716,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/fletnia-64cvZK1V/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 48270,
+      "fields": {
+        "color_desc": "Grey",
+        "birth_year": 1987
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/arina-HKEZJZHU/pedigree"
+        ],
+        [
+          "birth_year",
+          "1987",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/arina-HKEZJZHU/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 100406,
+      "fields": {
+        "color_desc": "Grey"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Grey",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/amar-PpduvJyY/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 100647,
+      "fields": {
+        "color_desc": "Bay"
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "color_desc",
+          "Bay",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/margaritka-pXTSp1rJ/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 101166,
+      "fields": {
+        "mother_id": 46203
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "mother_id",
+          "46203 (KARTA (SU))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/kasatka-zrlVynoB/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 102390,
+      "fields": {
+        "father_id": 41382,
+        "mother_id": 100010
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "41382 (HAMDAN II (AT))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/habib-Ql2JkasX/pedigree"
+        ],
+        [
+          "mother_id",
+          "100010 (MARIAM (AT))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/habib-Ql2JkasX/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 603234,
+      "fields": {
+        "birth_year": 1993
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "birth_year",
+          "1993",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/arancha-iCQTWAaf/pedigree"
+        ]
+      ]
+    },
+    {
+      "horse_id": 10013582,
+      "fields": {
+        "father_id": 42146,
+        "mother_id": 23699
+      },
+      "sources": [
+        "allbreed_beta"
+      ],
+      "details": [
+        [
+          "father_id",
+          "42146 (KNIPPEL (SU))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/mirok-6hxSfkTD/pedigree"
+        ],
+        [
+          "mother_id",
+          "23699 (METROPOLIA (SU))",
+          "allbreed_beta",
+          "https://beta.allbreedpedigree.com/mirok-6hxSfkTD/pedigree"
+        ]
+      ]
+    }
+  ]
+}
