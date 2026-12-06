@@ -81,3 +81,10 @@ Not done (deliberate): no D1 schema changes (0127) without the approved migratio
 - Fix: flowing page — grid 1-col → md 2-col → xl 12-col; identity rail (3, stretches rows 1–2); pedigree (6); trust+identifiers (3, self-start; 2-up below xl); competitions+at-a-glance (9, row 2; md:col-span-2). No fixed heights/nested scrolls; phone segmented switcher unchanged; Pedigree keeps `fill` app-screen.
 - Verification: donor `vite build` ✓ (assets regenerated per repo convention); `validate-responsive-finish` ✓; `validate-mobile-ux-system` ✓; `validate-registry-mobile-view` ✓; local renders 1568×1003 / 1920×1080 / 390×844 (fa) ✓; live PIVOTAL (10120191) rendered via local static+API proxy ✓.
 - PR #3 opened (DRAFT). CI GREEN (`47709543122` / `47709526439`). Nothing merged/deployed; production unchanged. Other fixed-height surfaces (Sport/Admin fill tabs, Registry rail) NOT changed; offered to user.
+
+## 2026-12-06 (late-2) — Wipe-proofing the session
+
+- Pushed vault `session-handoff/2026-12-06/` (RESUME.md + midnight D1 runbook artifacts verbatim + rollback pre-image + wave10 validated JSON) via contents API.
+- BEFORE/AFTER horse-profile Overview screenshots uploaded to Drive folder `0AIGCTxKJtxWJUk9PVA`.
+- Verified: PR #2 (`perf/edge-cache-registry`) and PR #3 (`fix/horse-overview-layout`) exist on origin with CI green; ADR in PR #2 branch; TODO/PROGRESS mirrored to vault + Drive.
+- NOT durable: `/home/user/uploads/RogerAirs11-Creds.md` (secrets — user-side only), local node_modules/scratch clones (rebuildable).
