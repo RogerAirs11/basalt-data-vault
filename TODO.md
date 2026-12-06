@@ -1,6 +1,6 @@
 # Equine Registry Data Enrichment & Operations TODO
 
-_Last updated: 2026-12-05 (post-Wave 8 + false-homonym pedigree audit)_
+_Last updated: 2026-12-06 (post-Wave 10 + frontend polish + D1 quota remediation staged)_
 
 ## Current Baseline (Turso = Supabase `Horse-DB`, post-Wave 9A + 9B + 9C + 9D)
 - **Total active horses:** `91,883` (`96,001` non-deleted, `4,118` inactive/archived)
@@ -12,10 +12,14 @@ _Last updated: 2026-12-05 (post-Wave 8 + false-homonym pedigree audit)_
 ---
 
 ## P0 — Immediate Operations & 3-Way Parity
-- [ ] **Sync Cloudflare D1 after `00:00 UTC` quota reset (`code 7500`):**
-  Run `python3 /home/user/sync_wave7_d1.py` (single-pass optimized for Waves 7, 8, 9A, 9B, 9C, 9D, plus any validated Wave 10 bundle) to restore 3-way parity (`Turso = Supabase = D1`) and bring live Worker `failoverUsed` back to `false`.
-- [ ] **Ingest Wave 10 Live Pedigree Enrichment (`47576515861`, running across 24 shards):**
-  Collect `beta10-shard-0..23` artifacts once `47576515861` finishes (`6,197` foreign-suffixed / Thoroughbred / Friesian targets via `beta.allbreedpedigree.com` + `beta.pedigreequery.com`), cross-validate against Turso with strict anti-homonym corroboration, apply to Turso + Supabase (+ D1), and archive.
+- [ ] **Sync Cloudflare D1 after `00:00 UTC` quota reset (`code 7500`) — STAGED, run in order:**
+  1. `python3 /home/user/apply_d1_0127.py` (importance expression index FIRST, then the 10 `0127` NOCASE/birth_year indexes + `ANALYZE`; idempotent; stops cleanly on quota errors).
+  2. `python3 /home/user/sync_wave7_d1.py` (now includes Wave 10 + the ASB father `10106249 -> 10120191` + 22 `registry_filter_counts` refresh + Waves 7-10 in one pass).
+  3. Verify `curl -s -H 'User-Agent: Mozilla/5.0' https://equine-registry-live.rogerfires10.workers.dev/api/health` → expect `active=d1`, `failoverUsed:false`; then re-dispatch the approved deploy (`workflow_dispatch` of SHA `4abd5e9e…`, approval var already set) to turn the release gate green.
+- [x] **Wave 10 ingest (DONE 2026-12-06):** `47576515861` finished `24/24`; `1,024` rows → `367` validated horses (`462` fills) applied to Turso + Supabase with verified zero-diff 2-way parity (`bothParents=59,375`). D1 catch-up pending quota reset (above).
+- [x] **ASB father applied (DONE 2026-12-06):** `10106249 (Van Mn Band) -> father_id=10120191 (PIVOTAL)` on Turso + Supabase; `registry_filter_counts` refreshed (`hasSire` now `65,284`; `hasDam` unchanged `60,184`).
+- [x] **Importance-sort quota bomb defused (DONE 2026-12-06):** `idx_horses_importance_browse` expression index on **Supabase** (Index Scan @ 1.36 ms; serving DB) + **Turso** + staged for D1 (`apply_d1_0127.py` step 1). D1 `EXPLAIN` showed `SCAN + TEMP B-TREE FOR ORDER BY` = ~0.7–1.5M `rows_read` per 100-row page → burned the free-tier 5M/day budget.
+- [ ] **D1 paid plan (user decision):** free tier (`5M` rows/day) cannot hold a 92k-horse registry with full browse sorts; consider upgrade or moving read traffic to Turso.
 
 ---
 
