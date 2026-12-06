@@ -36,3 +36,32 @@ _Last updated: 2026-12-05 ~22:25 UTC_
 
 ## 4. Google Drive Archive Folder (`0AIGCTxKJtxWJUk9PVA`)
 - `enrichment_validated_all.json`, `wave6_validated.json` (`1ASkUxqpcyjPiATQt61qyoa8X6liEYuc3`), `wave7_blup_validated.json` (`1unth0NZITEcjHeP8w03nUB2xehEZewaC`), `wave8_internal_validated.json` (`1j4s_bU5yaKN2xOBrJsjx3ulUt2WuuvAy`), `wave8_wb_validated.json` (`1pP2JRpVbMolYSeH5QVvw4Lmn1njP-Gow`), `wave9a_internal_validated.json` (`1m5E_sZb8Agc9SaOGCGs3ZtVXnn7ldj1A`), `wave9b_iran_validated.json` (`15xSmYDKEjAsWfOUxe5SFID7le96MZWft`), `wave9c_wb_validated.json` (`1McA4xHZRnzSkYuq_a6qVWTJQQeDonbNP`), `wave9d_internal_icsb_validated.json` (`1vqaLMscOP6bHX-5bStuQdOTYOAY5LZic`), `apply_enrichment_parity.py` (`1S_VYVKSb8zRgDc9zDGKRydf6lfSNx1kU`), `sync_wave7_d1.py` (`1Gf8g0L81-7FHjF4-C5bPBuvScx3PGb3W`), `TODO.md` (`16jEWcw5Pb6ve_4B_7sqxbzzv8RTkiPiY`).
+
+## 2026-12-06 — Modern-frontend professional polish pass (commit 4abd5e9, LIVE via GitHub deploy 47656551886)
+
+Deploy notes: CI 47655830555 green (Typecheck+Tests+Build ✓, PG parity ✓, Atlas ✓). `Deploy to Cloudflare` run 47656551886 **uploaded assets + worker successfully** (fingerprint `4abd5e9e…` confirmed serving) but the post-release assertion `verify-public-release.py` FAILED only on `health.database.active == 'd1'` — production still rides Supabase failover (D1 daily row-read budget exhausted again, partly by local visual testing through the live API; the deploy pipeline itself does **not** apply migrations by design). Verified live: fa/en laptop+phone screenshots clean; registry table, varied decorative horse portraits (deterministic per horse id, horse-only pool), em-dash unknown pedigree ancestors. D1 catch-up (0127 NOCASE indexes + ANALYZE + sync_wave7_d1.py incl. Wave 10) still pending quota reset; see TODO.
+
+Frontend changes (all in donor app `src/donor-apps/modern-horse` + three `src/web` label sets):
+- Persian terminology: non-word "سیلمی" → correct "نریان" for Stallion (live.ts sexFa, Breeding.tsx ×2, web/main.tsx, heritage StudbookPreview/RegistryStatsPage/HorseSubmissionPage, equidata-elite i18n/pages).
+- Decorative photos: deterministic `decorPhoto(id)` from 16 horse-only stud portraits (never rider shots — 9396611/9396616/etc. excluded; previously every horse showed the same pasture photo 30892385).
+- Pedigree: unknown ancestors render "—" instead of repeated "نامشخص" (NodeCard, Fan, MiniTree, StairPedigree); tooltips kept.
+- hydrateRegistry: one retry with 1.5s backoff + 15s timeout (was single 12s try) — mobile-network resilience.
+- index.html: default `lang="fa" dir="rtl"` (matches platform default; kills first paint LTR flash), favicon `/f/modern-horse/logo.webp` (fixes 404), meta description + Open Graph, apple-touch-icon.
+- "Book correct terminology in FA/EN" pass retained donor strings otherwise (they were already correct: کهر/اشقر/خاکستری etc.).
+
+Not done (deliberate): no D1 schema changes (0127) without the approved migration plan; no gate bypass — R95 approval var was set to the new SHA before dispatch.
+
+## 2026-12-06 — D1 "unhealthy" root-caused: D1 free-tier daily row-read quota (error 7500), not a bug
+
+- Live health since ~13:43 Tehran: `active: supabase`, `failoverUsed: true` (frontend `4abd5e9` IS live; post-release gate fails closed on `active == 'd1'` — correct).
+- D1 probe via REST API passes ALL `assertCompleteDataset` invariants (91,883 · sha `36fea1dc…` · import complete · 412 filter counts · canonical_revision 0 · analytics_stale 0 · revisions `6127041eb…`).
+- EXPLAIN on D1/Turso: importance browse = `SCAN + USE TEMP B-TREE FOR ORDER BY` → ~0.7–1.5M rows_read per 8-page hydration → daily quota exhausted (heavy screenshot testing + real traffic).
+- Fixes applied now (NOT D1): `idx_horses_importance_browse` expression index on **Supabase** (CONCURRENTLY; browse now Index Scan, 1.36 ms) and **Turso** (now `USING INDEX`, LIMIT stops early); `migrations/0127` (10 NOCASE indexes) + `ANALYZE` applied on **Turso**.
+- D1 remediation written: `/home/user/D1_0127_0128_MIGRATION_PLAN.md` (backup → apply 0127 → optional 0128 expression index → ANALYZE → verify gate). Needs owner approval; D1 untouched deliberately.
+- Worker-tail logs unavailable (token 10405); exact probe error category unverifiable from sandbox.
+
+## 2026-12-06 (late) — D1 quota proven: code 7500; remediation staged
+
+- Hard error from D1 API: `code 7500 — "Your account has exceeded D1's free tier daily row read limit. Upgrade to a paid plan or wait until tomorrow (midnight UTC) to continue."` (observed ~11:10 UTC). No DDL possible until reset.
+- Efficiency already in place elsewhere: importance expression index on Supabase (Index Scan @ 1.36 ms) + Turso (`SCAN ... USING INDEX`); 0127 indexes + ANALYZE on Turso.
+- Staged for post-00:00 UTC: `/home/user/apply_d1_0127.py` — importance expression index FIRST (order: 0127 high-ROI first, stop-on-error, idempotent), then remaining 10 indexes + ANALYZE, then in-script verify (EXPLAIN "USING INDEX", probe) → then re-dispatch approved deploy to turn the gate green.
