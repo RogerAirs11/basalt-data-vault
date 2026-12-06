@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
-"""Catch-up sync for Cloudflare D1 after daily free-tier read quota (code 7500) resets at 00:00 UTC:
-1) Cleans confirmed false homonym parent links from Waves 2-6.
-2) Applies Waves 7, 8 (internal + Wayback), 9A, 9B, and 9C SQL batches in idempotent 40-stmt chunks
+"""Catch-up sync for Cloudflare D1 after daily free-tier read quota (code 7500) resets at 00:00 UTC.
+Run /home/user/apply_d1_0127.py FIRST (importance expression index + 0127 search indexes + ANALYZE).
+1) Cleans confirmed false homonym parent links from Waves 2-6; applies the pending ASB father (10106249 -> 10120191).
+2) Applies Waves 7, 8 (internal + Wayback), 9A, 9B, 9C, 9D and 10 SQL batches in idempotent 40-stmt chunks
    WITHOUT repeating full-table state/facet scans after every wave (keeps total D1 row reads well
    inside the 5,000,000/day free-tier cap).
 3) Applies sex_code normalization from sex_desc and dam roles.
-4) Runs ONE final state/facet/filter-count + deduplicated incremental FTS5/trigram sync and verifies D1 parity.
+4) Refreshes the 22 registry_filter_counts rows (is_active=1 semantics) so counts match Turso/Supabase exactly.
+5) Runs ONE final state/facet/filter-count + deduplicated incremental FTS5/trigram sync and verifies D1 parity.
 """
 import json
 import re
@@ -27,6 +29,7 @@ BUNDLES = [
     "/home/user/wave9b_iran_validated.json",
     "/home/user/wave9c_wb_validated.json",
     "/home/user/wave9d_internal_icsb_validated.json",
+    "/home/user/wave10_beta_validated.json",
 ]
 
 CONFIRMED_BAD_FIDS = [
@@ -77,6 +80,7 @@ def main():
     cleanup_stmts = [
         f"UPDATE horses SET father_id=NULL WHERE id IN ({f_csv})",
         f"UPDATE horses SET mother_id=NULL WHERE id IN ({m_csv})",
+        "UPDATE horses SET father_id=10120191 WHERE id=10106249 AND father_id IS NULL AND deleted_at IS NULL",
         f"DELETE FROM horse_public_source_details WHERE field='father_id' AND horse_id IN ({f_csv})",
         f"DELETE FROM horse_public_source_details WHERE field='mother_id' AND horse_id IN ({m_csv})",
         f"UPDATE horse_search_source SET father_name='' WHERE horse_id IN ({f_csv})",
@@ -109,6 +113,39 @@ def main():
     ]
     d1_exec(cf_tok, ";\n".join(sex_stmts) + ";", timeout=90)
     print("D1 sex_code normalization applied.")
+
+    # Refresh the 22 registry_filter_counts rows that encode is_active=1 semantics
+    # (same semantics as the Turso/Supabase refresh of 2026-12-06).
+    agg = d1_exec(cf_tok, """SELECT
+      SUM(CASE WHEN is_active=1 THEN 1 ELSE 0 END) AS active_tot,
+      SUM(CASE WHEN is_active=1 AND is_dead=0 THEN 1 ELSE 0 END) AS lc_active,
+      SUM(CASE WHEN is_active=1 AND is_dead=1 THEN 1 ELSE 0 END) AS lc_dead,
+      SUM(CASE WHEN is_active=0 AND is_dead=0 THEN 1 ELSE 0 END) AS lc_inactive,
+      SUM(CASE WHEN is_active=1 AND is_imported=1 THEN 1 ELSE 0 END) AS imp1,
+      SUM(CASE WHEN is_active=1 AND is_sport=1 THEN 1 ELSE 0 END) AS sport1,
+      SUM(CASE WHEN is_active=1 AND is_stallion=1 THEN 1 ELSE 0 END) AS stal1,
+      SUM(CASE WHEN is_active=1 AND has_sport_card=1 THEN 1 ELSE 0 END) AS sc1,
+      SUM(CASE WHEN is_active=1 AND father_id IS NOT NULL AND EXISTS(SELECT 1 FROM horses s WHERE s.id=horses.father_id AND s.deleted_at IS NULL AND s.is_active=1) THEN 1 ELSE 0 END) AS vis_sire,
+      SUM(CASE WHEN is_active=1 AND mother_id IS NOT NULL AND EXISTS(SELECT 1 FROM horses m WHERE m.id=horses.mother_id AND m.deleted_at IS NULL AND m.is_active=1) THEN 1 ELSE 0 END) AS vis_dam
+    FROM horses WHERE deleted_at IS NULL""", timeout=120)[0]["results"][0]
+    sex_rows = d1_exec(cf_tok, "SELECT sex_desc, COUNT(*) AS c FROM horses WHERE deleted_at IS NULL AND is_active=1 AND sex_desc IS NOT NULL AND TRIM(sex_desc)<>'' GROUP BY sex_desc")[0]["results"]
+    tot = int(agg["active_tot"])
+    pairs = [
+        ("lifecycle","active",int(agg["lc_active"])),("lifecycle","deceased",int(agg["lc_dead"])),("lifecycle","inactive",int(agg["lc_inactive"])),
+        ("isImported","1",int(agg["imp1"])),("isImported","0",tot-int(agg["imp1"])),
+        ("isSport","1",int(agg["sport1"])),("isSport","0",tot-int(agg["sport1"])),
+        ("isStallion","1",int(agg["stal1"])),("isStallion","0",tot-int(agg["stal1"])),
+        ("hasSportCard","1",int(agg["sc1"])),("hasSportCard","0",tot-int(agg["sc1"])),
+        ("hasSire","1",int(agg["vis_sire"])),("hasSire","0",tot-int(agg["vis_sire"])),
+        ("hasDam","1",int(agg["vis_dam"])),("hasDam","0",tot-int(agg["vis_dam"])),
+    ]
+    for r in sex_rows:
+        pairs.append(("sex", r["sex_desc"], int(r["c"])))
+    fc_refresh = ";\n".join(
+        f"UPDATE registry_filter_counts SET count_value={cnt} WHERE filter_key='{k}' AND filter_value='{v}'" for k, v, cnt in pairs
+    )
+    d1_exec(cf_tok, fc_refresh + ";", timeout=120)
+    print(f"D1 registry_filter_counts refreshed: {len(pairs)} rows (vis_sire={agg['vis_sire']}, vis_dam={agg['vis_dam']})")
 
     # Single final state + facet + filter_counts + targeted FTS5/trigram sync
     q = ";\n".join([
