@@ -72,3 +72,5 @@ _Last updated: 2026-12-06 17:25 UTC (post-Wave 10 + frontend polish + Persian co
 2. Never link cross-purebred homonyms (`Arabian` ↔ `Thoroughbred` / `Sport Horses` / `Turkoman`, etc.) without explicit studbook/crossbred corroboration.
 3. Require corroboration (`abs(db_by - ext_by) <= 2`, existing parent name match, both parents resolved compatibly, or country-suffix + exact breed + 1 verified parent).
 4. Never overwrite existing non-empty `breed_desc='legally Imported'`, duplicate existing `microchip_no`s, or alter `/api/analytics/registry` `409` / `is_active <> 1` invariants asserted by `tools/verify-public-release.py`.
+
+- [x] **Session-wiped handoff bundle (2026-12-06):** vault `session-handoff/2026-12-06/` holds RESUME.md (start-here: system map, PR #2/#3, midnight D1 runbook verbatim, gotchas) + `D1_0127_0128_MIGRATION_PLAN.md`, `apply_d1_0127.py`, `sync_wave7_d1.py`, `color_normalize_d1.sql` + pre-image + `wave10_beta_validated.json`. BEFORE/AFTER horse-profile screenshots in Drive. Nothing on GitHub except PRs #2/#3 branches; nothing merged/deployed.
