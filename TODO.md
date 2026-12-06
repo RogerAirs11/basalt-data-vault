@@ -1,6 +1,6 @@
 # Equine Registry Data Enrichment & Operations TODO
 
-_Last updated: 2026-12-06 (post-Wave 10 + frontend polish + D1 quota remediation staged)_
+_Last updated: 2026-12-06 17:25 UTC (post-Wave 10 + frontend polish + Persian color_desc normalization on Turso/Supabase; D1 quota remediation staged)_
 
 ## Current Baseline (Turso = Supabase `Horse-DB`, post-Wave 9A + 9B + 9C + 9D)
 - **Total active horses:** `91,883` (`96,001` non-deleted, `4,118` inactive/archived)
@@ -15,6 +15,7 @@ _Last updated: 2026-12-06 (post-Wave 10 + frontend polish + D1 quota remediation
 - [ ] **Sync Cloudflare D1 after `00:00 UTC` quota reset (`code 7500`) — STAGED, run in order:**
   1. `python3 /home/user/apply_d1_0127.py` (importance expression index FIRST, then the 10 `0127` NOCASE/birth_year indexes + `ANALYZE`; idempotent; stops cleanly on quota errors).
   2. `python3 /home/user/sync_wave7_d1.py` (now includes Wave 10 + the ASB father `10106249 -> 10120191` + 22 `registry_filter_counts` refresh + Waves 7-10 in one pass).
+  2b. Apply `/home/user/color_normalize_d1.sql` to D1 (same Persian→Latin `color_desc` remap + color-facet recompute; Turso/Supabase already done 2026-12-06).
   3. Verify `curl -s -H 'User-Agent: Mozilla/5.0' https://equine-registry-live.rogerfires10.workers.dev/api/health` → expect `active=d1`, `failoverUsed:false`; then re-dispatch the approved deploy (`workflow_dispatch` of SHA `4abd5e9e…`, approval var already set) to turn the release gate green.
 - [x] **Wave 10 ingest (DONE 2026-12-06):** `47576515861` finished `24/24`; `1,024` rows → `367` validated horses (`462` fills) applied to Turso + Supabase with verified zero-diff 2-way parity (`bothParents=59,375`). D1 catch-up pending quota reset (above).
 - [x] **ASB father applied (DONE 2026-12-06):** `10106249 (Van Mn Band) -> father_id=10120191 (PIVOTAL)` on Turso + Supabase; `registry_filter_counts` refreshed (`hasSire` now `65,284`; `hasDam` unchanged `60,184`).
@@ -27,7 +28,7 @@ _Last updated: 2026-12-06 (post-Wave 10 + frontend polish + D1 quota remediation
 - [x] **Mine unlinked records in already-ingested internal tables & verified duplicate-chip twins:**
   Applied `wave9a_internal_validated.json` (`710` `father_id`, `666` `mother_id`, `4,809` `color_desc`, `292` `breed_desc`, `5` `birth_year`) across `src_sheyhe_horse`, `src_sheyhe_pedigree`, `horse_detail_supplement`, `racing_results`, `breeding_records`, `src_icsb_horse`, and verified exact-name+year microchip twins.
 - [ ] **Remaining internal cleanup (optional):**
-  - Normalize `~430` raw Persian `color_desc` values (`ابرش`, `کهر`, `کرنگ`, `قره کهر`, `مشکی`, `سمند`, `سفید`, `نیله`) already stored in `horses.color_desc`.
+  - [x] **Normalize raw Persian `color_desc` (DONE 2026-12-06, Turso + Supabase):** `273` rows remapped to canonical Latin (`کهر→Bay` 130, `کرنگ→Chestnut` 88, `قره کهر→dk/ Bay` 16, `مشکی→Black` 14, `سمند→Dun` 10, `سفید`→`Grey` 7, `نیله`→`Grey` 5, `نیله ابرش`→`Grey` 2, `کرنگ سیر→dk/Ch` 1). Pre-image backed up (`color_normalize_preimage.json`), `registry_filter_counts` color facets recomputed (`deleted_at IS NULL AND is_active=1`), Turso≡Supabase parity verified. `ابرش` (`150`) **deliberately left raw** pending user decision (dapple grey → Grey vs three-color intermixture → Roan). D1 catch-up staged: `color_normalize_d1.sql` (run after `sync_wave7_d1.py`).
   - Evaluate remaining `1,383` `EMPTY`-breed crossbred rules (`Arabian × Thoroughbred` -> `Part Bred`).
   - Audit `19000101` (`556` rows) / `18630729` (`78` rows) `birth_date` clusters.
 
