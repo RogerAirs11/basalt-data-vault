@@ -88,3 +88,15 @@ Not done (deliberate): no D1 schema changes (0127) without the approved migratio
 - BEFORE/AFTER horse-profile Overview screenshots uploaded to Drive folder `0AIGCTxKJtxWJUk9PVA`.
 - Verified: PR #2 (`perf/edge-cache-registry`) and PR #3 (`fix/horse-overview-layout`) exist on origin with CI green; ADR in PR #2 branch; TODO/PROGRESS mirrored to vault + Drive.
 - NOT durable: `/home/user/uploads/RogerAirs11-Creds.md` (secrets — user-side only), local node_modules/scratch clones (rebuildable).
+
+## 2026-12-07 — D1 quota reset → full catch-up → production serving from D1; gate green
+
+- Quota had reset (00:00 UTC). Indexes 1–10 built OK; index 11 blocked by **DB size cap** (`Exceeded maximum DB size`, Free tier 500 MB). 
+- Remediation: dropped 8 redundant narrow-partial indexes I created earlier (old supersets cover the same shapes; worker hot paths use `deleted_at IS NULL [+ is_active=1]` + NOCASE equality). File 498.7→483.9 MB (~14.9 MB reclaimed; D1 shrinks on DROP INDEX).
+- `sync_wave7_d1.py` first attempt failed on Wave 9A: `LIKE or GLOB pattern too complex` (D1 50-byte pattern cap from `apply_enrichment_parity.py` building parent-name `LIKE '%'||x||'%'`). Patched to `INSTR(...)>0` (semantics identical for substring, kills wildcard-injection edge case). Re-run: clean through Waves 7–10 (10,889 horse payloads; cum rows_read=137,631; rows_written=85,710) + false-homonym cleanup + ASB father + sex_code + 22 filter_counts (vis_sire=65284/vis_dam=60184).
+- Parity vs Turso/Supabase: total=96540, active=91883, sire=65378, dam=60532, bothParents=59375, breed=90514, col=74002, chip=58076, sex=91210 — matches.
+- 2b: `color_normalize_d1.sql` applied (0 Persian color rows remain; 13 color facets recomputed; file_size 489,107,456 B).
+- `/api/health`: `database.active="d1"`, `failoverUsed:false` — D1 is PRIMARY serving again (Supabase remains the fallback).
+- Approved deploy re-dispatched (`workflow_dispatch` SHA `4abd5e9e…` = current main): run **47803634521 → success**; `verify-public-release.py` passed (requires active=d1). Release gate green for v0.101.0.
+- Notes: D1 headroom ~10.9 MB (466.4 MiB/500 MB) — growth-limited, not serving-limited; paid-plan decision deferred to before Wave 11. `ANALYZE` had consumed ~4.78M rows-read on 2026-12-07 (today) — D1 read budget effectively spent for the day.
+- STILL PENDING user decisions: merge PRs #2 (caching) & #3 (horse-profile UX) — CI green, no merge/deploy without approval; D1 paid plan before Wave 11; placeholder birth_date go-ahead; Hyperdrive split-binding (needs sign-off); `ابرش` (150 rows) stays raw.
